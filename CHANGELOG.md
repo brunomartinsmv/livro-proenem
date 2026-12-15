@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-15
+
+### Added
+
+- Initial edition of *Física Básica: Apostila de apoio ao PRÓ-ENEM* (UFMT), organized into 8 parts and 38 chapters with an in-book usage guide (`src/pre-textuais/como-usar.tex`), 369 body activities (62 blocks, including 56 ENEM-style multiple-choice items), 34 closing question occurrences (including a 12-item final mock exam), commented answer keys, 59 native TikZ diagrams, and Chapter 38 (*Fontes e rastreabilidade*).
+- Dual LaTeX build system sharing `src/conteudo.tex`: print edition in ABNT margins (`src/main.tex` -> `build/main.pdf`) and structurally tagged LuaLaTeX edition with figure descriptions, table headers and associated MathML (`src/leitura_marcada.tex` -> `build/leitura_marcada.pdf`), plus structural inspection script (`reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py`).
+- Automatic Git-tag versioning in `latexmkrc` (`build/versao.tex`, with fallback `em desenvolvimento` when built without Git/tag) feeding `src/pre-textuais/direitos-autorais.tex` and `src/pre-textuais/contracapa.tex`.
+- GitHub Actions workflows for continuous compilation on pull requests and `main` (`.github/workflows/compilar-apostila.yml`) and automatic Release publishing with both PDFs attached on `vX.Y.Z` tags (`.github/workflows/publicar-release.yml`).
+- Official CC BY-NC-ND 4.0 legal text with third-party exceptions (`LICENSE`), repository documentation (`README.md`), editorial guidelines (`AGENTS.md`), citation metadata (`CITATION.cff`, CFF 1.2.0), and official PRÓ-ENEM UFMT logos (`assets/` and `src/figuras/`).
+
+[unreleased]: https://github.com/brunomartinsmv/livro-proenem/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/brunomartinsmv/livro-proenem/releases/tag/v1.0.0

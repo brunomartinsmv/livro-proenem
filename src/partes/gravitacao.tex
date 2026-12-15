@@ -1,0 +1,366 @@
+\part{Gravitação e Universo}
+
+\chapter{Força peso e aceleração da gravidade}
+\label{cap:c15}
+
+\section{Peso não é a mesma coisa que massa}
+
+Na parte de \textbf{Mecânica}, vimos que o peso é a força gravitacional $P=mg$ e que massa mede inércia. Neste capítulo, aprofundamos essa ideia e conectamos peso, queda e movimentos celestes.
+
+No dia a dia, é comum dizer que uma pessoa ``pesa'' certa quantidade de quilogramas. Em Física, fazemos uma distinção importante: \textbf{massa} e \textbf{peso} não são a mesma grandeza.
+
+A massa indica a quantidade de matéria de um corpo e sua dificuldade de alterar o movimento. Ela é medida em quilograma ($\mathrm{kg}$). O peso é uma força: é a atração gravitacional exercida por um astro sobre o corpo. Por ser força, o peso é medido em newton ($\mathrm{N}$).
+
+Perto da superfície da Terra, calculamos o peso por:
+
+\begin{equation}
+    P = mg
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $P$ é a força peso;
+    \item $m$ é a massa;
+    \item $g$ é a aceleração da gravidade.
+\end{itemize}
+
+Em muitos exercícios, usamos $g \approx 10\,\mathrm{m}/\mathrm{s}^2$ para facilitar as contas.
+
+O valor de $g$ não é exatamente igual em todos os lugares. Ele muda um pouco com a altitude, com a latitude e com características do planeta. Para o nível desta apostila, basta entender que $g$ representa a aceleração causada pela gravidade perto da superfície considerada.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.18\textwidth}|>{\raggedright\arraybackslash}p{0.38\textwidth}|p{0.28\textwidth}|}
+\hline
+\textbf{Grandeza} & \textbf{O que representa} & \textbf{Unidade} \\ \hline
+Massa & quantidade de matéria e inércia & quilograma ($\mathrm{kg}$) \\ \hline
+Peso & força gravitacional sobre o corpo & newton ($\mathrm{N}$) \\ \hline
+Aceleração da gravidade & variação da velocidade, a cada segundo, de um corpo em queda livre; aponta para o centro do planeta & $\mathrm{m}/\mathrm{s}^2$ \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection*{Exemplo}
+
+Uma pessoa tem massa de $60\,\mathrm{kg}$. Na Terra, usando $g=10\,\mathrm{m}/\mathrm{s}^2$, seu peso é:
+
+\begin{equation}
+    P = 60 \cdot 10 = 600\,\mathrm{N}
+\end{equation}
+
+Na Lua, a massa da pessoa continuaria sendo $60\,\mathrm{kg}$, mas o peso seria menor, porque a gravidade lunar é menor: cerca de $1{,}6\,\mathrm{m/s^2}$. Lá, o peso seria $P = 60 \cdot 1{,}6 = 96\,\mathrm{N}$, pouco menos de um sexto do peso na Terra.
+
+Esse exemplo mostra por que balanças e dinamômetros medem coisas diferentes. Uma balança comum de mola ou digital informa uma massa estimada a partir da força que o corpo exerce sobre ela; ela é ajustada para o valor de $g$ da Terra. Um \textbf{dinamômetro} é um aparelho que mede força diretamente, em newtons, em geral pela deformação de uma mola. Em outro astro, a mesma pessoa teria a mesma massa, mas exerceria força peso diferente.
+
+\section{Queda e aceleração}
+
+Quando um corpo cai perto da superfície terrestre, ele é acelerado pela gravidade. Se desprezarmos a resistência do ar, todos os corpos caem com a mesma aceleração, independentemente da massa.
+
+Na prática, a resistência do ar pode mudar bastante o movimento. Uma folha de papel aberta cai de forma diferente de uma bolinha de papel amassada. Isso não acontece porque a massa ``manda'' sozinha na queda, mas porque o ar exerce forças diferentes sobre formas diferentes.
+
+Quando a resistência do ar é pequena em comparação com o peso, a queda se aproxima do modelo ideal. Uma esfera metálica compacta, por exemplo, sofre menos influência relativa do ar do que uma folha aberta.
+
+A resistência do ar aumenta com a velocidade. No começo da queda, ela é pequena e o corpo acelera. À medida que a velocidade ($v$) cresce ao longo do tempo ($t$), a resistência do ar ($F_{\text{ar}}$) também cresce, e a força resultante ($F_R$) diminui. Quando a resistência fica igual ao peso ($P$), a força resultante é zero ($F_R = 0$). Pela Primeira Lei de Newton, força resultante nula não faz o corpo parar no ar: ela mantém a velocidade constante. Essa velocidade é chamada \textbf{velocidade terminal}. O paraquedas funciona assim: sua grande área aumenta muito a resistência do ar e reduz a velocidade terminal a um valor seguro para o pouso.
+
+\diagramalegenda[0.95]{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Dois painéis lado a lado sobre queda com resistência do ar. À esquerda, três instantes de um corpo caindo mostram o peso P constante para baixo e a resistência do ar crescendo para cima até igualar P, quando a força resultante se anula e o corpo segue descendo com velocidade constante. À direita, um gráfico de velocidade por tempo mostra a curva crescendo rapidamente no início e se estabilizando em um patamar horizontal tracejado chamado velocidade terminal.}]
+    % Painel (a): 3 instantes de forças (x de 0 a 5,8)
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,4.35) {(a) Forças durante a queda};
+
+    % Instante 1: início (Far pequena)
+    \filldraw[fill=figLight!55,draw=figInk,line width=0.9pt] (0.45,1.85) rectangle (1.15,2.35);
+    \draw[diag flow,draw=figRed,line width=1.2pt,densely dashed] (0.8,1.85) -- (0.8,0.65);
+    \node[text=figRed,anchor=east,font=\sffamily\footnotesize] at (0.72,1.15) {$P$};
+    \draw[diag flow,draw=figBlue,line width=1.1pt] (0.8,2.35) -- (0.8,2.68);
+    \node[text=figBlue,anchor=south,font=\sffamily\footnotesize] at (0.8,2.70) {$F_{\text{ar}}$};
+    \node[anchor=north,align=center,font=\sffamily\footnotesize] at (0.8,0.45) {1. Início\\acelera};
+
+    % Instante 2: intermediário (Far maior, mas < P)
+    \filldraw[fill=figLight!55,draw=figInk,line width=0.9pt] (2.45,1.85) rectangle (3.15,2.35);
+    \draw[diag flow,draw=figRed,line width=1.2pt,densely dashed] (2.8,1.85) -- (2.8,0.65);
+    \node[text=figRed,anchor=east,font=\sffamily\footnotesize] at (2.72,1.15) {$P$};
+    \draw[diag flow,draw=figBlue,line width=1.15pt] (2.8,2.35) -- (2.8,3.05);
+    \node[text=figBlue,anchor=south,font=\sffamily\footnotesize] at (2.8,3.07) {$F_{\text{ar}}$};
+    \node[anchor=north,align=center,font=\sffamily\footnotesize] at (2.8,0.45) {2. $v$ cresce\\$F_R$ diminui};
+
+    % Instante 3: velocidade terminal (Far = P -> mesmo comprimento 1,20 cm!)
+    \filldraw[fill=figLight!55,draw=figInk,line width=0.9pt] (4.45,1.85) rectangle (5.15,2.35);
+    \draw[diag flow,draw=figRed,line width=1.2pt,densely dashed] (4.8,1.85) -- (4.8,0.65);
+    \node[text=figRed,anchor=east,font=\sffamily\footnotesize] at (4.72,1.15) {$P$};
+    \draw[diag flow,draw=figBlue,line width=1.2pt] (4.8,2.35) -- (4.8,3.55);
+    \node[text=figBlue,anchor=west,font=\sffamily\footnotesize] at (4.88,3.20) {$F_{\text{ar}} = P$};
+    \node[anchor=north,align=center,font=\sffamily\footnotesize] at (4.8,0.45) {3. $F_R = 0$\\$v$ constante};
+
+    % Painel (b): Gráfico v x t (x de 7,1 a 12,8)
+    \begin{scope}[shift={(7.1,0.65)}]
+        \node[anchor=west,font=\sffamily\small\bfseries] at (-0.2,3.70) {(b) Velocidade ao longo do tempo};
+        \draw[diag axis] (0,0) -- (5.3,0) node[right] {$t$};
+        \draw[diag axis] (0,0) -- (0,2.80) node[above] {$v$};
+        % Linha assintótica da velocidade terminal
+        \draw[diag guide] (0,2.15) -- (5.0,2.15);
+        \node[anchor=south east,text=figGray,font=\sffamily\footnotesize] at (5.05,2.20) {velocidade terminal ($F_{\text{ar}} = P$)};
+        % Curva v(t) = 2.15*(1 - exp(-0.95*t))
+        \draw[diag curve,domain=0:4.9,samples=120] plot (\x,{2.15*(1 - exp(-0.95*\x))});
+        \node[below left] at (0,0) {$0$};
+        \node[anchor=north,align=center,text=figBlue,font=\sffamily\footnotesize] at (3.60,1.68) {continua descendo,\\sem acelerar};
+    \end{scope}
+\end{tikzpicture}%
+}{Queda com resistência do ar: enquanto a resistência do ar $F_{\text{ar}}$ (seta cheia) cresce até igualar o peso constante $P$ (seta tracejada), a força resultante $F_R$ diminui até se anular ($F_R = 0$) e a velocidade $v$ estabiliza na velocidade terminal.}
+
+No ENEM, esse tema pode aparecer em paraquedas, esportes, lançamento de objetos, segurança no trânsito e interpretação de gráficos de velocidade. A pergunta central costuma ser: quais forças estão atuando e qual delas domina o movimento?
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c15:b01}
+\begin{enumerate}
+    \item Explique a diferença entre massa e peso.
+    \item Calcule o peso de um corpo de $8\,\mathrm{kg}$ na Terra, usando $g=10\,\mathrm{m}/\mathrm{s}^2$.
+    \item Por que uma pena e uma pedra não caem do mesmo jeito no ar, mesmo que a gravidade atue sobre ambas?
+    \item Um equipamento tem massa de $50\,\mathrm{kg}$. Qual é seu peso na Terra ($g = 10\,\mathrm{m/s^2}$) e na Lua ($g = 1{,}6\,\mathrm{m/s^2}$)? Sua massa muda nessa viagem?
+    \item Durante a descida de um paraquedista com velocidade terminal constante, qual é a força resultante sobre ele? Por que ele continua descendo em vez de parar no ar?
+\end{enumerate}
+\noindent\hyperref[gab:c15:b01]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item massa mede inércia; peso ($P=mg$) é a força gravitacional sobre o corpo;
+    \item na Terra, costuma-se usar $g \approx 10\,\mathrm{m}/\mathrm{s}^2$ em exercícios introdutórios;
+    \item sem resistência do ar, todos os corpos caem com a mesma aceleração;
+    \item com ar, a forma do corpo influencia o movimento (velocidade terminal).
+\end{itemize}
+
+\chapter{Gravitação universal e leis de Kepler}
+\label{cap:c16}
+
+\section{A atração entre massas}
+
+A gravidade não atua apenas perto da superfície da Terra. Ela é uma interação entre massas. A Terra atrai a Lua, a Lua atrai a Terra, o Sol atrai os planetas e os planetas também atraem o Sol.
+
+A Lei da Gravitação Universal de Newton afirma que duas massas se atraem com uma força que aumenta quando as massas aumentam e diminui quando a distância entre elas aumenta.
+
+\begin{equation}
+    F = G\frac{m_1 m_2}{d^2}
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $F$ é a força gravitacional, em newtons;
+    \item $G$ é a constante da gravitação universal, cerca de $6{,}7 \cdot 10^{-11}\,\mathrm{N\cdot m^2/kg^2}$, um número muito pequeno;
+    \item $m_1$ e $m_2$ são as massas dos corpos, em quilogramas;
+    \item $d$ é a distância entre seus centros, em metros.
+\end{itemize}
+
+O detalhe mais importante para interpretação é o quadrado da distância. Se a distância dobra, a força gravitacional fica $2^2 = 4$ vezes menor. Se a distância triplica, a força fica $3^2 = 9$ vezes menor. Já as massas aparecem multiplicando: se uma das massas dobra, a força também dobra.
+
+\subsection*{Exemplo de proporção}
+
+Suponha que dois corpos se atraem gravitacionalmente com força de $36\,\mathrm{N}$ a certa distância. Se a distância entre seus centros triplicar (sem mudar as massas), a força fica $3^2 = 9$ vezes menor: $36 / 9 = 4\,\mathrm{N}$. Por outro lado, se a distância inicial for mantida e uma das massas dobrar, a força dobra para $2 \cdot 36 = 72\,\mathrm{N}$.
+
+Essa lei também mostra que a gravidade é sempre atrativa. Diferentemente da força elétrica, que pode atrair ou repelir dependendo dos sinais das cargas, massas se atraem gravitacionalmente. A força entre uma pessoa e a Terra é grande o suficiente para ser percebida como peso; a força entre duas pessoas existe, mas é pequena demais para ser notada no cotidiano.
+
+Outro ponto importante é que a força gravitacional forma um par de ação e reação. A Terra atrai a Lua, e a Lua atrai a Terra com força de mesma intensidade e sentido oposto. As acelerações, porém, são diferentes, porque as massas são muito diferentes. Pela Segunda Lei de Newton, $a = F/m$: com a mesma força, o corpo de massa maior acelera menos.
+
+\section{As leis de Kepler}
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=1cm,alt={Órbita elíptica fora de escala, com o Sol em um foco e o outro foco vazio. Um planeta aparece sobre a órbita, ligado ao Sol por uma linha tracejada.}]
+    \draw[diag curve] (0,0) ellipse (3 and 2);
+    \filldraw[fill=figWarm!25] (-2.236,0) circle (0.18);
+    \node[below] at (-2.236,-0.25) {Sol em um foco};
+    \fill[figGray] (2.236,0) circle (0.05);\node[below] at (2.236,-0.15) {outro foco};
+    \filldraw[fill=figBlue!20] (0,2) circle (0.12);\node[above] at (0,2.2) {planeta};
+    \draw[diag guide] (-2.236,0)--(0,2);
+    \node[below] at (0,-2.3) {órbita elíptica, fora de escala};
+\end{tikzpicture}}
+
+Uma \textbf{elipse} é uma curva fechada com dois pontos especiais, os focos. No modelo de um planeta orbitando o Sol, o Sol ocupa um foco, não o centro da elipse. O desenho exagera o alongamento para mostrar essa diferença. As órbitas reais dos planetas são quase circulares. Por isso, as estações do ano não são causadas pela variação da distância entre a Terra e o Sol, mas pela inclinação do eixo da Terra, que muda o modo como a luz do Sol chega a cada hemisfério ao longo do ano.
+
+Antes de Newton explicar a gravidade com uma lei matemática geral, Johannes Kepler descreveu regularidades no movimento dos planetas.
+
+\begin{itemize}
+    \item \textbf{Primeira lei:} os planetas se movem em órbitas elípticas, com o Sol em um dos focos.
+    \item \textbf{Segunda lei:} a linha imaginária que liga o Sol ao planeta varre áreas iguais em tempos iguais. Isso significa que o planeta se move mais rápido quando está mais perto do Sol (\textbf{periélio}) e mais devagar quando está mais afastado (\textbf{afélio}).
+    \item \textbf{Terceira lei:} há uma relação entre o período orbital, isto é, o tempo de uma volta completa ao redor do Sol, e o tamanho da órbita: a razão $\frac{T^2}{R^3}$ dá o mesmo valor constante para todos os planetas do Sistema Solar. O \textbf{semieixo maior} $R$ é a metade da maior distância entre dois pontos da órbita. Ele também é a média entre a menor e a maior distância do planeta ao Sol. Como as órbitas dos planetas são quase circulares, ele fica muito próximo do raio da órbita.
+\end{itemize}
+
+Para o ENEM, o mais comum é interpretar figuras, comparar órbitas e entender que planetas mais distantes tendem a ter períodos maiores.
+
+A terceira lei de Kepler costuma ser resumida pela ideia de que órbitas maiores estão associadas a períodos maiores. Isso ajuda a comparar planetas sem precisar decorar muitos números: Mercúrio, mais perto do Sol, completa uma volta em menos tempo que a Terra; Netuno, muito mais distante, leva muito mais tempo.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|p{0.18\textwidth}|p{0.28\textwidth}|p{0.38\textwidth}|}
+\hline
+\textbf{Lei} & \textbf{Ideia principal} & \textbf{Leitura comum em questões} \\ \hline
+Primeira & órbitas elípticas & o Sol não fica exatamente no centro da elipse \\ \hline
+Segunda & áreas iguais em tempos iguais & o planeta acelera quando se aproxima do Sol \\ \hline
+Terceira & período ligado ao tamanho da órbita & planetas mais distantes tendem a ter anos maiores \\ \hline
+\end{tabular}
+\end{center}
+
+Satélites artificiais seguem a mesma lógica geral: estão em queda contínua ao redor da Terra. Eles não ficam parados. A gravidade curva sua trajetória e atua como força centrípeta, como vimos no movimento circular. Ao mesmo tempo, o satélite tem uma grande \textbf{velocidade tangencial}, isto é, uma velocidade ``de lado'', na direção da trajetória. Por causa dela, enquanto cai em direção à Terra, ele também avança, e a superfície curva do planeta vai ``fugindo'' debaixo dele. Assim, ele não atinge o solo.
+
+Um caso especial muito citado em provas é o \textbf{satélite geoestacionário}: ele segue uma \textbf{órbita circular}, sobre o plano do equador, no mesmo sentido da rotação da Terra e com o mesmo período de rotação do planeta (cerca de $23\,\mathrm{h}\,56\,\mathrm{min}$, frequentemente aproximado por $24\,\mathrm{h}$). Por manter velocidade angular igual à da Terra, parece ficar parado sobre a mesma região do céu, o que permite apontar antenas parabólicas de comunicação para uma posição fixa.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c16:b01}
+\begin{enumerate}
+    \item O que acontece com a força gravitacional quando a distância entre dois corpos aumenta?
+    \item Segundo a segunda lei de Kepler, um planeta fica mais rápido quando está mais perto ou mais longe do Sol?
+    \item Explique por que satélites artificiais permanecem em órbita em vez de simplesmente ``ficarem parados'' no céu.
+    \item Dois corpos se atraem gravitacionalmente com força de $80\,\mathrm{N}$. Se a distância entre seus centros dobrar, sem alterar as massas, qual passará a ser a força gravitacional?
+    \item O que é um satélite geoestacionário e por que ele é útil em comunicações?
+\end{enumerate}
+\noindent\hyperref[gab:c16:b01]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item a gravitação é atração entre massas; a força diminui com o quadrado da distância;
+    \item as leis de Kepler descrevem órbitas elípticas, variação de velocidade e relação período--tamanho;
+    \item satélites estão em queda contínua, mas com velocidade tangencial que mantém a órbita;
+    \item força gravitacional obedece à terceira lei de Newton (ação e reação).
+\end{itemize}
+
+\chapter{Movimentos celestes, marés e modelos de Universo}
+\label{cap:c17}
+
+\section{Da observação do céu aos modelos científicos}
+
+Observar o céu sempre ajudou os seres humanos a marcar o tempo, planejar atividades e construir explicações sobre a natureza. O movimento aparente do Sol, as fases da Lua e a mudança das constelações ao longo do ano são fenômenos que podem ser descritos com modelos.
+
+Um \textbf{modelo científico} não é um desenho qualquer. Ele é uma representação usada para explicar fenômenos, fazer previsões e organizar evidências. Modelos podem ser melhorados quando novas observações aparecem.
+
+No modelo geocêntrico, a Terra ocupava o centro do Universo. No modelo heliocêntrico, o Sol passou a ocupar o centro do sistema planetário conhecido. Hoje sabemos que o Sol é uma estrela entre bilhões de outras da Via Láctea, a galáxia em que vivemos, e que a Terra é um planeta em órbita ao seu redor.
+
+Comparar modelos não significa apenas dizer qual está ``certo'' e qual está ``errado''. Em ciência, um modelo precisa explicar observações e fazer previsões. O modelo heliocêntrico ganhou força porque organizava melhor os movimentos planetários observados e abriu caminho para explicações dinâmicas mais consistentes.
+
+Esse tema ajuda a discutir natureza da ciência: explicações científicas são construídas com observação, medidas, debate, revisão e novas evidências. Elas não são opiniões soltas, mas também não são textos imutáveis.
+
+\section{Marés}
+
+As marés são variações periódicas no nível do mar. Elas estão ligadas principalmente à atração gravitacional da Lua e também à do Sol.
+
+A Lua atrai a Terra inteira, mas essa atração não é exatamente igual em todos os pontos do planeta. Como a força gravitacional diminui com a distância, o oceano do lado voltado para a Lua é puxado com mais força que o centro da Terra, e o centro da Terra é puxado com mais força que o oceano do lado oposto. Essa diferença forma duas regiões de maré alta, uma de cada lado do planeta, e regiões de maré baixa entre elas. Como a Terra gira, um mesmo lugar da costa costuma passar por duas marés altas e duas marés baixas por dia.
+
+Quando Sol, Terra e Lua ficam aproximadamente alinhados, o que acontece na lua nova e na lua cheia, as atrações do Sol e da Lua se somam, e as marés tendem a ser mais intensas; essa situação é chamada de \textbf{maré de sizígia}. Quando formam ângulo próximo de $90^\circ$, nas luas crescente e minguante, os efeitos se compensam em parte, e as marés tendem a ser menos intensas; é a chamada \textbf{maré de quadratura}.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|p{0.22\textwidth}|p{0.40\textwidth}|p{0.24\textwidth}|}
+\hline
+\textbf{Configuração} & \textbf{Como ficam Sol, Terra e Lua} & \textbf{Efeito geral} \\ \hline
+Maré de sizígia & alinhados (lua nova e lua cheia) & marés mais intensas \\ \hline
+Maré de quadratura & ângulo próximo de $90^\circ$ (luas crescente e minguante) & marés menos intensas \\ \hline
+\end{tabular}
+\end{center}
+
+As marés não dependem apenas de astronomia. A forma da costa, a profundidade do mar, ventos e condições meteorológicas também influenciam o nível observado da água em uma região. Por isso, uma previsão de maré real combina gravitação com características locais.
+
+Para interpretar questões, procure separar a causa gravitacional principal das condições locais que modificam o fenômeno observado.
+
+\section{Fases da Lua e eclipses}
+
+A Lua não possui luz própria: nós a vemos porque ela reflete a luz do Sol. Em cada instante, metade da Lua está iluminada pelo Sol e a outra metade está escura. À medida que a Lua orbita a Terra (uma volta em relação às estrelas leva cerca de $27{,}3$ dias), muda a parcela iluminada que enxergamos daqui; como a Terra também avança ao redor do Sol, o ciclo completo das \textbf{fases da Lua} se repete a cada cerca de $29{,}5$ dias.
+
+\begin{itemize}
+    \item \textbf{Lua nova:} a Lua fica entre o Sol e a Terra, com a face iluminada voltada para o Sol; quase não a vemos no céu.
+    \item \textbf{Quarto crescente e quarto minguante:} Sol, Terra e Lua formam ângulo próximo de $90^\circ$, e vemos metade da face voltada para nós iluminada.
+    \item \textbf{Lua cheia:} a Terra fica entre o Sol e a Lua, e vemos toda a face voltada para nós iluminada.
+\end{itemize}
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Esquema fora de escala das fases da Lua visto de cima do polo norte terrestre, com raios paralelos de luz do Sol vindo da esquerda. A Terra fica no centro, com a metade esquerda iluminada e a direita escura. Na órbita circular tracejada em sentido anti-horário aparecem quatro posições da Lua, sempre com a metade voltada para o Sol iluminada: Lua nova entre o Sol e a Terra, Quarto crescente abaixo, Lua cheia do lado oposto ao Sol e Quarto minguante acima.}]
+    % Raios de luz solar vindo da esquerda (com espaço livre à esquerda da Lua nova)
+    \foreach \y in {-1.6,-0.8,0,0.8,1.6} {
+        \draw[diag flow,draw=figWarm,line width=0.95pt] (-5.9,\y) -- (-4.3,\y);
+    }
+    \node[text=figWarm,anchor=east,align=right,font=\sffamily\small\bfseries] at (-6.0,0) {luz do\\Sol};
+
+    % Órbita lunar tracejada centrada em (0,0), raio 2,25 cm
+    \draw[diag guide,line width=0.75pt] (0,0) circle (2.25);
+    % Seta do sentido anti-horário na órbita
+    \draw[->,line width=0.8pt,draw=figGray] (215:2.25) arc[start angle=215,end angle=245,radius=2.25];
+    \draw[->,line width=0.8pt,draw=figGray] (35:2.25) arc[start angle=35,end angle=65,radius=2.25];
+
+    % Terra no centro: metade esquerda branca (dia), direita cinza escura (noite)
+    \fill[figInk!55] (0,-0.55) arc[start angle=-90,end angle=90,radius=0.55] -- cycle;
+    \fill[white] (0,0.55) arc[start angle=90,end angle=270,radius=0.55] -- cycle;
+    \draw[line width=1.0pt,draw=figInk] (0,0) circle (0.55);
+    \node[anchor=north,font=\sffamily\footnotesize\bfseries] at (0,-0.62) {Terra};
+
+    % 4 posições da Lua (sempre metade esquerda iluminada, metade direita sombreada)
+    % Lua nova (-2.25, 0) — rótulo à esquerda, fora da linha da órbita
+    \begin{scope}[shift={(-2.25,0)}]
+        \fill[figInk!70] (0,-0.28) arc[start angle=-90,end angle=90,radius=0.28] -- cycle;
+        \fill[white] (0,0.28) arc[start angle=90,end angle=270,radius=0.28] -- cycle;
+        \draw[line width=0.85pt,draw=figInk] (0,0) circle (0.28);
+    \end{scope}
+    \node[anchor=east,align=right,font=\sffamily\footnotesize\bfseries] at (-2.64,0) {Lua nova};
+
+    % Quarto crescente (0, -2.25)
+    \begin{scope}[shift={(0,-2.25)}]
+        \fill[figInk!70] (0,-0.28) arc[start angle=-90,end angle=90,radius=0.28] -- cycle;
+        \fill[white] (0,0.28) arc[start angle=90,end angle=270,radius=0.28] -- cycle;
+        \draw[line width=0.85pt,draw=figInk] (0,0) circle (0.28);
+    \end{scope}
+    \node[anchor=north,align=center,font=\sffamily\footnotesize\bfseries] at (0,-2.62) {Quarto crescente};
+
+    % Lua cheia (2.25, 0)
+    \begin{scope}[shift={(2.25,0)}]
+        \fill[figInk!70] (0,-0.28) arc[start angle=-90,end angle=90,radius=0.28] -- cycle;
+        \fill[white] (0,0.28) arc[start angle=90,end angle=270,radius=0.28] -- cycle;
+        \draw[line width=0.85pt,draw=figInk] (0,0) circle (0.28);
+    \end{scope}
+    \node[anchor=west,align=left,font=\sffamily\footnotesize\bfseries] at (2.64,0) {Lua cheia};
+
+    % Quarto minguante (0, 2.25)
+    \begin{scope}[shift={(0,2.25)}]
+        \fill[figInk!70] (0,-0.28) arc[start angle=-90,end angle=90,radius=0.28] -- cycle;
+        \fill[white] (0,0.28) arc[start angle=90,end angle=270,radius=0.28] -- cycle;
+        \draw[line width=0.85pt,draw=figInk] (0,0) circle (0.28);
+    \end{scope}
+    \node[anchor=south,align=center,font=\sffamily\footnotesize\bfseries] at (0,2.62) {Quarto minguante};
+\end{tikzpicture}%
+}{Fases da Lua vistas de cima do polo norte terrestre (fora de escala): o Sol sempre ilumina metade da Lua; o que muda ao longo do mês é a fração iluminada voltada para a Terra. Na lua nova e na lua cheia há alinhamento (marés de sizígia); nos quartos, ângulo próximo de $90^\circ$ (quadratura).}
+
+Os \textbf{eclipses} acontecem quando Sol, Terra e Lua ficam bem alinhados. No \textbf{eclipse solar}, na fase de lua nova, a Lua projeta sua sombra sobre uma faixa da Terra, bloqueando a luz do Sol. No \textbf{eclipse lunar}, na fase de lua cheia, a Terra projeta sua sombra sobre a Lua. Eles não ocorrem todo mês porque a órbita da Lua é ligeiramente inclinada em relação à órbita da Terra ao redor do Sol.
+
+\section{Modelos de Universo e expansão cósmica}
+
+A astronomia moderna ampliou muito a escala dos modelos antigos. Hoje sabemos que o Sistema Solar faz parte de uma galáxia, a \textbf{Via Láctea}, que reúne centenas de bilhões de estrelas, e que existem bilhões de outras galáxias no Universo observável.
+
+No início do século XX, ao analisar a luz vinda de galáxias distantes, astrônomos observaram que ela chega deslocada para frequências menores (mais perto do vermelho), um efeito ligado ao afastamento dessas galáxias. Quanto mais distante uma galáxia está, mais depressa ela se afasta. Essa evidência mostrou que o Universo está em \textbf{expansão}.
+
+A partir dessa expansão e de outras evidências, como a radiação cósmica de fundo (um brilho tênue de micro-ondas que vem de todas as direções do céu), formou-se o modelo cosmológico atual, conhecido como \textbf{Big Bang}. Em linguagem introdutória, esse modelo descreve que, há cerca de $13{,}8$ bilhões de anos, o Universo encontrava-se em um estado extremamente quente e denso e vem se expandindo e esfriando desde então. Como todo modelo científico, ele continua sendo testado e refinado por telescópios e observações cada vez mais precisas.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c17:b01}
+\begin{enumerate}
+    \item Cite uma observação do céu que pode ser feita sem instrumentos.
+    \item Explique por que modelos científicos podem mudar.
+    \item Qual é a relação entre a Lua e as marés?
+    \item Por que o estudo da gravitação é importante para satélites de comunicação e observação da Terra?
+    \item Por que a Lua muda de aparência ao longo do mês? Em qual fase pode ocorrer um eclipse solar?
+    \item O que significa afirmar, no modelo científico atual, que o Universo está em expansão?
+\end{enumerate}
+\noindent\hyperref[gab:c17:b01]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item modelos científicos explicam e preveem fenômenos; podem ser revisados com novas evidências;
+    \item o modelo heliocêntrico organiza melhor os movimentos planetários que o geocêntrico;
+    \item as fases da Lua resultam da posição relativa entre Sol, Terra e Lua; eclipses ocorrem em alinhamentos especiais;
+    \item marés estão ligadas principalmente à atração da Lua e do Sol; marés de sizígia são mais intensas e de quadratura, menos intensas;
+    \item evidências observacionais indicam que o Universo está em expansão (modelo do Big Bang).
+\end{itemize}
+
+\section*{Resumo da parte}
+
+Gravitação é o estudo da atração entre massas e de suas consequências. Ela explica o peso, a queda dos corpos, órbitas de planetas e satélites, marés e muitos movimentos celestes. A Física trabalha com modelos que mudam quando novas observações e melhores explicações são construídas.

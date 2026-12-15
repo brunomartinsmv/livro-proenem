@@ -1,0 +1,49 @@
+% Paleta e princípios de composição adaptados de figures4papers:
+% https://github.com/ChenLiu-1996/figures4papers/blob/main/scientific-figure-making/references/design-theory.md
+\definecolor{figBlue}{HTML}{0F4D92}
+\definecolor{figRed}{HTML}{B64342}
+\definecolor{figGreen}{HTML}{326B54}
+\definecolor{figWarm}{HTML}{99601B}
+\definecolor{figInk}{HTML}{272727}
+\definecolor{figGray}{HTML}{767676}
+\definecolor{figLight}{HTML}{CFCECE}
+\tikzset{
+    every picture/.style={font=\sffamily\small, draw=figInk, text=figInk,
+        line width=0.7pt, line cap=round, line join=round,
+        >={Latex[length=2.5mm,width=1.7mm]}},
+    diag axis/.style={->, line width=0.8pt},
+    diag curve/.style={draw=figBlue, line width=1.2pt},
+    diag guide/.style={draw=figGray, densely dashed, line width=0.5pt},
+    diag flow/.style={->, line width=1.2pt},
+    diag box/.style={draw=figInk, fill=figLight!20, rounded corners=2pt,
+        minimum height=1cm, inner sep=7pt, align=center},
+    diag note/.style={align=center, inner sep=4pt},
+    diag label/.style={fill=white, inner sep=3pt},
+}
+
+% Reduz desenhos largos sem ampliar os menores nem suas letras.
+\newsavebox{\diagramabox}
+\newcommand{\diagrama}[2][0.88]{%
+    \begin{center}%
+    \sbox{\diagramabox}{#2}%
+    \ifdim\wd\diagramabox>#1\linewidth
+        \resizebox{#1\linewidth}{!}{\usebox{\diagramabox}}%
+    \else
+        \usebox{\diagramabox}%
+    \fi
+    \end{center}%
+}
+
+% Mantém o diagrama e sua legenda juntos na mesma página.
+\newcommand{\diagramalegenda}[3][0.88]{%
+    \begin{center}%
+    \sbox{\diagramabox}{#2}%
+    \ifdim\wd\diagramabox>#1\linewidth
+        \resizebox{#1\linewidth}{!}{\usebox{\diagramabox}}%
+    \else
+        \usebox{\diagramabox}%
+    \fi
+    \par\nopagebreak\medskip
+    {\interlinepenalty=10000\textit{#3}\par}%
+    \end{center}%
+}

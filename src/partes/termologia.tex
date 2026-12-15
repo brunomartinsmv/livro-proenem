@@ -1,0 +1,1045 @@
+\part{Calor e Termodinâmica}
+
+\chapter{Temperatura, calor e escalas termométricas}
+\label{cap:c28}
+
+\section{Temperatura e energia interna}
+
+\textbf{Temperatura} é uma medida relacionada ao grau de agitação das partículas de um corpo. Quanto maior a agitação média, maior a temperatura.
+
+Essa ideia não exige imaginar as partículas como bolinhas paradas. Em sólidos, elas vibram em torno de posições. Em líquidos e gases, elas têm mais liberdade de movimento. Quando aquecemos um material, aumentamos a energia associada a esses movimentos microscópicos.
+
+O corpo possui \textbf{energia interna}. Essa energia depende do movimento das partículas e das interações entre elas.
+
+\subsection*{Ideia central}
+
+\textbf{Temperatura} mede o grau de agitação das partículas; \textbf{calor} é energia em trânsito por diferença de temperatura. Um corpo possui energia interna, mas não ``armazena calor''.
+
+\section{Calor}
+
+\textbf{Calor} é energia em trânsito por causa de uma diferença de temperatura. Isso significa que um corpo não ``possui calor'' do mesmo modo que possui massa. O que o corpo possui é energia interna. O calor aparece quando há transferência de energia entre corpos com temperaturas diferentes.
+
+O calor passa espontaneamente do corpo de maior temperatura para o corpo de menor temperatura, até que se aproximem do equilíbrio térmico.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Calor fluindo espontaneamente de um corpo quente para um corpo frio.}]
+    \node[diag box,fill=figRed!12,draw=figRed,minimum width=2.2cm,minimum height=1.35cm] (quente) at (1.1,0.7) {corpo\\quente};
+    \node[diag box,fill=figBlue!12,draw=figBlue,minimum width=2.2cm,minimum height=1.35cm] (frio) at (6.1,0.7) {corpo\\frio};
+    \draw[diag flow,draw=figWarm] (quente.east) -- (frio.west) node[midway,above=5pt] {calor};
+\end{tikzpicture}
+}
+\begin{center}\textit{Transferência espontânea do mais quente para o mais frio.}\end{center}
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Xícara quente transferindo calor para o ar e para uma mão em contato com a alça.}]
+    \draw[fill=figWarm!12,rounded corners=5pt] (0.3,0) rectangle (2.2,1.8);
+    \draw[fill=white] (2.2,1.45) .. controls (3.15,1.65) and (3.15,0.4) .. (2.2,0.65)
+        -- (2.2,0.9) .. controls (2.65,0.8) and (2.65,1.35) .. (2.2,1.2) -- cycle;
+    \filldraw[fill=figWarm!30] (1.25,1.8) ellipse (0.95 and 0.18);
+    \node at (1.25,0.85) {xícara};
+    \draw[diag flow,draw=figWarm] (1.15,2.1) -- (1.15,3.1);
+    \draw[diag flow,draw=figWarm] (1.75,2.1) -- (2.1,3.1);
+    \node[anchor=west] at (2.45,2.85) {calor para o ar};
+    \draw[diag flow,draw=figRed] (3,1.15) -- (4.25,1.15);
+    \node[diag note,anchor=west] at (4.4,1.15) {calor para a mão\\em contato com a alça};
+\end{tikzpicture}
+}
+\begin{center}\textit{Calor é energia em transferência.}\end{center}
+
+\section{Escalas termométricas}
+
+No Brasil, usamos a escala Celsius no cotidiano. Em Física, também aparece a escala Kelvin, muito usada em estudos de gases e Termodinâmica.
+
+Na escala Celsius, o zero foi escolhido na temperatura de congelamento da água (sob pressão atmosférica normal). Mas existem temperaturas muito mais baixas. Quanto mais um corpo esfria, menor fica a agitação de suas partículas. Existe um limite inferior, chamado \textbf{zero absoluto}, que corresponde a cerca de $-273^\circ\mathrm{C}$. Nenhum corpo pode ficar mais frio do que isso.
+
+A escala Kelvin começa exatamente no zero absoluto: $0\,\mathrm{K}$ é a menor temperatura possível. Por isso, ela é chamada de escala absoluta e não tem valores negativos. O tamanho de cada unidade é igual nas duas escalas: aquecer algo em $1^\circ\mathrm{C}$ é o mesmo que aquecê-lo em $1\,\mathrm{K}$. Assim, uma variação de temperatura tem o mesmo valor em Celsius e em Kelvin. Na escala Kelvin, não se usa o símbolo de grau: escrevemos $300\,\mathrm{K}$, e lemos ``trezentos kelvins''.
+
+A relação entre Celsius e Kelvin é:
+
+\begin{equation}
+    T(\mathrm{K}) = T(^\circ\mathrm{C}) + 273
+\end{equation}
+
+Em exercícios introdutórios, costuma-se usar $273$ em vez de $273{,}15$. Em alguns países, como os Estados Unidos, também se usa a escala Fahrenheit, na qual a água (sob pressão atmosférica normal) congela a $32^\circ\mathrm{F}$ e ferve a $212^\circ\mathrm{F}$.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Situação} & \textbf{Celsius} & \textbf{Kelvin aproximado} \\ \hline
+Água congelando & $0^\circ\mathrm{C}$ & $273\,\mathrm{K}$ \\ \hline
+Temperatura ambiente & $25^\circ\mathrm{C}$ & $298\,\mathrm{K}$ \\ \hline
+Água fervendo & $100^\circ\mathrm{C}$ & $373\,\mathrm{K}$ \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection*{Exemplo}
+
+Em 25 de setembro de 2023, a estação do Instituto Nacional de Meteorologia (INMET) em Cuiabá registrou $42^\circ\mathrm{C}$. Em Kelvin:
+
+\begin{equation}
+    T = 42 + 273 = 315\,\mathrm{K}
+\end{equation}
+
+Esse foi um dia excepcional. Para saber o que é comum, o INMET calcula médias de 30 anos, chamadas \textbf{normais climatológicas}. Na normal de 1991 a 2020, setembro em Cuiabá tem média das máximas diárias de $35{,}6^\circ\mathrm{C}$ e média das mínimas diárias de $21{,}9^\circ\mathrm{C}$. A diferença entre essas médias é de $35{,}6 - 21{,}9 = 13{,}7^\circ\mathrm{C}$. Em Kelvin, a variação é a mesma: $13{,}7\,\mathrm{K}$, porque as duas escalas têm unidades do mesmo tamanho.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c28:b01}
+\begin{enumerate}
+    \item Explique a diferença entre calor e temperatura.
+    \item Converta $30^\circ\mathrm{C}$ para kelvin.
+    \item Em qual sentido o calor passa espontaneamente entre dois corpos com temperaturas diferentes, e quando essa troca tende a cessar?
+    \item Um termômetro marca $300\,\mathrm{K}$. Qual é a temperatura aproximada em Celsius?
+    \item Em setembro de 2023, a média das temperaturas máximas em Cuiabá foi $38{,}8^\circ\mathrm{C}$, segundo o INMET, $3{,}2^\circ\mathrm{C}$ acima da normal. Converta $38{,}8^\circ\mathrm{C}$ para kelvin. A diferença de $3{,}2^\circ\mathrm{C}$ corresponde a quantos kelvins?
+\end{enumerate}
+\noindent\hyperref[gab:c28:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c28:b02}
+\begin{enumerate}
+\item Em um dia hipotético, uma turma registra os dados da tabela.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Horário} & \textbf{Temperatura do ar} \\ \hline
+6 h & $24^\circ\mathrm{C}$ \\ \hline
+14 h & $36^\circ\mathrm{C}$ \\ \hline
+\end{tabular}
+\end{center}
+A variação de temperatura entre os dois horários, expressa em kelvin, é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $12\,\mathrm{K}$. \\
+b) $60\,\mathrm{K}$. \\
+c) $249\,\mathrm{K}$. \\
+d) $285\,\mathrm{K}$. \\
+e) $309\,\mathrm{K}$. \\
+\end{tabular}
+\end{center}
+\item Uma xícara de café quente é deixada sobre uma mesa em uma sala mais fria. Do ponto de vista da Física, é correto afirmar que
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) o café possui grande quantidade de calor armazenado que não pode ser transferido. \\
+b) o ar da sala transfere frio para o café até congelá-lo. \\
+c) temperatura e calor são nomes diferentes para a mesma grandeza física. \\
+d) energia passa espontaneamente do café para o ambiente, na forma de calor, por causa da diferença de temperatura. \\
+e) a energia interna do café aumenta enquanto ele esfria. \\
+\end{tabular}
+\end{center}
+\item Um estudante lê em uma notícia que uma câmara experimental atingiu $-300^\circ\mathrm{C}$ e desconfia do dado. Usando a escala Kelvin, ele pode concluir que esse valor é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) possível, pois corresponde a $27\,\mathrm{K}$. \\
+b) possível, pois não existe limite inferior de temperatura. \\
+c) fisicamente impossível, pois fica abaixo do zero absoluto ($0\,\mathrm{K}$, cerca de $-273^\circ\mathrm{C}$). \\
+d) possível apenas na escala Fahrenheit. \\
+e) equivalente a $573\,\mathrm{K}$. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c28:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item temperatura mede agitação das partículas; calor é energia em trânsito;
+    \item um corpo possui energia interna, mas não ``armazena calor'';
+    \item calor passa espontaneamente do corpo mais quente para o mais frio;
+    \item Celsius e Kelvin se relacionam por $T(\mathrm{K}) = T(^\circ\mathrm{C}) + 273$;
+    \item o zero da escala Kelvin é o zero absoluto, a menor temperatura possível;
+    \item variações de temperatura têm o mesmo valor em Celsius e em Kelvin.
+\end{itemize}
+
+\chapter{Transferência de calor e equilíbrio térmico}
+\label{cap:c29}
+
+\section{Condução, convecção e radiação}
+
+O calor pode ser transferido de três formas principais: condução, convecção e radiação.
+
+Na \textbf{condução}, a energia passa de partícula para partícula: as partículas mais agitadas vibram e agitam as vizinhas, mas o material não se desloca de um lugar para outro. Uma colher metálica esquenta quando fica dentro de uma panela quente porque o calor se propaga pelo metal.
+
+Alguns materiais conduzem calor com facilidade; são os \textbf{condutores térmicos}, como os metais. Outros dificultam a condução; são os \textbf{isolantes térmicos}, como madeira, plástico, isopor, lã e o próprio ar parado. Isso explica por que, em um mesmo ambiente, uma maçaneta de metal parece mais fria que uma porta de madeira. Os dois objetos estão na mesma temperatura, mas o metal retira calor da mão mais depressa.
+
+Na \textbf{convecção}, há movimento do próprio fluido, como ar ou água. O ar aquecido fica menos denso, sofre empuxo e tende a subir; o ar mais frio, mais denso, desce. Isso cria correntes de convecção. Por esse motivo, o ar-condicionado costuma ser instalado no alto da parede: o ar frio que ele solta desce e espalha-se pelo ambiente. Pelo mesmo motivo, em muitas geladeiras simples o congelador fica na parte de cima: o ar resfriado ali desce e esfria as prateleiras de baixo.
+
+Na \textbf{radiação}, a energia é transferida por ondas eletromagnéticas, que não precisam de meio material e se propagam até mesmo no vácuo. Por isso, a energia do Sol atravessa o espaço e chega à Terra. Superfícies escuras tendem a absorver uma parcela maior da radiação incidente, enquanto superfícies claras refletem mais.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Processo} & \textbf{Precisa de meio material?} & \textbf{Exemplo} \\ \hline
+Condução & sim & cabo de panela metálico aquecendo \\ \hline
+Convecção & sim, em fluidos & ar quente subindo \\ \hline
+Radiação & não & energia solar chegando à Terra \\ \hline
+\end{tabular}
+\end{center}
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Três processos de transferência: condução ao longo de metal, convecção no fluido e radiação por ondas.}]
+    \filldraw[fill=figLight!20] (0,4.5) rectangle (2.4,4.85);
+    \foreach \x in {0.3,0.85,1.4,1.95} {
+        \draw[diag flow,draw=figRed] (\x,5.1) -- (\x+0.35,5.1);
+    }
+    \node[anchor=west] at (3,4.7) {condução no metal};
+    \filldraw[fill=figBlue!6] (0,2.2) rectangle (2.4,3.8);
+    \draw[diag flow,draw=figRed] (0.6,2.5) .. controls (0.1,3.2) and (0.5,3.6) .. (1.3,3.5);
+    \draw[diag flow,draw=figBlue] (1.75,3.5) .. controls (2.25,2.8) and (1.9,2.4) .. (1.1,2.5);
+    \node[anchor=west] at (3,3) {convecção no fluido};
+    \filldraw[fill=figWarm!20,draw=figWarm] (0.8,0.75) circle (0.35);
+    \foreach \a in {0,45,90,135,180,225,270,315} {
+        \draw[draw=figWarm] (0.8,0.75) ++(\a:0.45) -- ++(\a:0.25);
+    }
+    \draw[diag flow,draw=figWarm,domain=0:1.4,samples=60] plot (\x+1.6,{0.75+0.12*sin(720*\x)});
+    \node[anchor=west] at (3.25,0.75) {radiação por ondas};
+\end{tikzpicture}
+}
+
+\section{Equilíbrio térmico}
+
+Dois corpos estão em \textbf{equilíbrio térmico} quando têm a mesma temperatura e, por isso, o saldo das trocas de calor entre eles é zero.
+
+Um termômetro mede temperatura porque entra em equilíbrio térmico com o corpo ou ambiente medido. Esperar alguns instantes antes da leitura melhora a medida.
+
+\section{Aplicação: como funciona a garrafa térmica}
+
+A \textbf{garrafa térmica} é um exemplo clássico do ENEM porque combina os três processos de transferência de calor ao mesmo tempo para dificultar que o líquido troque energia com o ambiente:
+
+\begin{itemize}
+    \item \textbf{Vácuo entre paredes duplas:} a garrafa possui duas paredes de vidro (ou aço) com vácuo entre elas. Como condução e convecção precisam de meio material, o vácuo reduz drasticamente esses dois processos.
+    \item \textbf{Paredes espelhadas:} o revestimento interno espelhado reflete a radiação infravermelha, diminuindo as trocas de calor por radiação.
+    \item \textbf{Tampa isolante bem vedada:} feita de plástico ou borracha, reduz a condução pela boca da garrafa e impede correntes de convecção do ar para dentro ou para fora.
+\end{itemize}
+
+Repare que a garrafa térmica não ``esquenta'' o café nem ``esfria'' a água: ela apenas retarda as trocas de calor nos dois sentidos, mantendo líquidos quentes aquecidos e líquidos gelados frios por mais tempo.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c29:b01}
+\begin{enumerate}
+    \item Dê um exemplo de condução térmica no cotidiano.
+    \item Por que o ar quente tende a subir?
+    \item Explique por que a radiação solar consegue atravessar o espaço.
+    \item Por que é preciso esperar um pouco para ler corretamente um termômetro?
+    \item Como a garrafa térmica reduz as trocas de calor por condução, convecção e radiação?
+\end{enumerate}
+\noindent\hyperref[gab:c29:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c29:b02}
+\begin{enumerate}
+\item Duas placas iguais, exceto pela pintura, começam à mesma temperatura e recebem luz da mesma lâmpada. O resultado está na tabela.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Superfície sob a mesma lâmpada} & \textbf{Temperatura após 10 min} \\ \hline
+Placa preta & $46^\circ\mathrm{C}$ \\ \hline
+Placa branca & $33^\circ\mathrm{C}$ \\ \hline
+\end{tabular}
+\end{center}
+Qual explicação é compatível com o teste?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) A placa branca não recebe radiação. \\
+b) A placa preta absorve uma parcela maior da radiação incidente. \\
+c) A placa preta cria energia. \\
+d) A placa branca não troca energia com o ambiente. \\
+e) A cor altera a temperatura da lâmpada. \\
+\end{tabular}
+\end{center}
+\item Uma panela metálica aquece no fogão. O cabo de madeira ajuda a segurar a panela porque a madeira
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) impede toda troca de energia. \\
+b) produz frio. \\
+c) transfere calor mais depressa que o metal. \\
+d) tem sempre temperatura menor que a do ar. \\
+e) conduz calor mais lentamente que o metal. \\
+\end{tabular}
+\end{center}
+\item Um aparelho de ar-condicionado é instalado perto do teto. O ar resfriado desce e o ar mais quente sobe. O processo descrito é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) convecção, com movimento do ar por diferenças de densidade. \\
+b) condução, sem movimento de matéria. \\
+c) radiação, que exige circulação de ar. \\
+d) fusão do ar. \\
+e) reflexão do calor no teto. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c29:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item calor se transfere por condução, convecção e radiação;
+    \item na condução, a energia passa de partícula para partícula, sem deslocamento do material; metais são bons condutores térmicos, e madeira, isopor e ar parado são isolantes;
+    \item convecção envolve movimento de fluidos;
+    \item radiação não precisa de meio material para se propagar;
+    \item a garrafa térmica usa vácuo (contra condução e convecção), superfícies espelhadas (contra radiação) e tampa isolante vedada;
+    \item no equilíbrio térmico, as temperaturas são iguais e o saldo das trocas de calor é zero.
+\end{itemize}
+
+\chapter{Dilatação térmica, calor específico e calor latente}
+\label{cap:c30}
+
+\section{Dilatação térmica}
+
+Quando a temperatura de um corpo aumenta, suas partículas tendem a se agitar mais. Em muitos materiais, isso provoca aumento de tamanho. Esse fenômeno é chamado de \textbf{dilatação térmica}.
+
+O aumento de tamanho depende do material, do tamanho inicial do objeto e de quanto a temperatura variou. Um trilho longo dilata mais que um trilho curto do mesmo aço, e um aquecimento maior provoca dilatação maior. Ao esfriar, o material se contrai.
+
+Pontes, trilhos de trem, calçadas e fios elétricos precisam considerar a dilatação. Se não houver espaço para expansão, podem surgir deformações ou rachaduras. Em dias quentes, por exemplo, os fios dos postes ficam mais compridos e mais ``barrigudos''.
+
+A água é uma exceção importante. Entre $0^\circ\mathrm{C}$ e $4^\circ\mathrm{C}$, ela se contrai ao ser aquecida, em vez de se dilatar. Além disso, ao congelar, a água aumenta de volume. Por isso, o gelo é menos denso que a água líquida e flutua, e uma garrafa de vidro cheia de água pode quebrar no congelador. Em lagos de regiões frias, o gelo se forma na superfície, e a água abaixo dele continua líquida.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Junta entre segmentos de material com espaço para a dilatação térmica, evitando compressão excessiva.}]
+    \filldraw[fill=figLight!20] (0,0.7) rectangle (3,1.2);
+    \filldraw[fill=figLight!20] (3.45,0.7) rectangle (6.45,1.2);
+    \draw[line width=1.2pt] (0,0) -- (6.45,0);
+    \foreach \x in {0.5,1.5,2.5,3.95,4.95,5.95} {
+        \draw (\x,0) -- (\x,0.7);
+    }
+    \draw[draw=figRed] (3.225,1.25) -- (3.225,1.95);
+    \node[text=figRed,anchor=south] at (3.225,1.95) {junta de dilatação};
+\end{tikzpicture}
+}
+\begin{center}\textit{Espaços de dilatação ajudam a evitar deformações.}\end{center}
+
+\section{Calor específico}
+
+O \textbf{calor específico} indica quanta energia é preciso fornecer a $1\,\mathrm{kg}$ de uma substância para aumentar sua temperatura em $1^\circ\mathrm{C}$. Cada substância tem o seu valor. Quanto maior o calor específico, mais energia ela precisa receber para esquentar.
+
+A relação mais usada é:
+
+\begin{equation}
+    Q = mc\Delta T
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $Q$ é a quantidade de calor, em joules ($\mathrm{J}$);
+    \item $m$ é a massa, em quilogramas ($\mathrm{kg}$);
+    \item $c$ é o calor específico, em $\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$;
+    \item $\Delta T$ é a variação de temperatura, em $^\circ\mathrm{C}$ ou em $\mathrm{K}$, que dão o mesmo valor.
+\end{itemize}
+
+O calor que muda a temperatura de um corpo, sem mudar seu estado físico, é chamado de \textbf{calor sensível}.
+
+Muitas questões usam outra unidade de energia, a \textbf{caloria} ($\mathrm{cal}$). Uma caloria vale cerca de $4{,}2\,\mathrm{J}$ e é a energia que aquece $1\,\mathrm{g}$ de água em $1^\circ\mathrm{C}$. Por isso, o calor específico da água é $1\,\mathrm{cal}/(\mathrm{g}\cdot{}^\circ\mathrm{C})$, o mesmo que $4200\,\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$. Nos rótulos de alimentos, a energia aparece em quilocalorias ($\mathrm{kcal}$): $1\,\mathrm{kcal} = 1000\,\mathrm{cal}$.
+
+Atenção às unidades: a massa $m$ precisa combinar com a unidade usada em $c$ (ou em $L$, no calor latente). Se $c$ vier em $\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$, use $m$ em quilogramas; se $c$ vier em $\mathrm{J}/(\mathrm{g}\cdot{}^\circ\mathrm{C})$ ou $\mathrm{cal}/(\mathrm{g}\cdot{}^\circ\mathrm{C})$, use $m$ em gramas.
+
+A água tem calor específico alto. Isso ajuda a explicar por que regiões próximas a grandes volumes de água costumam ter variações de temperatura mais suaves.
+
+\subsection*{Exemplo}
+
+Uma porção de $2\,\mathrm{kg}$ de água recebe calor e sua temperatura aumenta de $20^\circ\mathrm{C}$ para $30^\circ\mathrm{C}$. Usando $c = 4200\,\mathrm{J}/(\mathrm{kg}\cdot^\circ\mathrm{C})$:
+
+\begin{equation}
+    Q = 2 \cdot 4200 \cdot 10 = 84000\,\mathrm{J}
+\end{equation}
+
+\subsection{Capacidade térmica}
+
+Enquanto o \textbf{calor específico} ($c$) é uma propriedade da substância (vale para qualquer quantidade de água, por exemplo), a \textbf{capacidade térmica} ($C$) é uma propriedade do corpo inteiro e indica quanta energia é necessária para variar a temperatura \emph{daquele corpo} em $1^\circ\mathrm{C}$:
+
+\begin{equation}
+    C = m \cdot c \qquad \text{e} \qquad Q = C \Delta T
+\end{equation}
+
+Sua unidade no SI é joule por grau Celsius ($\mathrm{J/^\circ C}$). Dois copos de água têm o mesmo calor específico, mas o copo com mais água tem maior capacidade térmica e demora mais para aquecer ou esfriar.
+
+\section{Calor latente}
+
+As mudanças de estado físico recebem nomes próprios:
+
+\begin{itemize}
+    \item \textbf{fusão}: de sólido para líquido, como o gelo derretendo;
+    \item \textbf{solidificação}: de líquido para sólido, como a água congelando;
+    \item \textbf{vaporização}: de líquido para gasoso; pode ser lenta, na superfície (evaporação, como a roupa secando no varal), ou com bolhas em todo o líquido (ebulição, como a água fervendo);
+    \item \textbf{condensação} ou liquefação: de gasoso para líquido, como as gotas que se formam do lado de fora de um copo gelado;
+    \item \textbf{sublimação}: passagem direta entre sólido e gasoso, como a naftalina sumindo no armário.
+\end{itemize}
+
+Durante uma mudança de estado físico, a temperatura pode permanecer constante enquanto o corpo recebe ou perde energia. Essa energia está ligada à mudança de organização das partículas.
+
+Chamamos de $Q$ a energia transferida, de $m$ a massa e de $L$ o \textbf{calor latente específico}, a energia necessária por unidade de massa para uma mudança de estado, nas condições consideradas. Sua unidade no SI é joule por quilograma ($\mathrm{J/kg}$). Multiplicamos essa energia por quilograma pela massa que muda de estado:
+
+\begin{equation}
+    Q = mL
+\end{equation}
+
+Por exemplo, para derreter gelo a $0^\circ\mathrm{C}$ sob pressão atmosférica, usamos aproximadamente $L=334\,000\,\mathrm{J/kg}$. Derreter $0{,}5\,\mathrm{kg}$ exige $Q=0{,}5\cdot334\,000=167\,000\,\mathrm{J}$, sem aquecer a água já derretida.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=0.85cm,alt={Curva de temperatura por calor recebido: gelo aquece até zero grau Celsius, ocorre fusão com temperatura constante e a água líquida passa a aquecer.}]
+    \fill[figBlue!7] (1.8,0) rectangle (5.1,4.7);
+    \draw[diag guide] (1.8,0) -- (1.8,4.7) (5.1,0) -- (5.1,4.7);
+    \draw[diag guide] (0,2.5) -- (1.8,2.5);
+    \draw[diag axis] (0,0) -- (8.8,0) node[right] {calor recebido};
+    \draw[diag axis] (0,0) -- (0,5.8) node[above] {temperatura};
+    \draw[diag curve] (0,0.4) -- (1.8,2.5) -- (5.1,2.5) -- (8,4.8);
+    \foreach \x in {1.8,5.1} {\filldraw[fill=white,draw=figBlue] (\x,2.5) circle (0.08);}
+    \node[left] at (0,2.5) {$0^\circ\mathrm{C}$};
+    \node[diag note] at (0.9,4.1) {1\\gelo};
+    \node[diag note] at (3.45,4.1) {2\\fusão};
+    \node[diag note] at (6.55,5.3) {3\\água};
+\end{tikzpicture}
+}
+\begin{center}
+\textit{1: aquecimento do gelo.\quad 2: fusão.\quad 3: aquecimento da água.}\\
+\textit{Na fusão, a temperatura permanece constante.}
+\end{center}
+
+\subsection*{Leitura de uma curva de aquecimento}
+
+O gráfico abaixo representa uma amostra de substância pura que recebe energia a uma taxa constante, isto é, a mesma quantidade de energia a cada minuto, sob pressão constante. Não precisamos saber qual é a substância para ler seus eixos.
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=0.05cm,alt={Curva de temperatura por tempo: 20 graus Celsius no início, 40 aos 2 minutos, patamar a 40 até 4 minutos e 60 aos 6 minutos. O patamar indica mudança de estado.}]
+    \draw[diag axis] (0,0)--(7,0) node[right] {$t\ (\mathrm{min})$};
+    \draw[diag axis] (0,0)--(0,70) node[above] {$T\ ({}^\circ\mathrm{C})$};
+    \draw[diag curve] (0,20)--(2,40)--(4,40)--(6,60);
+    \foreach \x in {2,4,6} {\node[below] at (\x,0) {\x};}
+    \foreach \y in {20,40,60} {\node[left] at (0,\y) {\y};}
+    \draw[diag guide] (2,0)--(2,40) (4,0)--(4,40) (6,0)--(6,60);
+    \node[above] at (3,42) {mudança de estado};
+\end{tikzpicture}}
+
+\section{Potência térmica e trocas de calor em misturas}
+
+Em muitas questões do ENEM, um aquecedor elétrico, fogão ou painel solar transfere calor de forma contínua durante um tempo $\Delta t$. A rapidez dessa transferência é a \textbf{potência térmica} ($P$):
+
+\begin{equation}
+    P = \frac{Q}{\Delta t} \qquad \Rightarrow \qquad Q = P \Delta t
+\end{equation}
+
+Onde $P$ é medida em watts ($\mathrm{W} = \mathrm{J/s}$), $Q$ em joules ($\mathrm{J}$) e $\Delta t$ em segundos ($\mathrm{s}$). Se todo esse calor aquece uma substância sem mudar seu estado físico, combinamos as duas fórmulas: $P \Delta t = m c \Delta T$.
+
+\subsection*{Exemplo de potência térmica}
+
+Um aquecedor entrega potência útil de $1000\,\mathrm{W}$ para aquecer $0{,}5\,\mathrm{kg}$ de água ($c = 4200\,\mathrm{J/(kg\cdot{}^\circ C)}$) de $20^\circ\mathrm{C}$ até $40^\circ\mathrm{C}$, sem perdas. Primeiro calculamos o calor necessário:
+
+\begin{equation}
+    Q = 0{,}5 \cdot 4200 \cdot (40 - 20) = 42\,000\,\mathrm{J}
+\end{equation}
+
+Depois isolamos o tempo em $P = Q/\Delta t$:
+
+\begin{equation}
+    \Delta t = \frac{Q}{P} = \frac{42\,000}{1000} = 42\,\mathrm{s}
+\end{equation}
+
+Outra situação muito frequente são as \textbf{trocas de calor em misturas} dentro de um recipiente termicamente isolado (sem perdas para o ambiente) e de capacidade térmica desprezível (que não absorve nem cede calor de forma relevante). Nessas condições, quando misturamos água quente com água fria, o calor perdido pela água quente ($Q < 0$, pois sua temperatura cai) é recebido pela água fria ($Q > 0$, pois sua temperatura sobe), até as duas atingirem a mesma temperatura final $T_f$. Pela conservação da energia:
+
+\begin{equation}
+    Q_1 + Q_2 = 0
+\end{equation}
+
+\subsection*{Exemplo de mistura}
+
+Em um recipiente isolado e de capacidade térmica desprezível, misturam-se $100\,\mathrm{g}$ de água a $80^\circ\mathrm{C}$ com $300\,\mathrm{g}$ de água a $20^\circ\mathrm{C}$ ($c = 1\,\mathrm{cal/(g\cdot{}^\circ C)}$). Escrevendo $Q_1 + Q_2 = 0$:
+
+\begin{equation}
+    100 \cdot 1 \cdot (T_f - 80) + 300 \cdot 1 \cdot (T_f - 20) = 0
+\end{equation}
+
+Dividindo toda a equação por $100$ para simplificar:
+
+\begin{equation}
+    (T_f - 80) + 3(T_f - 20) = 0 \quad \Rightarrow \quad 4 T_f - 140 = 0 \quad \Rightarrow \quad T_f = 35^\circ\mathrm{C}
+\end{equation}
+
+Note que $35^\circ\mathrm{C}$ fica mais perto de $20^\circ\mathrm{C}$ do que de $80^\circ\mathrm{C}$, porque havia uma massa maior de água fria.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c30:b01}
+\begin{enumerate}
+    \item Cite uma situação em que a dilatação térmica precisa ser considerada em construções.
+    \item Por que a água demora mais para aquecer do que muitas outras substâncias?
+    \item Durante a fervura da água, por que a temperatura pode permanecer constante?
+    \item Em uma mudança de estado físico, a energia recebida aumenta necessariamente a temperatura? Explique.
+    \item No gráfico de aquecimento, qual é a temperatura aos $2\,\mathrm{min}$? Quanto tempo dura a mudança de estado?
+    \item A amostra continua recebendo energia entre $2$ e $4\,\mathrm{min}$? Explique por que a temperatura não aumenta nesse trecho.
+    \item Use o gráfico para calcular a variação de temperatura entre $4$ e $6\,\mathrm{min}$.
+    \item Para passar um café, uma pessoa aquece $1\,\mathrm{kg}$ de água de $25^\circ\mathrm{C}$ até $100^\circ\mathrm{C}$. Use $c = 4200\,\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$ e calcule o calor necessário, sem contar a fervura.
+    \item Um copo com $200\,\mathrm{g}$ de água é aquecido de $20^\circ\mathrm{C}$ até $70^\circ\mathrm{C}$. Use $c = 1\,\mathrm{cal}/(\mathrm{g}\cdot{}^\circ\mathrm{C})$ e dê a resposta em calorias e em quilocalorias.
+    \item Um quilograma de areia seca ($c \approx 800\,\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$) e um quilograma de água ($c = 4200\,\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$) recebem $42\,000\,\mathrm{J}$ cada um, sem mudar de estado. Isole $\Delta T$ e calcule a variação de temperatura de cada um. Qual esquenta mais?
+    \item Quanta energia é necessária para derreter $2\,\mathrm{kg}$ de gelo a $0^\circ\mathrm{C}$? Use $L = 334\,000\,\mathrm{J/kg}$.
+    \item Para transformar água líquida a $100^\circ\mathrm{C}$ em vapor, sob pressão atmosférica, são necessários cerca de $2\,260\,000\,\mathrm{J/kg}$. Quanta energia vaporiza $0{,}1\,\mathrm{kg}$ de água?
+    \item Compare duas tarefas com $0{,}5\,\mathrm{kg}$ de água: derreter o gelo a $0^\circ\mathrm{C}$ ($L = 334\,000\,\mathrm{J/kg}$) e aquecer a água líquida de $0^\circ\mathrm{C}$ até $80^\circ\mathrm{C}$ ($c = 4200\,\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$). Qual exige mais energia?
+    \item Um bloco de alumínio de $0{,}5\,\mathrm{kg}$ tem calor específico $c = 900\,\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$. Qual é sua capacidade térmica $C$?
+    \item Uma chaleira elétrica transfere calor com potência útil de $1400\,\mathrm{W}$ para $1\,\mathrm{kg}$ de água ($c = 4200\,\mathrm{J}/(\mathrm{kg}\cdot{}^\circ\mathrm{C})$). Quanto tempo leva para aquecer a água de $20^\circ\mathrm{C}$ até $80^\circ\mathrm{C}$, sem perdas?
+    \item Em um recipiente isolado e de capacidade térmica desprezível, misturam-se $300\,\mathrm{g}$ de água a $20^\circ\mathrm{C}$ com $100\,\mathrm{g}$ de água a $100^\circ\mathrm{C}$. Qual é a temperatura final de equilíbrio?
+\end{enumerate}
+\noindent\hyperref[gab:c30:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c30:b02}
+\begin{enumerate}
+\item Para uma estimativa, use os valores arredondados da tabela.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Material} & \textbf{Calor específico} \\ \hline
+Água & $4\,\mathrm{J/(g\cdot{}^\circ C)}$ \\ \hline
+Óleo & $2\,\mathrm{J/(g\cdot{}^\circ C)}$ \\ \hline
+\end{tabular}
+\end{center}
+Um aquecedor entrega $800\,\mathrm{J}$ a $100\,\mathrm{g}$ de cada líquido, inicialmente à mesma temperatura. Sem perdas nem mudança de fase, os aumentos de temperatura da água e do óleo são, respectivamente
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $8^\circ\mathrm{C}$ e $8^\circ\mathrm{C}$. \\
+b) $4^\circ\mathrm{C}$ e $2^\circ\mathrm{C}$. \\
+c) $2^\circ\mathrm{C}$ e $4^\circ\mathrm{C}$. \\
+d) $200^\circ\mathrm{C}$ e $400^\circ\mathrm{C}$. \\
+e) $0^\circ\mathrm{C}$ e $0^\circ\mathrm{C}$. \\
+\end{tabular}
+\end{center}
+\item Em uma caixa térmica, $50\,\mathrm{g}$ de gelo a $0^\circ\mathrm{C}$ derretem, sem variar a temperatura. Adote calor latente de fusão de $334\,\mathrm{J/g}$. A energia absorvida é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $334\,\mathrm{J}$. \\
+b) $1670\,\mathrm{J}$. \\
+c) $6680\,\mathrm{J}$. \\
+d) $16\,700\,\mathrm{J}$. \\
+e) Zero, pois a temperatura não muda. \\
+\end{tabular}
+\end{center}
+\item Uma ponte tem pequenas folgas entre trechos do piso. Em dias quentes, essas folgas permitem que
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) os trechos se dilatem sem pressionar excessivamente uns aos outros. \\
+b) o piso fique a temperatura constante. \\
+c) a ponte não absorva luz solar. \\
+d) o concreto se transforme em líquido. \\
+e) o comprimento dos trechos diminua. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c30:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item dilatação térmica exige folgas em pontes, trilhos e calçadas;
+    \item calor sensível obedece $Q = mc\Delta T$; capacidade térmica do corpo é $C = mc$; uma caloria vale cerca de $4{,}2\,\mathrm{J}$;
+    \item na mudança de estado de uma substância pura sob pressão constante, $Q=mL$; $L$ é a energia por unidade de massa e a temperatura permanece constante durante a transição;
+    \item potência térmica relaciona calor e tempo ($P = Q/\Delta t$), e em misturas termicamente isoladas vale $Q_1 + Q_2 = 0$;
+    \item a água tem alto calor específico; ela se contrai ao ser aquecida entre $0$ e $4^\circ\mathrm{C}$ e aumenta de volume ao congelar, por isso o gelo flutua.
+\end{itemize}
+
+\chapter{Gases ideais e transformações gasosas}
+\label{cap:c31}
+
+\section{Pressão, volume e temperatura}
+
+Um gás é formado por partículas em movimento constante. Quando essas partículas colidem com as paredes do recipiente, exercem pressão.
+
+O comportamento de um gás pode ser estudado por três grandezas principais:
+
+\begin{itemize}
+    \item \textbf{pressão}: ligada às colisões das partículas com as paredes;
+    \item \textbf{volume}: espaço ocupado pelo gás;
+    \item \textbf{temperatura}: relacionada à agitação média das partículas.
+\end{itemize}
+
+Em Física, usamos o modelo de \textbf{gás ideal}: um gás imaginado com partículas muito pequenas, que só interagem quando colidem. Gases reais, como o ar, em pressões e temperaturas do cotidiano, comportam-se de modo parecido. Para uma quantidade fixa de gás ideal, usamos:
+
+\begin{equation}
+    \frac{pV}{T} = \text{constante}
+\end{equation}
+
+A temperatura nessa expressão deve estar em kelvin, porque o zero da escala Kelvin é o zero absoluto (sem valores negativos); em Celsius, o zero é arbitrário e pode gerar divisões por zero ou proporções erradas. Comparando dois momentos, 1 e 2, de uma mesma amostra de gás, a relação fica:
+
+\begin{equation}
+    \frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2}
+\end{equation}
+
+\subsection{Quantidade de matéria e a equação do gás ideal}
+
+A relação anterior pode ser escrita de outra forma, muito usada em tabelas e questões:
+
+\begin{equation}
+    pV = nRT
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $p$ é a pressão do gás;
+    \item $V$ é o volume ocupado pelo gás;
+    \item $T$ é a temperatura, medida em Kelvin;
+    \item $n$ é a quantidade de matéria do gás, também chamada de número de mols. Ela indica quantas ``porções'' de partículas existem na amostra: quanto maior $n$, mais partículas de gás;
+    \item $R$ é a constante universal dos gases. Seu valor não precisa ser memorizado neste nível; ela garante a igualdade entre os dois lados da equação.
+\end{itemize}
+
+Em palavras: pressão vezes volume é proporcional à quantidade de gás e à temperatura. Com mais gás dentro do mesmo recipiente, ou com temperatura mais alta, o produto $pV$ aumenta.
+
+\section{Transformações gasosas}
+
+Algumas transformações recebem nomes especiais. O prefixo ``iso'' significa ``igual''. Quando uma grandeza fica constante, ela sai da relação $pV/T$ e sobra uma relação simples entre as outras duas:
+
+\begin{itemize}
+    \item \textbf{isotérmica}: temperatura constante. Então $p_1 V_1 = p_2 V_2$: pressão e volume são inversamente proporcionais. Essa relação é conhecida como lei de Boyle;
+    \item \textbf{isobárica}: pressão constante. Então $V_1/T_1 = V_2/T_2$: volume e temperatura são diretamente proporcionais;
+    \item \textbf{isovolumétrica} (também chamada de isocórica ou isométrica): volume constante. Então $p_1/T_1 = p_2/T_2$: pressão e temperatura são diretamente proporcionais.
+\end{itemize}
+
+Um spray aquecido ao Sol tem volume praticamente fixo; por isso, sua pressão interna aumenta com a temperatura. Uma seringa com a ponta tampada mostra que diminuir o volume pode aumentar a pressão. Esses exemplos ajudam a ligar a teoria a situações concretas.
+
+\subsection*{Exemplo}
+
+Uma seringa tampada contém ar a $1\,\mathrm{atm}$, ocupando $20\,\mathrm{mL}$. O êmbolo é empurrado devagar, sem mudar a temperatura, até o ar ocupar $10\,\mathrm{mL}$. Na transformação isotérmica:
+
+\begin{equation}
+    p_1 V_1 = p_2 V_2 \quad \Rightarrow \quad 1 \cdot 20 = p_2 \cdot 10 \quad \Rightarrow \quad p_2 = 2\,\mathrm{atm}
+\end{equation}
+
+O volume caiu à metade e a pressão dobrou. Nesse caso, podemos usar quaisquer unidades de pressão e de volume, desde que sejam as mesmas nos dois lados.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=0.85cm,alt={Gráfico de pressão por volume numa transformação isotérmica: a pressão diminui quando o volume aumenta, mantendo constante o produto pressão vezes volume.}]
+    \draw[diag axis] (0,0) -- (6.6,0) node[right] {volume};
+    \draw[diag axis] (0,0) -- (0,5.4) node[above] {pressão};
+    \draw[diag curve,domain=0.8:5.8,samples=100] plot (\x,{3.8/\x});
+    \node[diag note,anchor=west] at (2.7,3.6) {transformação isotérmica\\temperatura constante};
+\end{tikzpicture}
+}
+\begin{center}\textit{Volume menor, pressão maior; volume maior, pressão menor.}\end{center}
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c31:b01}
+\begin{enumerate}
+    \item Por que a temperatura deve ser usada em Kelvin nas leis dos gases?
+    \item O que acontece com a pressão de um gás quando seu volume diminui, mantendo a temperatura constante?
+    \item Cite uma situação cotidiana que envolva expansão ou compressão de gases.
+    \item Por que uma lata de aerossol não deve ser deixada em local muito quente?
+    \item Uma lata de aerossol fechada contém gás a $3\,\mathrm{atm}$ e $27^\circ\mathrm{C}$. Ela fica dentro de um carro ao Sol e chega a $57^\circ\mathrm{C}$. O volume da lata não muda. Converta as temperaturas para kelvin e calcule a nova pressão.
+    \item Uma seringa com o êmbolo livre contém $30\,\mathrm{mL}$ de ar a $27^\circ\mathrm{C}$. A pressão do ar dentro dela continua igual à de fora. O ar é aquecido até $127^\circ\mathrm{C}$. Qual é o novo volume?
+    \item Uma amostra de gás ocupa $10\,\mathrm{L}$ a $1\,\mathrm{atm}$ e $300\,\mathrm{K}$. Depois, sua pressão passa a $2\,\mathrm{atm}$ e sua temperatura a $600\,\mathrm{K}$. Use $\frac{p_1V_1}{T_1}=\frac{p_2V_2}{T_2}$ para calcular o novo volume.
+    \item Um recipiente rígido, mantido à mesma temperatura, recebe mais gás até a quantidade de matéria $n$ dobrar. Use $pV = nRT$ para dizer o que acontece com a pressão.
+\end{enumerate}
+\noindent\hyperref[gab:c31:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c31:b02}
+\begin{enumerate}
+\item Uma seringa tampada tem seu êmbolo comprimido lentamente. A quantidade de gás não muda, e os dados estão na tabela.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|l|}
+\hline
+\textbf{Situação} & \textbf{Pressão} & \textbf{Volume} & \textbf{Temperatura} \\ \hline
+Inicial & $1\,\mathrm{atm}$ & $60\,\mathrm{mL}$ & $300\,\mathrm{K}$ \\ \hline
+Final & ? & $20\,\mathrm{mL}$ & $300\,\mathrm{K}$ \\ \hline
+\end{tabular}
+\end{center}
+Tratando o ar como gás ideal, a pressão final é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $1/3\,\mathrm{atm}$. \\
+b) $1\,\mathrm{atm}$. \\
+c) $2\,\mathrm{atm}$. \\
+d) $60\,\mathrm{atm}$. \\
+e) $3\,\mathrm{atm}$. \\
+\end{tabular}
+\end{center}
+\item Um recipiente rígido e fechado contém gás ideal a $300\,\mathrm{K}$ e $2\,\mathrm{atm}$. Ao aquecê-lo até $450\,\mathrm{K}$, sem vazamento, a pressão passa a
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $1\,\mathrm{atm}$. \\
+b) $3\,\mathrm{atm}$. \\
+c) $4\,\mathrm{atm}$. \\
+d) $6\,\mathrm{atm}$. \\
+e) $150\,\mathrm{atm}$. \\
+\end{tabular}
+\end{center}
+\item Um balão flexível é aquecido de $300\,\mathrm{K}$ a $360\,\mathrm{K}$. A quantidade de gás e a pressão permanecem constantes. Se o volume inicial era $5\,\mathrm{L}$, o volume final é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $4\,\mathrm{L}$. \\
+b) $5\,\mathrm{L}$. \\
+c) $6\,\mathrm{L}$. \\
+d) $10\,\mathrm{L}$. \\
+e) $60\,\mathrm{L}$. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c31:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item gases ideais seguem $pV = nRT$, em que $n$ é a quantidade de gás (em mols) e $R$ é a constante universal dos gases;
+    \item temperatura em gases deve ser usada em Kelvin;
+    \item na isotérmica, $p_1V_1 = p_2V_2$; na isobárica, $V/T$ é constante; na isovolumétrica, $p/T$ é constante;
+    \item reduzir o volume de um gás aumenta a pressão, quando a temperatura se mantém constante.
+\end{itemize}
+
+\chapter{Leis da Termodinâmica, máquinas térmicas e ciclo de Carnot}
+\label{cap:c32}
+
+\section{Primeira lei da Termodinâmica}
+
+A Termodinâmica estuda relações entre calor, trabalho, temperatura e energia interna.
+
+A \textbf{primeira lei da Termodinâmica} expressa a conservação da energia:
+
+\begin{equation}
+    \Delta U = Q - W
+\end{equation}
+
+Nessa forma, $\Delta U$ é a variação da energia interna, $Q$ é o calor recebido pelo sistema e $W$ é o trabalho realizado pelo sistema.
+
+Se um gás recebe calor, essa energia pode aumentar sua temperatura, expandir o gás ou fazer as duas coisas ao mesmo tempo.
+
+O sinal das grandezas depende da convenção adotada. Nesta apostila, estamos usando $W$ como o trabalho realizado pelo sistema. Assim, se o gás se expande e empurra um êmbolo, ele realiza trabalho ($W > 0$) e parte da energia recebida pode sair nessa forma. Se o gás é comprimido por uma força externa, o ambiente realiza trabalho sobre ele ($W < 0$). Em um gás ideal, aumento de energia interna ($\Delta U > 0$) significa aumento de temperatura, e queda de energia interna ($\Delta U < 0$) significa resfriamento.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Situação} & \textbf{Efeito possível} & \textbf{Leitura física} \\ \hline
+Gás recebe calor & $U$ pode aumentar ($\Delta U > 0$) & partículas ficam mais agitadas \\ \hline
+Gás se expande & realiza trabalho & empurra o meio externo \\ \hline
+Gás é comprimido & recebe trabalho do meio & pode aquecer \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection*{Exemplo}
+
+Um gás recebe $500\,\mathrm{J}$ de calor e realiza $200\,\mathrm{J}$ de trabalho ao se expandir.
+
+\begin{equation}
+    \Delta U = 500 - 200 = 300\,\mathrm{J}
+\end{equation}
+
+A energia interna aumenta $300\,\mathrm{J}$. A energia não desapareceu: parte ficou no gás, e parte foi transferida como trabalho.
+
+\section{Segunda lei e máquinas térmicas}
+
+A \textbf{segunda lei da Termodinâmica} mostra que nem todo calor recebido por uma máquina pode ser transformado em trabalho útil. Sempre há rejeição de parte da energia para uma fonte fria.
+
+Uma máquina térmica opera entre uma \textbf{fonte quente} e uma \textbf{fonte fria}. Em um motor de carro, a fonte quente é a queima do combustível dentro do motor; a fonte fria é o ar do ambiente, que recebe os gases do escapamento e o calor do radiador. A máquina recebe calor da fonte quente, transforma parte em trabalho e rejeita o restante.
+
+Chamamos de $Q_q$ o calor recebido da fonte quente, de $W$ o trabalho realizado e de $Q_f$ o calor rejeitado para a fonte fria. Pela conservação da energia, a cada ciclo:
+
+\begin{equation}
+    Q_q = W + Q_f
+\end{equation}
+
+O rendimento compara o trabalho obtido com o calor recebido:
+
+\begin{equation}
+    \eta = \frac{W}{Q_q}
+\end{equation}
+
+Por exemplo, se um motor recebe $1000\,\mathrm{J}$ da fonte quente e realiza $300\,\mathrm{J}$ de trabalho, seu rendimento é $\eta = 300/1000 = 0{,}30$, ou $30\%$. Os outros $700\,\mathrm{J}$ são rejeitados para a fonte fria.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Máquina térmica recebendo calor da fonte quente, entregando trabalho e rejeitando calor à fonte fria.}]
+    \node[diag box,fill=figRed!12,draw=figRed,minimum width=3.2cm] (quente) at (2,4.8) {fonte quente};
+    \node[diag box,minimum width=2.8cm] (maq) at (2,2.6) {máquina};
+    \node[diag box,fill=figBlue!12,draw=figBlue,minimum width=3.2cm] (fria) at (2,0.4) {fonte fria};
+    \draw[diag flow,draw=figRed] (quente.south) -- (maq.north) node[midway,left=5pt] {$Q_q$};
+    \draw[diag flow,draw=figBlue] (maq.south) -- (fria.north) node[midway,left=5pt] {$Q_f$};
+    \draw[diag flow,draw=figGreen] (maq.east) -- (6,2.6) node[midway,above] {$W$};
+    \node[anchor=north] at (4.7,2.4) {trabalho};
+\end{tikzpicture}
+}
+
+O ciclo de Carnot é um modelo ideal de máquina térmica. Ele não representa uma máquina real perfeita, mas serve como limite teórico para comparar rendimentos.
+
+Máquinas térmicas aparecem em motores a combustão, usinas termoelétricas e outros sistemas que transformam energia térmica em trabalho. Refrigeradores e aparelhos de ar-condicionado fazem um processo relacionado, mas com objetivo diferente: usam trabalho externo para retirar calor de uma região mais fria e rejeitá-lo para uma região mais quente.
+
+O ciclo de Carnot estabelece o maior rendimento possível para uma máquina térmica cíclica entre duas fontes. O que importa é a razão entre as temperaturas absolutas, medidas em kelvin, e não apenas sua diferença. Chamamos de $T_q$ a temperatura da fonte quente e de $T_f$ a da fonte fria. O rendimento máximo $\eta_{\mathrm{C}}$ é:
+
+\begin{equation}
+    \eta_{\mathrm{C}}=1-\frac{T_f}{T_q}
+\end{equation}
+
+As temperaturas precisam estar em kelvin, com $T_q>T_f>0$. Entre $600\,\mathrm{K}$ e $300\,\mathrm{K}$, o limite é $1-300/600=0{,}50$, ou $50\%$. Entre $1000\,\mathrm{K}$ e $600\,\mathrm{K}$, ele é $40\%$, embora a diferença de temperaturas seja maior.
+
+Mantendo a fonte fria na mesma temperatura, aquecer mais a fonte quente aumenta o limite de rendimento. Mantendo a quente fixa, resfriar a fria também aumenta esse limite. Só uma máquina \textbf{reversível} chegaria ao limite de Carnot. Reversível quer dizer que o ciclo poderia ser feito ao contrário, passo a passo, sem atrito e com o calor passando apenas entre corpos quase à mesma temperatura. Mesmo essa máquina ideal entrega calor à fonte fria: isso faz parte do ciclo, e não é uma falha. Uma máquina real tem perdas a mais, como o atrito e o calor que passa entre corpos com grande diferença de temperatura, e por isso fica abaixo do limite.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c32:b01}
+\begin{enumerate}
+    \item O que a primeira lei da Termodinâmica tem a ver com conservação da energia?
+    \item Por que uma máquina térmica real não transforma todo calor recebido em trabalho?
+    \item Cite um equipamento que funcione com transformações de energia térmica.
+    \item Em uma máquina térmica, o que representa o calor rejeitado para a fonte fria?
+    \item Compare os limites de rendimento de duas máquinas: A opera entre $400\,\mathrm{K}$ e $300\,\mathrm{K}$; B, entre $1000\,\mathrm{K}$ e $800\,\mathrm{K}$. Qual tem maior limite? Basta comparar a diferença de temperaturas?
+    \item Um gás recebe $800\,\mathrm{J}$ de calor e realiza $300\,\mathrm{J}$ de trabalho ao se expandir. Qual é a variação de sua energia interna?
+    \item Um gás recebe $400\,\mathrm{J}$ de calor e, ao se expandir, realiza exatamente $400\,\mathrm{J}$ de trabalho. O que acontece com sua energia interna?
+    \item Um gás é comprimido rapidamente, sem tempo de trocar calor ($Q = 0$). O meio externo realiza $200\,\mathrm{J}$ de trabalho sobre ele. Na convenção desta apostila, isso corresponde a $W = -200\,\mathrm{J}$. Calcule $\Delta U$ e diga se o gás tende a esquentar ou esfriar.
+    \item Um motor recebe $2000\,\mathrm{J}$ da fonte quente em cada ciclo e rejeita $1500\,\mathrm{J}$ para a fonte fria. Calcule o trabalho realizado e o rendimento.
+    \item Uma usina termoelétrica tem rendimento de $35\%$ e recebe $1000\,\mathrm{MJ}$ de energia do combustível. Quanto vira trabalho e quanto é rejeitado como calor?
+\end{enumerate}
+\noindent\hyperref[gab:c32:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c32:b02}
+\begin{enumerate}
+\item Duas máquinas térmicas operam em ciclos completos e têm os dados da tabela.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Máquina por ciclo} & \textbf{Calor recebido} & \textbf{Trabalho realizado} \\ \hline
+I & $1000\,\mathrm{J}$ & $250\,\mathrm{J}$ \\ \hline
+II & $800\,\mathrm{J}$ & $240\,\mathrm{J}$ \\ \hline
+\end{tabular}
+\end{center}
+Qual tem maior rendimento?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) I, porque recebe mais calor. \\
+b) I, porque realiza mais trabalho por ciclo. \\
+c) As duas têm o mesmo rendimento. \\
+d) II, porque transforma $30\%$ do calor recebido em trabalho. \\
+e) II, porque rejeita todo o calor recebido. \\
+\end{tabular}
+\end{center}
+\item Um gás recebe $500\,\mathrm{J}$ de calor e realiza $180\,\mathrm{J}$ de trabalho ao empurrar um êmbolo. A variação de sua energia interna é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $320\,\mathrm{J}$. \\
+b) $680\,\mathrm{J}$. \\
+c) $180\,\mathrm{J}$. \\
+d) $500\,\mathrm{J}$. \\
+e) $-320\,\mathrm{J}$. \\
+\end{tabular}
+\end{center}
+\item Uma máquina opera entre fontes a $600\,\mathrm{K}$ e $360\,\mathrm{K}$. Uma propaganda promete rendimento de $50\%$. Segundo o limite de Carnot, essa promessa é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) possível, pois o limite é $60\%$. \\
+b) possível, pois toda máquina chega a $100\%$. \\
+c) impossível, pois o limite é $40\%$. \\
+d) impossível, pois o rendimento deve ser zero. \\
+e) possível se as temperaturas forem convertidas para Celsius. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c32:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item a primeira lei da Termodinâmica expressa conservação da energia;
+    \item máquinas térmicas convertem parte do calor em trabalho: $Q_q = W + Q_f$ e $\eta = W/Q_q$;
+    \item a segunda lei impõe limites ao rendimento;
+    \item o ciclo de Carnot define um rendimento máximo teórico;
+    \item máquinas reais sempre apresentam perdas.
+\end{itemize}
+
+\chapter{Fenômenos térmicos do cotidiano, clima e ciclo da água}
+\label{cap:c33}
+
+\section{Calor no ambiente}
+
+Fenômenos térmicos aparecem em roupas, alimentos, construções, clima e saúde. Uma roupa escura absorve mais radiação solar do que uma roupa clara. Uma garrafa térmica reduz trocas de calor. Uma casa bem ventilada pode ficar mais confortável porque facilita a circulação do ar.
+
+Entender calor também ajuda a interpretar notícias sobre ondas de calor, ilhas de calor urbanas, secas, umidade relativa do ar e consumo de energia elétrica.
+
+Em cidades, materiais como asfalto e concreto podem absorver bastante radiação solar e liberar calor lentamente. Quando há pouca arborização e pouca ventilação, a sensação térmica pode aumentar. Esse fenômeno se relaciona às chamadas ilhas de calor urbanas.
+
+Medidas simples ajudam a reduzir desconforto térmico: sombreamento, telhados claros, ventilação cruzada, arborização e uso adequado de materiais. Essas medidas não eliminam o calor, mas alteram as trocas de energia entre ambiente, construções e pessoas.
+
+\section{Calor e estiagem na Baixada Cuiabana}
+
+Quem mora na Baixada Cuiabana conhece bem os meses quentes e secos do fim do inverno. Os dados do INMET ajudam a ler esse período com olhar de Física. Em setembro de 2023, a estação de Cuiabá registrou $35{,}5\,\mathrm{mm}$ de chuva, contra $50{,}5\,\mathrm{mm}$ da normal climatológica de setembro. A média das máximas do mês foi $38{,}8^\circ\mathrm{C}$, ou seja, $3{,}2^\circ\mathrm{C}$ acima da normal. Um milímetro de chuva corresponde a uma camada de água de $1\,\mathrm{mm}$ de altura sobre o chão, se ela não escoasse nem evaporasse.
+
+\subsection*{Sombra no trajeto}
+
+Ao meio-dia, quem caminha ao Sol recebe radiação solar diretamente no corpo. Na sombra de uma árvore, essa radiação direta é bloqueada. O asfalto escuro absorve muita radiação durante o dia e esquenta; depois, ele aquece o ar próximo por condução e convecção e ainda emite radiação infravermelha. Por isso, uma calçada sombreada e longe do asfalto costuma ser mais confortável do que o caminho ao Sol, mesmo com a mesma temperatura do ar.
+
+\subsection*{Ar seco e suor}
+
+O corpo se resfria quando o suor evapora: a evaporação retira energia da pele. Com o ar seco, a evaporação é rápida, e muitas vezes nem percebemos que suamos. O corpo perde água sem que a pessoa sinta a roupa molhada. A evaporação depende também da ventilação e da quantidade de vapor de água no ar.
+
+\subsection*{Fumaça das queimadas}
+
+Na estiagem, as queimadas lançam fumaça no ar. As pequenas partículas da fumaça absorvem e espalham, isto é, desviam em várias direções, parte da luz do Sol. As partículas mais finas desviam mais a luz azul do que a vermelha. Depois de atravessar uma camada grossa de fumaça, a luz que chega aos nossos olhos tem pouco azul. Por isso, nesses dias, o Sol aparece alaranjado ou avermelhado e o céu fica acinzentado.
+
+\section{Ciclo da água}
+
+O ciclo da água envolve evaporação, condensação, formação de nuvens, precipitação e escoamento. A energia solar aquece superfícies e favorece a evaporação. Quando o vapor de água encontra regiões mais frias, pode condensar e formar gotículas.
+
+Esse processo está ligado a clima, agricultura, abastecimento, enchentes e estiagens. No ENEM, pode aparecer em questões que misturam Física, Geografia, Biologia e interpretação de gráficos.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Ciclo da água: evaporação da água para a atmosfera, condensação em nuvem e precipitação de volta à superfície.}]
+    \filldraw[fill=figBlue!10,draw=figBlue] (0,0) rectangle (7.5,0.65);
+    \node[text=figBlue] at (1.1,0.32) {água};
+    \filldraw[fill=figWarm!20,draw=figWarm] (6.5,4.2) circle (0.35);
+    \foreach \a in {0,45,90,135,180,225,270,315} {
+        \draw[draw=figWarm] (6.5,4.2) ++(\a:0.45) -- ++(\a:0.23);
+    }
+    \draw[diag flow,draw=figWarm] (1.5,0.8) .. controls (1.7,1.9) and (2.4,2.8) .. (3,3.1);
+    \node[anchor=east] at (1.5,2) {evaporação};
+    \draw[fill=figLight!25] (2.7,3.2)
+        .. controls (2.4,3.75) and (3.1,3.9) .. (3.45,3.75)
+        .. controls (3.6,4.25) and (4.3,4.25) .. (4.5,3.8)
+        .. controls (5.2,4) and (5.6,3.45) .. (5.05,3.2) -- cycle;
+    \node[anchor=south] at (3.9,4.35) {condensação};
+    \foreach \x in {3.5,4.1,4.7} {
+        \draw[diag flow,draw=figBlue] (\x,2.95) -- (\x-0.25,0.9);
+    }
+    \node[anchor=west] at (5.15,1.85) {precipitação};
+\end{tikzpicture}
+}
+
+\section{Efeito estufa}
+
+O \textbf{efeito estufa} é um fenômeno natural essencial para a vida na Terra. Grande parte da luz visível que vem do Sol atravessa a atmosfera sem dificuldade e aquece o solo e os oceanos. A superfície terrestre aquecida emite energia de volta para o espaço, principalmente na forma de \textbf{radiação infravermelha}.
+
+Certos gases presentes na atmosfera — como vapor de água, dióxido de carbono ($\mathrm{CO_2}$) e metano ($\mathrm{CH_4}$) — deixam passar a luz visível, mas absorvem parte da radiação infravermelha emitida pela superfície e a reemitem em todas as direções, inclusive de volta para o solo. Sem esse efeito natural, a temperatura média da Terra seria bem abaixo de $0^\circ\mathrm{C}$.
+
+O problema ambiental atual é a \textbf{intensificação do efeito estufa}: a queima de combustíveis fósseis, o desmatamento e as queimadas aumentam a concentração desses gases na atmosfera, fazendo o planeta reter mais energia e elevando a temperatura média global (aquecimento global). Um cuidado clássico para o ENEM: não confunda o efeito estufa com o \emph{buraco na camada de ozônio}. A camada de ozônio filtra radiação ultravioleta; o aquecimento global está ligado principalmente ao aumento dos gases de efeito estufa que absorvem radiação infravermelha.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c33:b01}
+\begin{enumerate}
+    \item Explique por que roupas claras costumam ser mais confortáveis sob Sol forte.
+    \item Como a evaporação participa do ciclo da água?
+    \item Cite uma medida arquitetônica simples que pode reduzir aquecimento interno em uma casa.
+    \item Por que fenômenos térmicos são importantes para discutir clima e consumo de energia?
+    \item Em uma questão com gráfico climático, que informações físicas podem aparecer além da temperatura?
+    \item (ENEM 2024, adaptado) Iglus são habitações em formato hemisférico, construídas com blocos de neve compactada em regiões muito frias. Embora a temperatura externa fique muito abaixo de $0^\circ\mathrm{C}$, o interior dessas habitações é aquecido principalmente pelo calor corporal dos moradores, e a água guardada lá dentro permanece líquida. Por isso, para fazer gelo dentro do iglu, os moradores precisam de uma geladeira. A geladeira é necessária porque
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) a temperatura interna do iglu é maior que a temperatura de solidificação da água. \\
+            b) a umidade dentro do iglu dificulta a mudança de fase da água. \\
+            c) o ar dentro do iglu é isolante térmico, dificultando a perda de calor pela água. \\
+            d) a temperatura uniforme no interior do iglu impede correntes de convecção. \\
+            e) a pressão do ar no interior do iglu é baixa, dificultando a solidificação da água.
+        \end{tabular}
+    \end{center}
+    \item Pelos dados do INMET, choveu $35{,}5\,\mathrm{mm}$ em Cuiabá em setembro de 2023, contra $50{,}5\,\mathrm{mm}$ da normal climatológica. Quantos milímetros faltaram? Que porcentagem da normal isso representa?
+    \item Duas pessoas fazem o mesmo trajeto ao meio-dia, em Cuiabá: uma pela calçada sombreada por árvores, outra pela beira do asfalto ao Sol. Use os modos de transferência de calor para explicar qual delas recebe mais energia.
+    \item Em dias de fumaça de queimadas, o Sol aparece avermelhado mesmo ao meio-dia. Explique esse fenômeno usando a ideia de que as partículas da fumaça desviam a luz.
+    \item Explique o papel da radiação visível e da radiação infravermelha no efeito estufa, e diferencie o efeito estufa natural de sua intensificação.
+\end{enumerate}
+\noindent\hyperref[gab:c33:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c33:b03}
+\begin{enumerate}
+\item Em uma comparação hipotética de dois trechos na Baixada Cuiabana, a temperatura do ar é a mesma, conforme a tabela.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Trecho do trajeto} & \textbf{Temperatura do ar} & \textbf{Exposição} \\ \hline
+A & $34^\circ\mathrm{C}$ & Sol direto \\ \hline
+B & $34^\circ\mathrm{C}$ & Sombra de árvores \\ \hline
+\end{tabular}
+\end{center}
+Por que uma pessoa pode receber menos energia térmica no trecho B?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) A sombra torna nula a temperatura do ar. \\
+b) As copas bloqueiam parte da radiação solar que atingiria o corpo. \\
+c) O ar deixa de conduzir calor. \\
+d) O corpo para de emitir radiação. \\
+e) A sombra elimina a umidade. \\
+\end{tabular}
+\end{center}
+\item Uma camiseta úmida seca mais depressa em ar seco e com vento do que em ar úmido e parado, mantendo as demais condições. O vento favorece a secagem porque
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) transforma água em gelo. \\
+b) impede a transferência de calor. \\
+c) aumenta a massa de água na roupa. \\
+d) faz a água ferver a qualquer temperatura. \\
+e) remove o ar úmido próximo ao tecido, favorecendo a evaporação. \\
+\end{tabular}
+\end{center}
+\item Após a passagem sobre uma região úmida, uma massa de ar sobe e esfria. Gotículas aparecem e formam nuvens. A mudança de estado envolvida é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) fusão. \\
+b) sublimação. \\
+c) vaporização. \\
+d) condensação. \\
+e) solidificação. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c33:b03]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item roupas claras refletem mais radiação solar que roupas escuras;
+    \item o ciclo da água depende de evaporação, condensação e precipitação;
+    \item o efeito estufa natural mantém a Terra aquecida pela absorção de infravermelho na atmosfera; seu excesso causa o aquecimento global;
+    \item ilhas de calor urbanas aumentam temperatura em cidades;
+    \item fenômenos térmicos conectam Física, clima e consumo de energia.
+\end{itemize}
+
+\section*{Resumo da parte}
+
+Temperatura mede agitação média das partículas, enquanto calor é energia transferida por diferença de temperatura. Essa transferência pode ocorrer por condução, convecção ou radiação. A Termologia também explica dilatação, mudanças de estado, comportamento dos gases, máquinas térmicas e fenômenos ambientais ligados ao clima e à água.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c33:b02}
+\begin{enumerate}
+    \item Relacione temperatura, calor e energia interna em uma frase.
+    \item Cite os três modos de transferência de calor com um exemplo de cada.
+    \item Por que a água é importante tanto no ciclo da água quanto no armazenamento térmico?
+\end{enumerate}
+\noindent\hyperref[gab:c33:b02]{Conferir o gabarito destas atividades.}

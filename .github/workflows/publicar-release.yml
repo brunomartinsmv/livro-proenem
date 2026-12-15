@@ -1,0 +1,73 @@
+name: Publicar release da apostila
+
+on:
+  push:
+    tags:
+      - 'v[0-9]*.[0-9]*.[0-9]*'
+
+permissions:
+  contents: read
+
+jobs:
+  compilar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    container:
+      # TeX Live 2026, imagem completa de 2026-11-22 (Island of TeX).
+      image: texlive/texlive@sha256:b20c42c2a5b1be892c26e6d3b896e9aa20350528ddd0d4444d23e5925ea1545d
+    steps:
+      - name: Obter fontes
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Compilar edição de impressão
+        env:
+          VERSAO_LIVRO: ${{ github.ref_name }}
+        run: latexmk -pdf -halt-on-error -interaction=nonstopmode src/main.tex
+      - name: Compilar edição com marcação estrutural
+        env:
+          VERSAO_LIVRO: ${{ github.ref_name }}
+        run: latexmk -lualatex -halt-on-error -interaction=nonstopmode src/leitura_marcada.tex
+      - name: Enviar PDFs como artefato
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: apostila-pdfs
+          path: |
+            build/main.pdf
+            build/leitura_marcada.pdf
+          if-no-files-found: error
+          retention-days: 1
+
+  release:
+    needs: compilar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Baixar PDFs compilados
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: apostila-pdfs
+          path: dist
+      - name: Publicar ou atualizar Release no GitHub
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/main.pdf dist/leitura_marcada.pdf \
+              --clobber \
+              --repo "$GITHUB_REPOSITORY"
+          else
+            extra=()
+            if [[ "$TAG" == *-* ]]; then
+              extra+=(--prerelease)
+            fi
+            gh release create "$TAG" dist/main.pdf dist/leitura_marcada.pdf \
+              --title "Física Básica $TAG" \
+              --generate-notes \
+              --repo "$GITHUB_REPOSITORY" \
+              "${extra[@]}"
+          fi

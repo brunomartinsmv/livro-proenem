@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão didática da apostila Física Básica · 2026-10-16</title>
+<style>
+  :root {
+    --fg: var(--foreground, #1d2125);
+    --mut: var(--muted-foreground, #5d6670);
+    --bd: var(--border, #d9dde2);
+    --cardbg: var(--card, #f6f7f9);
+    --acc: var(--chart-1, #2f6db5);
+    --a: var(--destructive, #b3402f);
+    --b: var(--warning, #a8700a);
+    --c: var(--info, #2f6db5);
+    --ok: var(--success, #2e7d4f);
+    --rad: var(--radius, 8px);
+  }
+  body { margin: 0; color: var(--fg); font-family: var(--font-sans, system-ui, -apple-system, "Segoe UI", sans-serif); line-height: 1.5; font-size: 15px; }
+  main { max-width: 980px; margin: 0 auto; }
+  h1 { font-size: 1.35rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 .6rem; padding-bottom: .3rem; border-bottom: 1px solid var(--bd); }
+  h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+  p { margin: .5rem 0; }
+  .sub { color: var(--mut); margin: 0 0 1rem; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .6rem; margin: 1rem 0; }
+  .kpi { background: var(--cardbg); border-radius: var(--rad); padding: .75rem .9rem; }
+  .kpi b { display: block; font-size: 1.45rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .kpi span { color: var(--mut); font-size: .85rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th, td { text-align: left; vertical-align: top; padding: .45rem .5rem; border-bottom: 1px solid var(--bd); }
+  th { font-weight: 600; color: var(--mut); font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .tag { display: inline-block; font-size: .72rem; font-weight: 700; padding: .05rem .4rem; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+  .tA { color: var(--a); } .tB { color: var(--b); } .tC { color: var(--c); }
+  .bar { height: 10px; border-radius: 5px; background: var(--acc); display: inline-block; vertical-align: middle; }
+  .filters { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 .8rem; }
+  .filters button { font: inherit; font-size: .82rem; padding: .25rem .65rem; border-radius: 999px; border: 1px solid var(--bd); background: transparent; color: var(--fg); cursor: pointer; }
+  .filters button[aria-pressed="true"] { background: var(--fg); color: var(--background, #fff); border-color: var(--fg); }
+  .find td:first-child { white-space: nowrap; font-family: var(--font-mono, ui-monospace, monospace); font-size: .82rem; }
+  .find .where { color: var(--mut); font-size: .8rem; display: block; margin-top: .2rem; }
+  ul { margin: .4rem 0 .4rem 1.2rem; padding: 0; }
+  li { margin: .2rem 0; }
+  code { font-family: var(--font-mono, ui-monospace, monospace); font-size: .85em; background: var(--code-background, #eef0f3); padding: 0 .25rem; border-radius: 4px; }
+  .ok { color: var(--ok); font-weight: 600; }
+  .note { background: var(--cardbg); border-radius: var(--rad); padding: .8rem 1rem; margin: .8rem 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 640px) { .two { grid-template-columns: 1fr; } .hide-sm { display: none; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Revisão didática da apostila Física Básica</h1>
+<p class="sub">16 de outubro de 2026 · branch <code>revisao/didatica-2026-10-16</code>, criado a partir de <code>main</code> em <code>3f267e4</code> · alterações ainda não commitadas</p>
+
+<p>Li o miolo inteiro: as 8 partes, os 38 capítulos, as 228 atividades do miolo, o gabarito e os pré-textuais. A pergunta foi uma só: <b>um estudante que vê Física pela primeira vez consegue acompanhar cada passo?</b> A apostila já tem o tom certo, uma boa sequência e contexto local (a Miguel Sutil, a Baixada Cuiabana). Também já passou por uma auditoria de conteúdo, A01–A30. O problema mais recorrente era outro: símbolos e operações usados antes de serem explicados, fórmulas apresentadas sem nenhum exemplo resolvido e resumos que cobravam conteúdo que o capítulo não ensinava.</p>
+
+<div class="kpis">
+  <div class="kpi"><b>44</b><span>achados, todos tratados</span></div>
+  <div class="kpi"><b>13 · 24 · 7</b><span>prioridade A · B · C</span></div>
+  <div class="kpi"><b>33</b><span>exemplos numéricos novos</span></div>
+  <div class="kpi"><b>228 → 233</b><span>atividades, com 233 respostas</span></div>
+  <div class="kpi"><b>13 → 46</b><span>fórmulas na lista comentada</span></div>
+  <div class="kpi"><b>188 → 203</b><span>páginas na edição de impressão</span></div>
+</div>
+
+<h2>Como ler as prioridades</h2>
+<table>
+  <tr><th>Nível</th><th>Critério</th><th class="num">Achados</th></tr>
+  <tr><td><span class="tag tA">A</span></td><td>Um conceito, símbolo ou operação é usado sem ter sido explicado, ou um resumo cobra algo que o capítulo não ensinou. O estudante fica sem saída.</td><td class="num">13</td></tr>
+  <tr><td><span class="tag tB">B</span></td><td>A explicação existe, mas faltam um exemplo resolvido, o significado intuitivo da fórmula, as unidades ou um passo intermediário. AGENTS.md pede fenômeno, exemplo e significado de cada símbolo antes de cada fórmula.</td><td class="num">24</td></tr>
+  <tr><td><span class="tag tC">C</span></td><td>Consistência entre corpo, resumo e gabarito; tipografia; estrutura do PDF.</td><td class="num">7</td></tr>
+</table>
+
+<h2>Distribuição por parte</h2>
+<table>
+  <tr><th>Parte</th><th class="num">A</th><th class="num">B</th><th class="num">C</th><th class="num">Total</th><th class="hide-sm"></th></tr>
+  <tr><td>Ferramentas básicas (Fundamentos)</td><td class="num">4</td><td class="num">2</td><td class="num">1</td><td class="num">7</td><td class="hide-sm"><span class="bar" style="width:70px"></span></td></tr>
+  <tr><td>Movimento, forças e equilíbrio</td><td class="num">1</td><td class="num">8</td><td class="num">0</td><td class="num">9</td><td class="hide-sm"><span class="bar" style="width:90px"></span></td></tr>
+  <tr><td>Trabalho, energia e potência</td><td class="num">2</td><td class="num">3</td><td class="num">0</td><td class="num">5</td><td class="hide-sm"><span class="bar" style="width:50px"></span></td></tr>
+  <tr><td>Gravitação e Universo</td><td class="num">0</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="hide-sm"><span class="bar" style="width:20px"></span></td></tr>
+  <tr><td>Eletricidade e magnetismo</td><td class="num">1</td><td class="num">3</td><td class="num">0</td><td class="num">4</td><td class="hide-sm"><span class="bar" style="width:40px"></span></td></tr>
+  <tr><td>Ondas, óptica e radiação</td><td class="num">1</td><td class="num">3</td><td class="num">0</td><td class="num">4</td><td class="hide-sm"><span class="bar" style="width:40px"></span></td></tr>
+  <tr><td>Calor e Termodinâmica</td><td class="num">4</td><td class="num">3</td><td class="num">0</td><td class="num">7</td><td class="hide-sm"><span class="bar" style="width:70px"></span></td></tr>
+  <tr><td>Fechamento, gabarito e PDF</td><td class="num">0</td><td class="num">0</td><td class="num">6</td><td class="num">6</td><td class="hide-sm"><span class="bar" style="width:60px"></span></td></tr>
+</table>
+
+<h2>Achados e o que foi feito</h2>
+<div class="filters" role="group" aria-label="Filtrar achados">
+  <button type="button" data-f="all" aria-pressed="true">Todos (44)</button>
+  <button type="button" data-f="A" aria-pressed="false">Prioridade A</button>
+  <button type="button" data-f="B" aria-pressed="false">Prioridade B</button>
+  <button type="button" data-f="C" aria-pressed="false">Prioridade C</button>
+</div>
+<table class="find" id="achados">
+<thead><tr><th>ID</th><th>Nível</th><th>Problema encontrado</th><th>O que foi feito</th></tr></thead>
+<tbody>
+<tr data-p="A"><td>R01</td><td><span class="tag tA">A</span></td><td>O símbolo Δ (variação) aparece desde o capítulo 1 em quase todas as fórmulas e nunca é explicado.<span class="where">fundamentos.tex · Grandezas fundamentais e derivadas</span></td><td>Definido no primeiro uso: letra grega delta, “valor final menos valor inicial”, com o exemplo de um cronômetro.</td></tr>
+<tr data-p="A"><td>R02</td><td><span class="tag tA">A</span></td><td>A tabela de prefixos usa 10<sup>9</sup> e 10<sup>−3</sup> antes de qualquer explicação sobre potências; o significado do expoente nunca é dito.<span class="where">fundamentos.tex · Prefixos do SI; Notação científica</span></td><td>Nota curta na tabela e explicação do expoente: 10·10·10, número de zeros, 10<sup>0</sup>=1 e expoente negativo como divisão.</td></tr>
+<tr data-p="A"><td>R03</td><td><span class="tag tA">A</span></td><td>As regras de multiplicação e divisão de potências de 10 não são ensinadas, mas são exigidas na questão de Itaipu, em c=λf, em kWh→J e na gravitação.<span class="where">fundamentos.tex · Notação científica</span></td><td>Nova subsecção com as duas regras, a origem delas na contagem de zeros e dois exemplos. A contagem de casas da vírgula também foi explicitada.</td></tr>
+<tr data-p="A"><td>R04</td><td><span class="tag tA">A</span></td><td>Δs = s − s<sub>0</sub> aparece no capítulo 3 sem dizer o que são s e s<sub>0</sub>.<span class="where">fundamentos.tex · Distância percorrida e deslocamento</span></td><td>Símbolos definidos (“s zero”). Acrescentado que o deslocamento pode ser positivo, negativo ou zero.</td></tr>
+<tr data-p="A"><td>R05</td><td><span class="tag tA">A</span></td><td>Eletricidade fala em elétrons, prótons e condutores sem apresentar o átomo, que só aparece no capítulo 27. O coulomb não tem escala.<span class="where">eletricidade_magnetismo.tex · Carga elétrica</span></td><td>Parágrafo sobre átomo, núcleo, prótons, nêutrons e elétrons; carga do elétron (1,6·10<sup>−19</sup> C); condutores e isolantes. No capítulo 27, o átomo passa a ser retomado.</td></tr>
+<tr data-p="A"><td>R06</td><td><span class="tag tA">A</span></td><td>“Agudo” e “grave” são usados no efeito Doppler e nas duas versões da questão ENEM da sirene, mas nunca são definidos. Altura, intensidade e timbre não aparecem.<span class="where">ondas_optica_radiacao.tex · Ondulatória</span></td><td>Nova seção “O som e suas qualidades”: velocidade, faixa audível, infrassom e ultrassom, altura, intensidade (com o aviso de que “som alto” em Física é agudo) e timbre, com um exemplo de λ. Duas atividades novas.</td></tr>
+<tr data-p="A"><td>R07</td><td><span class="tag tA">A</span></td><td>A escala Kelvin é apresentada sem o zero absoluto. O gabarito justificava o uso de Kelvin com “energia cinética molecular”, e o Carnot falava em “temperaturas absolutas”.<span class="where">termologia.tex · Escalas termométricas; gabarito c31</span></td><td>Zero absoluto, escala absoluta, ΔT igual em °C e K, kelvin sem símbolo de grau e menção à escala Fahrenheit. Resposta do gabarito reescrita em linguagem simples.</td></tr>
+<tr data-p="A"><td>R08</td><td><span class="tag tA">A</span></td><td>O resumo cita o “comportamento especial da água na fusão”, mas o capítulo não diz nada sobre isso.<span class="where">termologia.tex · Dilatação térmica</span></td><td>Parágrafo sobre a dilatação anômala da água entre 0 e 4 °C, o aumento de volume ao congelar, o gelo que flutua e o lago que congela por cima. Resumo alinhado.</td></tr>
+<tr data-p="A"><td>R09</td><td><span class="tag tA">A</span></td><td>O resumo afirma que o nível de referência “não altera a variação” de E<sub>p</sub>, o que o corpo não explica. O parágrafo citava uma mochila antes do exemplo e dizia que “a mesa tem altura”.<span class="where">energia.tex · Energia associada à posição</span></td><td>Parágrafo reescrito com o nível de referência, a mochila a 0,8 m do chão e a 0 m do tampo, e a variação de E<sub>p</sub>, que é a mesma nos dois casos.</td></tr>
+<tr data-p="A"><td>R10</td><td><span class="tag tA">A</span></td><td>Os resumos cobram conteúdo ausente do corpo: “tração ou componente da normal” como centrípeta, “braço de alavanca” e “massa mede inércia”.<span class="where">mecanica.tex · capítulos 5, 6, 8 e 9</span></td><td>Exemplo da pedra no barbante (tração); “componente da normal” retirado do resumo; braço de alavanca definido; massa ligada à inércia no corpo do texto.</td></tr>
+<tr data-p="A"><td>R11</td><td><span class="tag tA">A</span></td><td>A figura dos carrinhos na pista com atrito não é comentada no texto. O estudante não sabe o que observar nela.<span class="where">energia.tex · Conservação da energia mecânica</span></td><td>Parágrafo de leitura: mesmo carrinho em três momentos, mesma altura e mesma E<sub>p</sub>, mas menos velocidade depois do topo por causa do atrito.</td></tr>
+<tr data-p="A"><td>R12</td><td><span class="tag tA">A</span></td><td>As transformações gasosas eram só nomes, sem a relação de cada uma. A “lei de Boyle” aparecia apenas no gabarito.<span class="where">termologia.tex · Transformações gasosas</span></td><td>O prefixo “iso” e a relação de cada transformação, com proporção direta ou inversa. Forma p<sub>1</sub>V<sub>1</sub>/T<sub>1</sub>=p<sub>2</sub>V<sub>2</sub>/T<sub>2</sub>, lei de Boyle e exemplo da seringa.</td></tr>
+<tr data-p="A"><td>R13</td><td><span class="tag tA">A</span></td><td>O diagrama da máquina térmica mostra Q<sub>f</sub>, mas o texto não o define. Fonte quente e fonte fria ficam abstratas; não há balanço de energia nem exemplo de rendimento.<span class="where">termologia.tex · Segunda lei e máquinas térmicas</span></td><td>Fonte quente e fria no motor de carro, Q<sub>q</sub>=W+Q<sub>f</sub>, exemplo com η=30%. “Máquina reversível” passa a ser definida em linguagem simples, como condição para chegar ao limite de Carnot.</td></tr>
+
+<tr data-p="B"><td>R14</td><td><span class="tag tB">B</span></td><td>A função horária do MRU não tem exemplo e não avisa que t é contado a partir de t<sub>0</sub>=0.<span class="where">mecanica.tex · MRU</span></td><td>Explicação intuitiva (“a cada segundo anda v metros”) e exemplo do ciclista na ciclovia.</td></tr>
+<tr data-p="B"><td>R15</td><td><span class="tag tB">B</span></td><td>As três equações do MRUV e Torricelli aparecem sem exemplo nem origem. As atividades pedem cálculos que o texto não mostrou.<span class="where">mecanica.tex · MRUV</span></td><td>Raciocínio de v=v<sub>0</sub>+at; s(t) derivada da área do gráfico v×t (retângulo + triângulo); três exemplos. O de frenagem mostra que velocidade dobrada quadruplica a distância.</td></tr>
+<tr data-p="B"><td>R16</td><td><span class="tag tB">B</span></td><td>Queda livre definida como “o corpo já se move sob ação da gravidade”; v<sub>y</sub> usado antes de ser definido; lançamento vertical sem exemplo.<span class="where">mecanica.tex · Lançamento vertical e queda livre</span></td><td>Definição de queda livre e de corpo abandonado; exemplo a 30 m/s com tempo de subida e altura máxima por Torricelli.</td></tr>
+<tr data-p="B"><td>R17</td><td><span class="tag tB">B</span></td><td>A Primeira Lei usa “força resultante” antes de defini-la; o newton não é definido; μ é apenas citado, sem significado nem exemplo.<span class="where">mecanica.tex · Leis de Newton; Força de atrito</span></td><td>Definição antecipada da resultante; 1 N = 1 kg·m/s²; μ como número sem unidade (com aviso sobre o prefixo micro) e exemplo de 60 N.</td></tr>
+<tr data-p="B"><td>R18</td><td><span class="tag tB">B</span></td><td>Quantidade de movimento e impulso aparecem sem unidades. O efeito do airbag é só verbal. A letra Q tem três significados no livro.<span class="where">mecanica.tex · Quantidade de movimento e impulso</span></td><td>Unidades kg·m/s e N·s; ΔQ definido; exemplo numérico do airbag (70 000 N contra 7 000 N); aviso sobre os três usos de Q.</td></tr>
+<tr data-p="B"><td>R19</td><td><span class="tag tB">B</span></td><td>π, “velocidade escalar”, hertz e rpm não são explicados; v=2πR/T e F<sub>c</sub> não têm exemplo. A sensação de ser “jogado para fora” na curva, concepção alternativa comum, não é discutida.<span class="where">mecanica.tex · Movimento circular</span></td><td>π e o comprimento da circunferência; hertz e rpm; exemplo da roda de bicicleta (≈13,6 km/h); exemplo de F<sub>c</sub> com a velocidade dobrada; explicação da inércia na curva.</td></tr>
+<tr data-p="B"><td>R20</td><td><span class="tag tB">B</span></td><td>O parágrafo sobre “torque médio” estava acima do nível do livro e não era usado em nenhuma atividade. Faltavam a unidade e a equação do equilíbrio da gangorra.<span class="where">mecanica.tex · Torque</span></td><td>Parágrafo retirado. Unidade N·m, exemplo da porta, F<sub>1</sub>d<sub>1</sub>=F<sub>2</sub>d<sub>2</sub> com uma gangorra numérica.</td></tr>
+<tr data-p="B"><td>R21</td><td><span class="tag tB">B</span></td><td>g e h eram definidos duas vezes seguidas; a pressão atmosférica não tinha valor; Pascal e empuxo eram só qualitativos, embora a prensa hidráulica seja um tema recorrente no ENEM.<span class="where">mecanica.tex · Hidrostática</span></td><td>Repetição retirada; p<sub>atm</sub> ≈ 10<sup>5</sup> Pa e a regra “10 m de água ≈ 1 atm”; F<sub>1</sub>/A<sub>1</sub>=F<sub>2</sub>/A<sub>2</sub>; E=ρVg com exemplo. Uma atividade nova e a tabela de cobertura atualizada.</td></tr>
+<tr data-p="B"><td>R22</td><td><span class="tag tB">B</span></td><td>O exemplo simples (força paralela) vinha depois do oblíquo. O watt não era relacionado ao J/s. A atividade do aquecedor exige E=PΔt sem que a relação tivesse sido apresentada.<span class="where">energia.tex · Trabalho e potência</span></td><td>Exemplos reordenados; 1 W = 1 J/s; E=P·Δt com exemplo; área do gráfico F×d com números; distinção tipográfica entre W (trabalho) e W (watt).</td></tr>
+<tr data-p="B"><td>R23</td><td><span class="tag tB">B</span></td><td>E<sub>c</sub> e E<sub>p</sub> apareciam sem unidades; k não tinha significado concreto; o exemplo de conservação parava em “50 J” e não chegava à velocidade.<span class="where">energia.tex · capítulos 12 e 13</span></td><td>Unidades e aviso de conversão de km/h; significado de k em N/m; cálculo de v = 10 m/s, ligado a Torricelli, mostrando que não depende da massa. Uma atividade nova.</td></tr>
+<tr data-p="B"><td>R24</td><td><span class="tag tB">B</span></td><td>A “Ideia central” usava “forças conservativas” antes da definição. O capítulo 14 redefinia o termo de outro modo. A máquina térmica era explicada com “ciclos” e “temperaturas absolutas positivas”.<span class="where">energia.tex · capítulos 13 e 14</span></td><td>Ideia central em linguagem simples; retomada da definição do capítulo anterior; parágrafo da máquina térmica reescrito, mantendo a correção A07. η nomeada (“eta”) e limitada entre 0 e 1.</td></tr>
+<tr data-p="B"><td>R25</td><td><span class="tag tB">B</span></td><td>Gravitação: G sem valor; peso na Lua sem número; “dinamômetro” e “velocidade tangencial” sem definição; velocidade terminal desligada das leis de Newton; terceira lei de Kepler vaga; marés sem explicação das duas marés altas nem relação com as fases da Lua.<span class="where">gravitacao.tex</span></td><td>Todos os pontos acrescentados: G ≈ 6,7·10<sup>−11</sup>, peso de 96 N na Lua, a=F/m entre Terra e Lua, T²/R³ constante, satélite em “queda que não atinge o chão”, duas protuberâncias de maré, sizígia na lua nova e cheia. “Campo gravitacional” substituído por linguagem simples. Na tabela de grandezas, a aceleração da gravidade é a variação da velocidade a cada segundo, apontando para o centro do planeta, o que inclui o lançamento para cima.</td></tr>
+<tr data-p="B"><td>R26</td><td><span class="tag tB">B</span></td><td>A figura exagera a elipse sem alertar que as órbitas reais são quase circulares. Isso reforça uma concepção alternativa comum sobre a causa das estações do ano.<span class="where">gravitacao.tex · Leis de Kepler</span></td><td>Nota: órbitas quase circulares; as estações vêm da inclinação do eixo da Terra.</td></tr>
+<tr data-p="B"><td>R27</td><td><span class="tag tB">B</span></td><td>i=ΔQ/Δt sem lista de símbolos; “resistor” usado sem definição; lei de Ohm sem unidades e sem exemplo isolando a corrente.<span class="where">eletricidade_magnetismo.tex · capítulo 20</span></td><td>Símbolos e 1 A = 1 C/s; resistor definido (chuveiro, ferro de passar); unidades; ôhmico; exemplo do chuveiro de 11 Ω em 220 V (20 A). Volt definido como J/C no capítulo 19.</td></tr>
+<tr data-p="B"><td>R28</td><td><span class="tag tB">B</span></td><td>P=Ui sem exemplo; P=Ri² sem origem; ausência de P=U²/R, que explica a chave verão/inverno do chuveiro, tema recorrente no ENEM; kWh sem relação com o joule e sem cálculo de custo.<span class="where">eletricidade_magnetismo.tex · Potência elétrica e consumo</span></td><td>Exemplo de P=Ui; dedução de Ri² e U²/R; explicação do chuveiro; 1 kWh = 3,6·10<sup>6</sup> J; custo do banho e do mês. Uma atividade nova.</td></tr>
+<tr data-p="B"><td>R29</td><td><span class="tag tB">B</span></td><td>“Fontes DC” (estrangeirismo sem tradução), “sentido médio”, siglas CA/CC usadas no resumo sem apresentação; 60 Hz ausente; amperímetro sem a palavra “série”; “bobina” sem definição; bússola sem explicar por que aponta para o norte.<span class="where">eletricidade_magnetismo.tex · capítulos 22 e 23</span></td><td>Todos corrigidos, inclusive no gabarito. Polo sul magnético perto do norte geográfico.</td></tr>
+<tr data-p="B"><td>R30</td><td><span class="tag tB">B</span></td><td>Crista e vale sem definição; v=λf apresentada sem origem nem exemplo; “tensão da corda” conflita com “tração” (Mecânica) e com tensão elétrica; a frase sobre o violão era vaga.<span class="where">ondas_optica_radiacao.tex · Características das ondas</span></td><td>Dedução v=λ/T (uma onda avança λ em um período) e exemplo; termo alinhado com tração; o violão explicado (mais esticada, mais rápida, mais aguda); compressão e rarefação definidas; frequência na refração explicada.</td></tr>
+<tr data-p="B"><td>R31</td><td><span class="tag tB">B</span></td><td>c=λf sem exemplo; “Física Moderna” e “Clássica” sem definição; lista de exclusões com “equações de Maxwell” e “mecânica quântica formal”, jargão de ementa; “íon” e “pósitron” sem explicação; meia-vida sem frações.<span class="where">ondas_optica_radiacao.tex · capítulo 27</span></td><td>Exemplo da rádio FM de 100 MHz (λ = 3 m); definições; lista substituída por uma frase; íon, valor de h, pósitron e frações 1/2, 1/4, 1/8.</td></tr>
+<tr data-p="B"><td>R32</td><td><span class="tag tB">B</span></td><td>Na tabela da visão, a presbiopia tinha correção “lentes adequadas à avaliação” (evasivo) e o astigmatismo “lentes cilíndricas”, sem explicação.<span class="where">ondas_optica_radiacao.tex · Olho humano</span></td><td>Presbiopia nomeada (“vista cansada”) e corrigida com lente convergente; astigmatismo explicado.</td></tr>
+<tr data-p="B"><td>R33</td><td><span class="tag tB">B</span></td><td>Condutores e isolantes térmicos não aparecem (por que o metal “parece mais frio” que a madeira). A convecção não tem aplicação. “Transferência líquida de calor” pode ser lida como estado físico. “Macroscópico” fica sem explicação.<span class="where">termologia.tex · capítulo 29</span></td><td>Parágrafo de condutores e isolantes com a maçaneta; ar-condicionado no alto e congelador em cima; “saldo das trocas de calor”; linguagem simples.</td></tr>
+<tr data-p="B"><td>R34</td><td><span class="tag tB">B</span></td><td>O calor específico é definido de forma vaga (“certa quantidade”), sem unidades; a caloria não aparece, embora seja comum em questões e rótulos; os nomes das mudanças de estado não são apresentados.<span class="where">termologia.tex · capítulo 30</span></td><td>Definição por 1 kg e 1 °C; unidades; calor sensível; caloria, 1 cal/(g·°C) e kcal dos rótulos; lista fusão–sublimação com exemplos do cotidiano; “taxa constante” explicada.</td></tr>
+<tr data-p="B"><td>R35</td><td><span class="tag tB">B</span></td><td>“Gás ideal” sem definição; pV/T = constante sem exemplo de uso.<span class="where">termologia.tex · capítulo 31</span></td><td>Modelo de gás ideal explicado; forma de dois estados; exemplo da seringa (R12).</td></tr>
+<tr data-p="B"><td>R36</td><td><span class="tag tB">B</span></td><td>A diferença entre grandeza fundamental e derivada era explicada como medida direta (trena) contra medida indireta (velocidade). Isso é outra distinção.<span class="where">fundamentos.tex · Grandezas físicas</span></td><td>Reescrito: as fundamentais formam a base do sistema de unidades; as derivadas combinam as fundamentais (m/s).</td></tr>
+<tr data-p="B"><td>R37</td><td><span class="tag tB">B</span></td><td>A proporção direta era definida de forma frouxa (“uma aumenta e a outra também”) e exemplificada com F=ma, antes das Leis de Newton. “Rapidez” e “variável independente” não eram definidas. “Distância sempre positiva” falha quando o corpo não sai do lugar.<span class="where">fundamentos.tex · capítulo 3</span></td><td>Definição pela razão constante, exemplo da tabela posição×tempo e contraexemplo y=x+2, em paralelo com a proporção inversa. Termos definidos; “nunca negativa”.</td></tr>
+
+<tr data-p="C"><td>R38</td><td><span class="tag tC">C</span></td><td>Na tabela de prefixos, os símbolos estavam em itálico (<i>G</i>, <i>M</i>, <i>k</i>, <i>c</i>) e “Giga” e “Mega” em maiúsculas. A confusão entre M e m não era alertada. × e · apareciam misturados sem aviso.<span class="where">fundamentos.tex</span></td><td>Símbolos retos, nomes em minúsculas, aviso sobre M/m e sobre mm, nota de que · e × indicam multiplicação; · padronizado em ordem de grandeza.</td></tr>
+<tr data-p="C"><td>R39</td><td><span class="tag tC">C</span></td><td>A “Lista de fórmulas comentada” trazia 13 das cerca de 45 fórmulas ensinadas. Faltavam MRUV, Torricelli, impulso, pressão, empuxo, Q=mL, pV=nRT, Carnot, E=hf e outras.<span class="where">fechamento.tex · Lista de fórmulas comentada</span></td><td>Cinco tabelas por área, com 46 fórmulas e a ideia de cada uma. P=Ri² e P=U²/R aparecem como válidas só para resistores.</td></tr>
+<tr data-p="C"><td>R40</td><td><span class="tag tC">C</span></td><td>Frase vaga sobre “algumas comparações de campo e força” na leitura qualitativa das fórmulas.<span class="where">fechamento.tex · Como usar a lista</span></td><td>Exemplos concretos: grandeza no denominador (p=F/A) e grandeza ao quadrado (E<sub>c</sub>, gravitação), com o aviso de que essas leituras só valem com as outras grandezas fixas.</td></tr>
+<tr data-p="C"><td>R41</td><td><span class="tag tC">C</span></td><td>O gabarito escrevia Stevin como “p = dgh” (d para densidade, enquanto o capítulo usa ρ e Δp); “reservatório frio” enquanto o texto diz “fonte fria”; “processos irreversíveis”; energia interna como “energia total”; “fonte DC”.<span class="where">gabarito_miolo_atividades.tex</span></td><td>Termos e símbolos alinhados com o corpo do texto.</td></tr>
+<tr data-p="C"><td>R42</td><td><span class="tag tC">C</span></td><td>Unidades em itálico em vários pontos (km/h, m/s, s, Hz, N·s, N·m, T(K), fração m/s).<span class="where">fundamentos, mecânica, ondas, termologia, gabarito</span></td><td>Unidades em letra reta em todo o miolo. A busca final não encontrou mais casos.</td></tr>
+<tr data-p="C"><td>R43</td><td><span class="tag tC">C</span></td><td>Com os exemplos novos, a tabela flutuante de Cinemática foi para a página seguinte e inverteu a ordem de leitura na versão marcada. O teste estrutural falhou entre as páginas 43 e 44.<span class="where">mecanica.tex; ondas_optica_radiacao.tex</span></td><td>As duas únicas tabelas flutuantes passaram a ficar na posição do texto, com o título preservado, como as outras 45 tabelas.</td></tr>
+<tr data-p="C"><td>R44</td><td><span class="tag tC">C</span></td><td>A tabela de cobertura da matriz dizia “empuxo e Pascal qualitativos, sem cálculo de prensa”, o que deixa de ser verdade.<span class="where">fechamento.tex · Fontes e rastreabilidade</span></td><td>Linha atualizada: registra a atividade numérica de prensa hidráulica. O status continua “parcial”, porque as demais atividades de Pascal e as de empuxo são qualitativas.</td></tr>
+</tbody>
+</table>
+
+<h2>Atividades novas</h2>
+<p>As cinco foram acrescentadas no fim de blocos existentes. Cada uma tem comentário no gabarito, e os números são diferentes dos usados nos exemplos resolvidos.</p>
+<table>
+  <tr><th>Bloco</th><th>Atividade</th><th>Resposta</th></tr>
+  <tr><td>c10 · Hidrostática</td><td>Prensa: áreas de 0,02 m² e 0,8 m², caminhonete de 12 000 N</td><td>300 N</td></tr>
+  <tr><td>c13 · Conservação</td><td>Pedra abandonada a 20 m; a velocidade depende da massa?</td><td>20 m/s; não</td></tr>
+  <tr><td>c21 · Circuitos</td><td>Chuveiro de 220 V, 10 Ω no verão e 8 Ω no inverno</td><td>4840 W e 6050 W</td></tr>
+  <tr><td>c24 · Ondulatória</td><td>Apito ou tambor: qual é mais agudo e por quê?</td><td>apito; altura</td></tr>
+  <tr><td>c24 · Ondulatória</td><td>Comprimento de onda de um som de 680 Hz no ar</td><td>0,5 m</td></tr>
+</table>
+
+<h2>Verificação</h2>
+<div class="two">
+<div>
+<h3>Edição de impressão</h3>
+<ul>
+  <li><code>latexmk -pdf src/main.tex</code>: <span class="ok">código 0</span>, 203 páginas depois dos ajustes do PR #9 (202 antes deles; 188 na <code>main</code>).</li>
+  <li>0 overfull. Resta 1 underfull de espaçamento, na tabela série/paralelo, que não foi alterada e é anterior a esta revisão.</li>
+  <li><code>git diff --check</code> sem apontamentos.</li>
+</ul>
+</div>
+<div>
+<h3>Edição marcada (LuaLaTeX)</h3>
+<ul id="tagged">
+  <li><code>latexmk -lualatex src/leitura_marcada.tex</code>: <span class="ok">código 0</span>, 188 páginas depois dos ajustes do PR #9 (187 antes deles), 0 overfull.</li>
+  <li>Teste estrutural (<code>testar_estrutura_pdf.py</code>): <span class="ok">aprovado</span>. Foram verificados 38 capítulos em ordem, 0 retrocessos de leitura entre páginas, 0 MCIDs ausentes, 35 tabelas de dados e 15 de apresentação, 205 transições de linha, 41 figuras com descrição e 1571 fórmulas com MathML (1553 antes dos ajustes do PR #9, que separaram a fórmula geral da potência das formas para resistores, acrescentaram o exemplo da tomada e símbolos nas condições da lista de fórmulas).</li>
+</ul>
+</div>
+</div>
+<ul>
+  <li>Contagem automática: 46 blocos de atividades e 46 de respostas; <b>233 atividades e 233 respostas</b>, todos os blocos com o mesmo número de itens.</li>
+  <li>Cálculos dos exemplos e das respostas novas conferidos um a um, incluindo arredondamentos (por exemplo, 96 N na Lua é “pouco menos de um sexto” de 600 N).</li>
+  <li>Não houve teste com estudantes nem com leitor de tela. A certificação PDF/UA continua pendente, como já registrado.</li>
+</ul>
+
+<h2>Ajustes depois da revisão do PR #9</h2>
+<p>O Pullfrog não encontrou problemas. O Codex fez 22 apontamentos, em seis rodadas; o Pullfrog sugeriu um ajuste na última; todos procediam e foram corrigidos:</p>
+<ul>
+  <li><b>Aceleração da gravidade.</b> A tabela dizia “aumento da velocidade”, o que não vale para um corpo lançado para cima. Agora diz “variação da velocidade, a cada segundo”, apontando para o centro do planeta.</li>
+  <li><b>Limite de Carnot.</b> “Máquina ideal, sem nenhuma perda” não é a condição certa, e conflitava com o calor que toda máquina entrega à fonte fria. A condição volta a ser a reversibilidade, agora explicada: ciclo que poderia ser feito ao contrário, sem atrito, com calor passando só entre corpos quase à mesma temperatura.</li>
+  <li><b>Potência elétrica na lista de fórmulas.</b> P=Ui é a relação geral; P=Ri² e P=U²/R aparecem marcadas como válidas para resistores, como já dizia o capítulo.</li>
+  <li><b>Leitura de proporções.</b> As regras do denominador e do quadrado agora avisam que valem com as outras grandezas da fórmula fixas.</li>
+  <li><b>Terceira lei de Kepler.</b> “Raio médio” não é a grandeza certa numa elipse. O texto passa a usar o semieixo maior, explicado como a metade do comprimento da elipse, que nas órbitas quase circulares fica muito perto do raio.</li>
+  <li><b>Torque na lista de fórmulas.</b> A linha de τ=Fd agora diz que a fórmula vale com a força perpendicular à distância até o eixo, como no capítulo.</li>
+  <li><b>Núcleo atômico.</b> O texto dizia que todo núcleo tem nêutrons; o do hidrogênio comum é um único próton. Agora o núcleo “pode ter também” nêutrons, com essa exceção citada, inclusive na retomada do capítulo de radiação.</li>
+  <li><b>Volt da tomada.</b> “Cada coulomb entrega 220 J” não vale para tensão alternada. O exemplo de 1 V = 1 J/C passa a ser a bateria de carro de 12 V, e a tomada ganha uma frase: 220 V é a tensão fixa que daria o mesmo aquecimento em um aparelho que só aquece, como o chuveiro.</li>
+  <li><b>Som em sólidos.</b> O som é longitudinal no ar e na água; nos sólidos também pode haver ondas transversais. O texto, a tabela, a atividade (“No ar, o som é…”) e o resumo foram ajustados.</li>
+  <li><b>Trabalho, impulso e energia mecânica na lista de fórmulas.</b> W=Fd·cosθ aparece com força constante, com a área do gráfico para força variável; I=FΔt aparece com força constante ou média, e a conservação da energia mecânica exclui também a resistência do ar.</li>
+  <li><b>Condições nas demais linhas da lista de fórmulas.</b> Como o Codex apontava uma condição faltando por rodada, revisei a lista inteira: aceleração constante nas três linhas do MRUV (a de Torricelli por sugestão do Pullfrog), líquido parado em Stevin, volume submerso no empuxo, potência média, nível de referência em mgh, distância entre os centros na gravitação, condutores ôhmicos na lei de Ohm, sem mudança de estado em Q=mcΔT, temperatura constante em Q=mL, convenção de sinais da primeira lei e kelvin no limite de Carnot.</li>
+  <li><b>Área com sinal, condutor ôhmico e peso aparente.</b> A decomposição do gráfico do MRUV avisa que, na frenagem, o termo at²/2 é descontado. Condutor ôhmico passa a exigir a mesma temperatura. A pedra submersa só “pesa” 30 N quando uma balança de gancho a segura parada; solta, esses 30 N são a resultante e ela afunda.</li>
+  <li><b>Prensa, condução e KPI.</b> O exemplo da prensa (áreas na razão 50 e 200 N) passa a vir antes da fórmula, que depois o resolve. A condução diz que as partículas vibram e agitam as vizinhas, mas o material não se desloca de um lugar para outro. O número de páginas no topo do relatório foi atualizado para 203.</li>
+  <li><b>Cobertura da hidrostática.</b> A linha registra a atividade numérica de prensa hidráulica.</li>
+  <li><b>README.</b> O total de ocorrências passou de 250 para 255 (233 no miolo e 22 no fechamento).</li>
+  <li><b>CHANGELOG.</b> As seções <code>Changed</code> e <code>Fixed</code> estavam duplicadas em <code>[Unreleased]</code>; as entradas foram reunidas em uma seção de cada tipo.</li>
+</ul>
+
+<h2>O que não foi feito e recomendações</h2>
+<ul>
+  <li><b>Cosmologia.</b> O capítulo 17 se chama “Movimentos celestes, marés e modelos de Universo”, mas a origem e a evolução do Universo seguem ausentes (já declarado na cobertura). Sugiro uma seção curta sobre Big Bang e expansão, ou ajustar o título.</li>
+  <li><b>Prática das explicações novas.</b> Prensa, empuxo, P=U²/R e qualidades do som ganharam exemplo e uma ou duas atividades. Ainda vale uma segunda atividade de interpretação em cada um, no estilo ENEM.</li>
+  <li><b>Capítulos curtos.</b> Os capítulos 17, 19, 22 e 23 têm 3 ou 4 atividades, quase todas de reconhecimento. AGENTS.md pede progressão até a interpretação.</li>
+  <li><b>Lacunas declaradas na cobertura</b> e mantidas: lançamento oblíquo, Coulomb quantitativo, resistividade, dilatação quantitativa e capacidade térmica.</li>
+  <li><b>Validação em sala.</b> Esta revisão é de leitura técnica. Um teste curto com uma turma do PRÓ-ENEM, nos capítulos de Fundamentos e Cinemática, confirmaria se o ritmo dos exemplos novos funciona.</li>
+  <li><b>Publicação.</b> As mudanças estão no PR #9, branch <code>revisao/clareza-didatica-2026-10-16</code>.</li>
+</ul>
+
+<h2>Arquivos alterados</h2>
+<table>
+  <tr><th>Arquivo</th><th>Natureza</th></tr>
+  <tr><td><code>src/partes/fundamentos.tex</code></td><td>Δ, potências de 10, regras de cálculo, proporções, definições</td></tr>
+  <tr><td><code>src/partes/mecanica.tex</code></td><td>exemplos de Cinemática, forças, impulso, circular, torque e hidrostática; tabela não flutuante; 1 atividade</td></tr>
+  <tr><td><code>src/partes/energia.tex</code></td><td>ordem dos exemplos, watt, E=PΔt, unidades, referência, figura dos carrinhos; 1 atividade</td></tr>
+  <tr><td><code>src/partes/gravitacao.tex</code></td><td>valores, Kepler, satélites, estações e marés</td></tr>
+  <tr><td><code>src/partes/eletricidade_magnetismo.tex</code></td><td>átomo, condutores, Ohm, potência, kWh, CA/CC, bússola; 1 atividade</td></tr>
+  <tr><td><code>src/partes/ondas_optica_radiacao.tex</code></td><td>nova seção sobre o som, v=λf, visão, radiação; tabela não flutuante; 2 atividades</td></tr>
+  <tr><td><code>src/partes/termologia.tex</code></td><td>zero absoluto, condução, água, caloria, estados físicos, gases, máquinas térmicas</td></tr>
+  <tr><td><code>src/partes/fechamento.tex</code></td><td>lista de fórmulas completa, frase da leitura qualitativa, linha de cobertura</td></tr>
+  <tr><td><code>src/partes/gabarito_miolo_atividades.tex</code></td><td>5 respostas novas, alinhamento de termos e unidades</td></tr>
+  <tr><td><code>README.md</code>, <code>CHANGELOG.md</code>, <code>tasks/diario_de_sessao.md</code></td><td>contagens, registro da revisão</td></tr>
+  <tr><td><code>reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py</code></td><td>contagem esperada de tabelas de dados (31 → 35, por causa da lista de fórmulas)</td></tr>
+</table>
+
+</main>
+<script>
+  const buttons = document.querySelectorAll('.filters button');
+  const rows = document.querySelectorAll('#achados tbody tr');
+  buttons.forEach(b => b.addEventListener('click', () => {
+    buttons.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    const f = b.dataset.f;
+    rows.forEach(r => { r.style.display = (f === 'all' || r.dataset.p === f) ? '' : 'none'; });
+  }));
+</script>
+</body>
+</html>

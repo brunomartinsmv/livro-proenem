@@ -1,0 +1,311 @@
+{
+  "surface": "report",
+  "manifest": {
+    "version": 1,
+    "surface": "report",
+    "title": "Parecer sobre a apostila Física Básica",
+    "description": "Revisão didática, conceitual, editorial e visual da versão 1.0.0 preparada para o PRO-ENEM.",
+    "generatedAt": "2026-08-23T07:59:57-04:00",
+    "cards": [
+      {
+        "id": "pages_card",
+        "description": "Extensão do PDF compilado em 23 de agosto de 2026.",
+        "dataset": "summary",
+        "sourceId": "audit_sql",
+        "metrics": [{ "label": "Páginas", "field": "pages", "format": "number" }]
+      },
+      {
+        "id": "chapters_card",
+        "description": "Capítulos no miolo oficial da apostila.",
+        "dataset": "summary",
+        "sourceId": "audit_sql",
+        "metrics": [{ "label": "Capítulos", "field": "chapters", "format": "number" }]
+      },
+      {
+        "id": "activities_card",
+        "description": "Itens de atividades nas sete partes de conteúdo, antes do fechamento.",
+        "dataset": "summary",
+        "sourceId": "audit_sql",
+        "metrics": [{ "label": "Atividades", "field": "activities", "format": "number" }]
+      },
+      {
+        "id": "answer_coverage_card",
+        "description": "Parcela das atividades do miolo coberta pelo gabarito comentado.",
+        "dataset": "summary",
+        "sourceId": "audit_sql",
+        "metrics": [{ "label": "Cobertura do gabarito", "field": "answer_coverage", "format": "percent" }]
+      }
+    ],
+    "charts": [
+      {
+        "id": "pages_by_part",
+        "title": "Mecânica concentra a maior parte do livro",
+        "subtitle": "Páginas por parte no PDF compilado. Gravitação é a parte mais curta.",
+        "type": "horizontalBar",
+        "dataset": "parts",
+        "sourceId": "audit_sql",
+        "encodings": {
+          "x": { "field": "pages", "type": "quantitative", "label": "Páginas", "format": "number" },
+          "y": { "field": "part", "type": "ordinal", "label": "Parte" }
+        },
+        "valueFormat": "number",
+        "showValueLabels": true,
+        "layout": "full"
+      }
+    ],
+    "tables": [
+      {
+        "id": "release_blockers",
+        "title": "Correções que bloqueiam uma nova impressão",
+        "subtitle": "Quatro problemas com efeito direto no aprendizado ou na promessa editorial.",
+        "dataset": "blockers",
+        "sourceId": "audit_snapshot",
+        "columns": [
+          { "field": "priority", "label": "Prioridade", "type": "text" },
+          { "field": "finding", "label": "Achado", "type": "text" },
+          { "field": "evidence", "label": "Evidência", "type": "text" },
+          { "field": "action", "label": "Ação recomendada", "type": "text" }
+        ]
+      },
+      {
+        "id": "rubric",
+        "title": "Avaliação editorial",
+        "subtitle": "Notas de 0 a 10. São juízo técnico do revisor, não medida de aprendizagem.",
+        "dataset": "rubric",
+        "sourceId": "audit_snapshot",
+        "columns": [
+          { "field": "dimension", "label": "Dimensão", "type": "text" },
+          { "field": "score", "label": "Nota", "format": "number" },
+          { "field": "reading", "label": "Leitura", "type": "text" }
+        ]
+      },
+      {
+        "id": "matrix_coverage",
+        "title": "Cobertura observada da matriz do Enem",
+        "subtitle": "A cobertura é ampla, mas faltam uma tabela de rastreabilidade e alguns objetos explícitos.",
+        "dataset": "matrix",
+        "sourceId": "audit_snapshot",
+        "columns": [
+          { "field": "area", "label": "Área", "type": "text" },
+          { "field": "status", "label": "Situação", "type": "text" },
+          { "field": "comment", "label": "Leitura da revisão", "type": "text" }
+        ]
+      },
+      {
+        "id": "visual_balance",
+        "title": "Onde o apoio visual está concentrado",
+        "subtitle": "Contagem de ambientes TikZ no miolo oficial. A ausência não mede sozinha a qualidade, mas expõe lacunas didáticas.",
+        "dataset": "visuals",
+        "sourceId": "audit_sql",
+        "columns": [
+          { "field": "part", "label": "Parte", "type": "text" },
+          { "field": "pages", "label": "Páginas", "format": "number" },
+          { "field": "activities", "label": "Atividades", "format": "number" },
+          { "field": "diagrams", "label": "Diagramas", "format": "number" }
+        ]
+      }
+    ],
+    "sources": [
+      { "id": "audit_sql", "label": "Consultas do instantâneo da auditoria", "path": "reports/parecer_revisao_livro/audit_snapshot.sql" },
+      { "id": "matrix_sql", "label": "Classificação da cobertura da matriz", "path": "reports/parecer_revisao_livro/audit_snapshot.sql" },
+      { "id": "audit_snapshot", "label": "Dados qualitativos do parecer", "path": "reports/parecer_revisao_livro/artifact.json" },
+      { "id": "audit_notes", "label": "Notas da auditoria do repositório", "path": "reports/parecer_revisao_livro/source_notes.md" },
+      { "id": "book_sources", "label": "Miolo oficial da apostila", "path": "src/partes" },
+      { "id": "compiled_pdf", "label": "PDF compilado da versão revisada", "path": "build/main.pdf" },
+      { "id": "matrix_2026", "label": "Matriz de Referência do Enem, Inep", "href": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf" },
+      { "id": "enem_2024_exam", "label": "Provas e gabaritos oficiais do Enem 2024, Inep", "href": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos" }
+    ],
+    "blocks": [
+      {
+        "id": "title",
+        "type": "markdown",
+        "body": "# Parecer sobre a apostila Física Básica\n\n**Versão 1.0.0, PRO-ENEM**  \nRevisão didática, conceitual, editorial e visual em 23 de agosto de 2026."
+      },
+      {
+        "id": "executive_summary",
+        "type": "markdown",
+        "body": "## Resumo executivo\n\n- **Minha leitura:** o livro tem uma base didática boa e aproveitável. A progressão começa no lugar certo, a linguagem respeita quem terá o primeiro contato com Física e a quantidade de atividades é suficiente para sustentar aulas.\n- **Minha decisão editorial:** eu usaria esta versão em aula somente com mediação do professor e uma errata. Não a enviaria agora para impressão nem a distribuiria como material autônomo.\n- **O que impede a liberação:** há dois itens oficiais com gabarito ou identificação incorretos, uma contradição conceitual no resumo de gases e 20 atividades de Mecânica sem resposta, apesar da promessa de gabarito completo.\n- **O caminho curto:** corrigir esses quatro pontos, documentar a cobertura da matriz, ajustar sumário e metadados e fazer uma prova em escala de cinza. Isso melhora muito o produto sem reescrever a coleção."
+      },
+      {
+        "id": "metrics",
+        "type": "metric-strip",
+        "cardIds": ["pages_card", "chapters_card", "activities_card", "answer_coverage_card"]
+      },
+      {
+        "id": "verdict",
+        "type": "markdown",
+        "body": "## Parecer geral\n\n**Aprovado com ressalvas para uso acompanhado. Não aprovado, no estado atual, para nova impressão ou estudo autônomo.**\n\nO melhor traço da apostila é a intenção pedagógica visível. O texto costuma partir de uma situação concreta, nomeia as grandezas antes de calcular e retoma o conteúdo em resumos. Isso combina com o público do PRO-ENEM. O problema não é a espinha dorsal. É o acabamento de versão: alguns erros estão justamente onde o estudante procura confirmação, no resumo, no item oficial e no gabarito.\n\nEu preservaria a arquitetura atual. Uma reforma ampla teria custo alto e pouca vantagem imediata. A próxima versão deve ser uma revisão de confiabilidade e navegação, seguida de um piloto curto em sala."
+      },
+      {
+        "id": "blockers_intro",
+        "type": "markdown",
+        "body": "## O que precisa ser corrigido primeiro\n\nOs quatro itens abaixo têm prioridade porque podem ensinar uma relação física errada ou impedir que o estudante confira o próprio raciocínio."
+      },
+      { "id": "blockers_table", "type": "table", "tableId": "release_blockers" },
+      {
+        "id": "official_items",
+        "type": "markdown",
+        "body": "### Os dois itens do Enem exigem correção documental\n\nNo problema da cafeteira, o livro divide a energia fornecida pela energia necessária e obtém 75%. Essa razão está invertida. Com os números apresentados, a eficiência útil/fornecida passaria de 100%, sinal de inconsistência nos dados. O [gabarito oficial do Enem 2024](https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD11.pdf) registra o item como **anulado**. Como ele aparece três vezes na apostila, eu o removeria ou substituiria por outro item antes de qualquer reimpressão.\n\nO problema do iglu pertence ao [Enem 2024](https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8_ampliada.pdf), não a 2021. A resposta oficial é a alternativa A: a temperatura interna do iglu está acima do ponto de solidificação da água. A apostila marca C e retira a tirinha que torna a pergunta inteligível. A correção deve recuperar o contexto visual, confirmar a permissão de reprodução e registrar prova, caderno e número do item."
+      },
+      {
+        "id": "strengths",
+        "type": "markdown",
+        "body": "## O que funciona bem\n\n### A entrada é adequada para um primeiro contato\n\nFundamentos começa por medida, unidade, ordem de grandeza, tabela, gráfico e vetor. Essa escolha reduz a chance de o aluno entrar em Cinemática decorando letras sem saber o que elas medem. O texto também explica símbolos na primeira aparição com frequência e usa perguntas-guia úteis.\n\n### A sequência geral é coerente\n\nMecânica ocupa mais espaço porque sustenta boa parte do restante. Energia vem depois de forças e movimento. Termologia e Ondas usam situações cotidianas reconhecíveis. O fechamento recupera fórmulas e propõe questões integradoras. Há uma rota de leitura compreensível do começo ao fim.\n\n### O tom respeita o estudante\n\nA linguagem é simples sem infantilizar. O livro evita a voz de artigo acadêmico e conversa com o leitor. Exemplos como ônibus, conta de energia, freios, panela e garrafa térmica aproximam a Física de decisões reais. Essa voz deve ser preservada na revisão."
+      },
+      { "id": "pages_chart", "type": "chart", "chartId": "pages_by_part" },
+      {
+        "id": "distribution_reading",
+        "type": "markdown",
+        "body": "A distribuição faz sentido em linhas gerais, mas produz dois efeitos. Gravitação fica condensada em nove páginas e Eletricidade em treze. Já o fechamento usa 23 páginas porque incorpora o gabarito. Para um curso com carga horária curta, isso não é um defeito por si só. O ponto é escolher explicitamente o que será domínio mínimo e o que ficará como consulta. Hoje essa decisão está implícita."
+      },
+      { "id": "rubric_table", "type": "table", "tableId": "rubric" },
+      {
+        "id": "answer_key",
+        "type": "markdown",
+        "body": "## O gabarito quebra a promessa de autonomia\n\nA apostila contém **215 atividades** nas sete partes de conteúdo. O gabarito do miolo traz **195 respostas**. Faltam exatamente os oito itens da revisão de Cinemática e os doze itens da revisão da parte de Mecânica. A cobertura real é 90,7%.\n\nIsso importa mais do que parece. O estudante de primeiro contato usa o gabarito para distinguir erro de conta, erro de unidade e erro de conceito. Quando um bloco inteiro não aparece, ele não sabe se a omissão é intencional. Há duas saídas honestas: completar as vinte respostas ou identificar no enunciado que a correção será feita em sala. Como o changelog chama o gabarito de completo, eu escolheria completar."
+      },
+      {
+        "id": "matrix_intro",
+        "type": "markdown",
+        "body": "## A matriz 2026 está presente, mas sem rastreabilidade\n\nA comparação com a [Matriz de Referência publicada pelo Inep](https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf) mostra cobertura ampla da espinha dorsal: unidades, gráficos, vetores, movimento, forças, energia, gravitação, eletricidade, ondas, óptica, radiação e calor. Por isso, dizer que o livro está alinhado é defensável em sentido geral. Dizer que a cobertura está demonstrada ainda não é.\n\nO README cita um arquivo local chamado `matriz_referencia_fisica.pdf`, mas esse arquivo não está no repositório. Também não existe uma tabela que relacione objeto da matriz, capítulo, seção e situação de cobertura."
+      },
+      { "id": "matrix_table", "type": "table", "tableId": "matrix_coverage" },
+      {
+        "id": "matrix_action",
+        "type": "markdown",
+        "body": "Eu criaria uma matriz simples de rastreabilidade com quatro colunas: objeto oficial, seção da apostila, estado `coberto/parcial/ausente` e evidência. Ela evitaria ampliar capítulos por impressão pessoal e transformaria a promessa de alinhamento em algo verificável."
+      },
+      {
+        "id": "visuals_intro",
+        "type": "markdown",
+        "body": "## As figuras ajudam onde existem; faltam onde são decisivas\n\nOs diagramas de Energia, Ondas e Termologia são nítidos e usam o espaço da página com equilíbrio. A qualidade cai por desigualdade, não por falta total. Fundamentos ensina gráfico e vetor sem desenhar nenhum. Gravitação discute órbitas e marés sem uma figura. Eletricidade explica associações de resistores sem esquemas de circuito ou símbolos. Para este público, esses são assuntos em que o desenho não é decoração. É parte da explicação."
+      },
+      { "id": "visual_table", "type": "table", "tableId": "visual_balance" },
+      {
+        "id": "visual_problems",
+        "type": "markdown",
+        "body": "### Duas figuras pedem correção conceitual\n\nNa seção de trabalho com força oblíqua, o exemplo calcula uma força a 60 graus. A figura logo abaixo mostra força paralela ao deslocamento e traz a legenda “Força e deslocamento no mesmo sentido”. O estudante perde justamente a decomposição que o desenho deveria mostrar.\n\nO gráfico de meia-vida liga os pontos por segmentos retos. A leitura desejada é exponencial, com metade da quantidade a cada intervalo. Uma curva suave, acompanhada dos mesmos pontos, evita sugerir que a queda ocorre de forma linear dentro de cada meia-vida."
+      },
+      {
+        "id": "layout",
+        "type": "markdown",
+        "body": "## Diagramação e acessibilidade\n\nO PDF A4 é limpo, espaçado e legível. Os títulos, margens e números de página mantêm um padrão. Não encontrei corte grave de conteúdo na inspeção das 167 páginas.\n\nO principal defeito visual está no sumário. Retângulos vermelhos cercam cada link e fazem cinco páginas parecerem uma saída de depuração. O `hyperref` deve usar links sem borda, de preferência com `hidelinks` ou configuração equivalente. O log também registra trechos que ultrapassam a largura da linha.\n\nO arquivo não inclui título, autor, assunto nem palavras-chave nos metadados do PDF. Ele também não é marcado para leitores de tela. Para a próxima versão, eu adicionaria metadados, testaria a ordem de leitura e imprimiria uma prova em escala de cinza. Várias figuras distinguem elementos principalmente pela cor."
+      },
+      {
+        "id": "content_notes",
+        "type": "markdown",
+        "body": "## Ajustes conceituais e de linguagem depois da errata\n\n- Em gases, definir `n` e `R` antes de usar `PV=nRT` no resumo e manter um único nome para a transformação a volume constante.\n- Em rendimento, trocar “nenhuma máquina real tem rendimento de 100%” por uma formulação ligada à finalidade da conversão. Um aquecedor resistivo, por exemplo, transforma quase toda a energia elétrica em calor, se calor for o efeito desejado.\n- Em Eletricidade, o título promete “leis de Ohm”, no plural, mas o capítulo ensina apenas a relação `U=Ri`. Ou o título fica no singular, ou a segunda relação e a resistividade entram no escopo.\n- Em Ondas, qualificar a frase “a onda transporta energia, mas não transporta matéria”. No modelo escolar, as partículas do meio oscilam localmente e não acompanham a perturbação.\n- Em Óptica, ensinar no corpo do capítulo a lei da reflexão e a inversão lateral antes de cobrá-las no resumo.\n- Normalizar exemplos de transformação de energia. “Água” e “combustível” são fontes ou sistemas; as formas são energia potencial gravitacional e energia química.\n- Marcar `src/capitulos/` como acervo histórico somente para leitura. Os arquivos duplicam assuntos do miolo e já usam notação e estrutura anteriores à versão oficial."
+      },
+      {
+        "id": "activity_quality",
+        "type": "markdown",
+        "body": "## Atividades: há volume, falta um pouco de variedade\n\nA quantidade é boa e a ordem costuma avançar de reconhecimento para conta simples. O livro funciona bem como roteiro de aula e lista de fixação. O passo seguinte é aumentar, de forma seletiva, a leitura de gráfico, tabela, esquema e situação experimental. Muitas atividades ainda pedem definição direta ou substituição em fórmula.\n\nO fechamento reúne apenas cinco itens oficiais adaptados, e dois deles precisam de correção. Eu não encheria o livro de questões. Preferiria um conjunto menor, mas documentado, com imagem quando ela fizer parte do raciocínio, referência exata e comentário que explique por que as alternativas erradas falham."
+      },
+      {
+        "id": "recommendations",
+        "type": "markdown",
+        "body": "## Plano recomendado para a versão 1.0.1\n\n### P0. Errata antes de distribuir ou imprimir\n\n1. Remover ou substituir o item anulado da cafeteira nas três ocorrências.\n2. Corrigir ano, alternativa e explicação do item do iglu. Recuperar o contexto visual somente após confirmar a licença.\n3. Reescrever a frase contraditória do resumo de gases.\n4. Completar as vinte respostas de Mecânica e conferir a correspondência item a item do gabarito inteiro.\n\n### P1. Fechamento editorial\n\n1. Criar a tabela de rastreabilidade da matriz do Enem.\n2. Registrar fonte completa dos itens, figuras, citação literária e dados externos.\n3. Remover as bordas vermelhas do sumário, corrigir caixas excedentes e inserir metadados no PDF.\n4. Corrigir as figuras de força oblíqua e meia-vida.\n5. Fazer uma prova de impressão em escala de cinza e uma checagem básica com leitor de tela.\n\n### P2. Validação com a turma\n\n1. Pilotar três blocos de perfis diferentes: Fundamentos, Eletricidade e Termologia.\n2. Registrar onde os estudantes param, quais símbolos confundem e quais atividades exigem intervenção do professor.\n3. Revisar apenas os pontos observados. Essa etapa deve decidir se vale separar uma edição do estudante de um caderno do professor com respostas mais extensas."
+      },
+      {
+        "id": "licensing",
+        "type": "markdown",
+        "body": "## Fontes e licença precisam de uma decisão consciente\n\nA licença atual é CC BY-NC-ND. Ela permite compartilhar, mas impede versões derivadas. Isso pode limitar professores que queiram adaptar o material para sua turma. Não é necessariamente errado, porém parece tensionar a lógica de um projeto de extensão e de um livro que continuará sendo revisado.\n\nTambém convém criar uma seção de referências. Hoje há itens adaptados, uma citação literária e dados físicos sem uma política de proveniência visível. Para os itens do Enem, registre ano, dia, caderno, número, URL oficial, tipo de adaptação e situação do gabarito. Trate a compatibilidade das licenças como ponto de revisão, não como conclusão jurídica deste parecer."
+      },
+      {
+        "id": "final_view",
+        "type": "markdown",
+        "body": "## Minha visão final\n\nO livro já tem identidade. Ele foi escrito para uma turma real, não para exibir formalismo. Essa é a parte difícil e está feita. A revisão agora precisa proteger essa qualidade contra erros localizados e promessas que o arquivo ainda não cumpre.\n\nEu não começaria uma grande expansão. Corrigiria a errata, fecharia o gabarito, tornaria a matriz rastreável e melhoraria meia dúzia de figuras. Depois colocaria a versão em sala e observaria o uso. Com esse ciclo, a apostila pode virar um material forte do PRO-ENEM sem perder a voz que já tem."
+      },
+      {
+        "id": "caveats",
+        "type": "markdown",
+        "body": "## Escopo e limites\n\nRevisão feita sobre o commit `71579fb`, com compilação integral em 23 de agosto de 2026. Foram lidos o repositório e o PDF renderizado. A eficácia pedagógica não foi testada com estudantes, e a análise de licenças não é parecer jurídico. A verificação externa ficou restrita à matriz do Inep e aos itens oficiais citados na apostila."
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "generatedAt": "2026-08-23T07:59:57-04:00",
+    "status": "ready",
+    "datasets": {
+      "summary": [
+        { "pages": 167, "chapters": 37, "activities": 215, "answer_coverage": 0.9069767442 }
+      ],
+      "parts": [
+        { "part": "Ferramentas básicas", "pages": 20 },
+        { "part": "Mecânica", "pages": 35 },
+        { "part": "Energia", "pages": 16 },
+        { "part": "Gravitação", "pages": 9 },
+        { "part": "Eletricidade e magnetismo", "pages": 13 },
+        { "part": "Ondas, óptica e radiação", "pages": 24 },
+        { "part": "Termologia", "pages": 16 },
+        { "part": "Fechamento e gabarito", "pages": 23 }
+      ],
+      "blockers": [
+        {
+          "priority": "P0",
+          "finding": "Item da cafeteira",
+          "evidence": "A conta inverte a razão de eficiência. O item oficial de 2024 foi anulado e aparece três vezes no livro.",
+          "action": "Remover ou substituir o item e suas respostas."
+        },
+        {
+          "priority": "P0",
+          "finding": "Item do iglu",
+          "evidence": "É de 2024, não 2021. A resposta oficial é A; o livro marca C e omite a tirinha.",
+          "action": "Corrigir identificação, contexto, alternativa e comentário."
+        },
+        {
+          "priority": "P0",
+          "finding": "Resumo de gases",
+          "evidence": "Afirma ser possível comprimir um gás mantendo o volume constante.",
+          "action": "Reescrever a frase e definir os símbolos da equação de estado."
+        },
+        {
+          "priority": "P0",
+          "finding": "Gabarito incompleto",
+          "evidence": "195 respostas para 215 atividades. Faltam 20 itens de revisão de Mecânica.",
+          "action": "Completar as respostas e validar a correspondência item a item."
+        }
+      ],
+      "rubric": [
+        { "dimension": "Adequação ao público", "score": 8, "reading": "Voz clara, respeitosa e coerente com o primeiro contato." },
+        { "dimension": "Estrutura e progressão", "score": 8, "reading": "Boa sequência macro; alguns capítulos finais ficam comprimidos." },
+        { "dimension": "Correção e consistência", "score": 6, "reading": "A base é correta, mas quatro falhas bloqueiam a liberação." },
+        { "dimension": "Atividades e gabarito", "score": 6, "reading": "Bom volume, pouca variedade e vinte respostas ausentes." },
+        { "dimension": "Pedagogia visual", "score": 6, "reading": "Figuras boas em três partes; lacunas em Fundamentos, Gravitação e Eletricidade." },
+        { "dimension": "Produção e acessibilidade", "score": 5, "reading": "PDF legível, porém com sumário marcado, sem metadados e sem marcação acessível." },
+        { "dimension": "Rastreabilidade Enem", "score": 5, "reading": "Alinhamento amplo, mas sem matriz de evidências e com fontes incompletas." }
+      ],
+      "matrix": [
+        { "area": "Fundamentos e representação", "status": "Parcial", "comment": "Unidades, ordem de grandeza, tabelas e vetores aparecem. Faltam gráficos e vetores desenhados." },
+        { "area": "Movimento, forças e equilíbrio", "status": "Boa cobertura", "comment": "É a parte mais desenvolvida. Referenciais não inerciais e forças internas/externas não estão explícitos." },
+        { "area": "Energia e potência", "status": "Boa cobertura", "comment": "Há exemplos e diagramas. Rendimento precisa de uma qualificação conceitual." },
+        { "area": "Gravitação e Universo", "status": "Parcial", "comment": "Leis e aplicações aparecem. Origem/evolução do Universo e apoio visual ficam ausentes." },
+        { "area": "Eletricidade e magnetismo", "status": "Parcial", "comment": "Circuitos e indução aparecem de modo breve. Faltam Coulomb, equipotenciais, resistividade, efeito Joule nomeado e símbolos." },
+        { "area": "Ondas e óptica", "status": "Boa cobertura", "comment": "A variedade é boa. Lei da reflexão, frentes de onda e raios precisam de tratamento explícito." },
+        { "area": "Radiação e Física moderna", "status": "Introdutória", "comment": "Adequada ao nível proposto, com um gráfico de meia-vida a corrigir." },
+        { "area": "Calor e termodinâmica", "status": "Parcial", "comment": "Cobre os conceitos centrais. Capacidade térmica e rendimento de Carnot quantitativo ficam de fora." }
+      ],
+      "visuals": [
+        { "part": "Ferramentas básicas", "pages": 20, "activities": 27, "diagrams": 0 },
+        { "part": "Mecânica", "pages": 35, "activities": 72, "diagrams": 5 },
+        { "part": "Energia", "pages": 16, "activities": 23, "diagrams": 8 },
+        { "part": "Gravitação", "pages": 9, "activities": 10, "diagrams": 0 },
+        { "part": "Eletricidade e magnetismo", "pages": 13, "activities": 21, "diagrams": 0 },
+        { "part": "Ondas, óptica e radiação", "pages": 24, "activities": 33, "diagrams": 9 },
+        { "part": "Termologia", "pages": 16, "activities": 29, "diagrams": 8 }
+      ]
+    }
+  },
+  "sources": [
+    { "id": "audit_sql", "label": "Consultas do instantâneo da auditoria", "path": "reports/parecer_revisao_livro/audit_snapshot.sql" },
+    { "id": "matrix_sql", "label": "Classificação da cobertura da matriz", "path": "reports/parecer_revisao_livro/audit_snapshot.sql" },
+    { "id": "audit_snapshot", "label": "Dados qualitativos do parecer", "path": "reports/parecer_revisao_livro/artifact.json" },
+    { "id": "audit_notes", "label": "Notas da auditoria do repositório", "path": "reports/parecer_revisao_livro/source_notes.md" },
+    { "id": "book_sources", "label": "Miolo oficial da apostila", "path": "src/partes" },
+    { "id": "compiled_pdf", "label": "PDF compilado da versão revisada", "path": "build/main.pdf" },
+    { "id": "matrix_2026", "label": "Matriz de Referência do Enem, Inep", "href": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf" },
+    { "id": "enem_2024_exam", "label": "Provas e gabaritos oficiais do Enem 2024, Inep", "href": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos" }
+  ],
+  "package_info": {}
+}

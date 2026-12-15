@@ -1,0 +1,1391 @@
+\part{Ondas, Óptica e Radiação}
+
+\chapter{Ondulatória}
+\label{cap:c24}
+
+\section{O que são ondas?}
+
+As ondas estão em muitos lugares do nosso dia a dia. Quando você joga uma pedra em uma poça d'água e vê as ``ondinhas'' se espalhando, está observando uma onda. Quando escuta música em uma festa, a voz do professor na sala ou o sino da igreja, também está lidando com ondas. A luz da lâmpada, o sinal do rádio, o Wi-Fi e até o calor do Sol chegam até nós por meio de ondas.
+
+De forma simples, uma onda é uma perturbação que se propaga, levando energia de um lugar para outro, sem levar consigo a matéria do meio. As partículas do meio apenas oscilam em torno de suas posições de equilíbrio; elas não viajam junto com a perturbação.
+
+Imagine uma corda presa em uma das pontas. Se você balança a outra ponta, a perturbação caminha pela corda, mas a corda não vai inteira para frente. Cada pedacinho dela apenas oscila em torno da posição inicial. A energia se desloca; a matéria, não.
+
+\subsection{Tipos de ondas}
+
+As ondas podem ser divididas em dois grandes grupos:
+
+\begin{itemize}
+    \item \textbf{Ondas mecânicas:} são as que precisam de um meio material para se propagar, como ar, água, corda ou sólido. O som é um exemplo. Ele não se propaga no vácuo, porque precisa de partículas para transmitir a vibração.
+
+    \item \textbf{Ondas eletromagnéticas:} são as que não precisam de um meio material para se propagar. A luz do Sol, as ondas de rádio e o sinal do celular são exemplos. Elas podem viajar até mesmo no vácuo.
+\end{itemize}
+
+\subsection*{Ideia central}
+
+Sempre que falamos de onda, é importante lembrar de uma ideia central:
+
+\begin{quote}
+\textbf{a onda transporta energia de um lugar para outro; as partículas do meio apenas oscilam localmente e não acompanham a perturbação.}
+\end{quote}
+
+\section{Características das ondas}
+
+Para estudar as ondas, usamos algumas grandezas importantes.
+
+\subsection{Amplitude}
+
+A \textbf{amplitude} é o quanto a onda se afasta da sua posição de equilíbrio. Em uma corda, por exemplo, é o quanto ela sobe ou desce. Em geral, quanto maior a amplitude, mais energia a onda transporta e mais intensa ela é.
+
+Por exemplo: se você mexe uma corda bem de leve, a onda formada é pequena. Se mexe com mais força, a onda fica maior. Dizemos, então, que a amplitude aumentou.
+
+A amplitude é representada pela letra $A$. Em muitos casos, ela é medida em metros ($\mathrm{m}$).
+
+\subsection{Comprimento de onda}
+
+O \textbf{comprimento de onda} é a distância entre dois pontos equivalentes consecutivos da onda, como de uma crista até a próxima crista, ou de um vale até o próximo vale. A \textbf{crista} é o ponto mais alto da onda; o \textbf{vale} é o ponto mais baixo.
+
+Essa grandeza é representada pela letra grega $\lambda$ (lambda) e sua unidade é o metro ($\mathrm{m}$).
+
+Se você observar ondas na água de uma poça depois da chuva, o comprimento de onda é a distância entre uma ``ondinha'' e a próxima.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Retrato instantâneo de uma onda periódica ao longo da posição horizontal, em torno de uma linha tracejada de equilíbrio. Estão marcados uma crista no ponto mais alto, um vale no ponto mais baixo, a amplitude A entre a linha de equilíbrio e a crista, e o comprimento de onda lambda entre duas cristas consecutivas.}]
+    % Linha de equilíbrio tracejada com seta de posição
+    \draw[->,draw=figGray,densely dashed,line width=0.75pt] (0,0) -- (10.9,0) node[right,text=figInk] {posição};
+    % Onda termina na 3a crista em x=9,0, deixando o espaço à direita limpo para amplitude e equilíbrio
+    \draw[diag curve,domain=0:9.0,samples=200] plot (\x,{1.1*sin(90*\x)});
+    % Cristas em x=1, 5, 9; vale em x=3
+    \fill[figBlue] (1,1.1) circle (0.07);
+    \fill[figBlue] (5,1.1) circle (0.07);
+    \fill[figInk] (3,-1.1) circle (0.07);
+    % Guias e cota de comprimento de onda lambda (crista a crista)
+    \draw[diag guide] (1,1.1) -- (1,1.85);
+    \draw[diag guide] (5,1.1) -- (5,1.85);
+    \draw[<->,line width=0.9pt,draw=figBlue] (1,1.7) -- (5,1.7) node[midway,above,text=figBlue] {comprimento de onda ($\lambda$)};
+    % Rótulos crista e vale
+    \node[anchor=south east] at (0.9,1.15) {crista};
+    \node[anchor=west] at (5.15,1.18) {crista};
+    \node[anchor=north] at (3,-1.2) {vale};
+    % Amplitude A (da linha de equilíbrio à crista em x=9, totalmente livre de curva)
+    \draw[<->,line width=0.95pt,draw=figRed] (9,0.03) -- (9,1.08);
+    \node[text=figRed,anchor=west,align=left] at (9.18,0.58) {amplitude\\($A$)};
+    % Rótulo da posição de equilíbrio em região limpa abaixo do eixo direito
+    \node[text=figGray,anchor=north,align=center] at (9.6,-0.22) {posição de\\equilíbrio};
+\end{tikzpicture}%
+}{Retrato da onda em um instante fixo (eixo horizontal de posição): a amplitude $A$ vai da linha de equilíbrio até a crista, e o comprimento de onda $\lambda$ é a distância entre duas cristas consecutivas (em um gráfico por tempo, esse intervalo seria o período $T$).}
+
+\subsection{Período}
+
+O \textbf{período} é o tempo que a onda leva para completar uma oscilação inteira.
+
+Ele é representado por $T$ e medido em segundos ($\mathrm{s}$).
+
+Se uma onda leva meio segundo para repetir o mesmo movimento, então seu período é:
+\[
+T = 0{,}5\,\mathrm{s}
+\]
+
+\subsection{Frequência}
+
+A \textbf{frequência} indica quantas oscilações acontecem em 1 segundo.
+
+Ela é representada pela letra $f$ e medida em \textbf{hertz} ($\mathrm{Hz}$), que significa ``por segundo''.
+
+Se uma onda realiza 3 oscilações por segundo, então sua frequência é:
+\[
+f = 3\,\mathrm{Hz}
+\]
+
+A frequência e o período estão ligados pela relação:
+\begin{equation}
+f = \frac{1}{T}
+\end{equation}
+
+e, de forma equivalente:
+\begin{equation}
+T = \frac{1}{f}
+\end{equation}
+
+\textbf{Exemplo:} se uma onda completa uma oscilação em $0{,}5\,\mathrm{s}$, então:
+\[
+f = \frac{1}{0{,}5} = 2\,\mathrm{Hz}
+\]
+
+\subsection{Velocidade de propagação}
+
+A \textbf{velocidade da onda} indica quão rápido a perturbação se desloca pelo meio.
+
+De modo geral:
+\begin{equation}
+v = \frac{\Delta s}{\Delta t}
+\end{equation}
+
+Se uma onda percorre 4 metros em 2 segundos, então:
+\[
+v = \frac{4}{2} = 2\,\mathrm{m}/\mathrm{s}
+\]
+
+Para ondas periódicas, isto é, que se repetem sempre do mesmo jeito, há um atalho. Durante um período $T$, a onda avança exatamente um comprimento de onda $\lambda$. Usando $\Delta s = \lambda$ e $\Delta t = T$ na fórmula da velocidade:
+\begin{equation}
+v = \frac{\lambda}{T}
+\end{equation}
+
+Como $f = 1/T$, dividir por $T$ é o mesmo que multiplicar por $f$. Assim, chegamos à relação mais usada da Ondulatória:
+\begin{equation}
+v = \lambda f
+\end{equation}
+
+Por exemplo, uma onda em uma corda tem $\lambda = 0{,}5\,\mathrm{m}$ e $f = 4\,\mathrm{Hz}$. Sua velocidade é $v = 0{,}5 \cdot 4 = 2\,\mathrm{m/s}$.
+
+\textbf{Importante:} a velocidade da onda depende do meio em que ela se propaga.
+
+\begin{itemize}
+    \item No som, a velocidade depende do material: no ar é uma, na água é outra, no ferro é outra.
+    \item Em uma corda, a velocidade depende da força que estica a corda, a \textbf{tração} vista em Mecânica (em textos de música e Física, também chamada de tensão da corda), e da sua \textbf{densidade linear} (ou seja, quanta massa existe em cada pedaço da corda).
+\end{itemize}
+
+Na prática, isso significa o seguinte:
+
+\begin{itemize}
+    \item \textbf{Corda mais esticada} $\rightarrow$ onda mais rápida.
+    \item \textbf{Corda mais pesada/grossa} $\rightarrow$ onda mais lenta.
+\end{itemize}
+
+Por isso, o som de um violão muda quando giramos a tarraxa para afinar a corda. Ao esticá-la mais, a onda fica mais rápida. Como a corda está presa nas duas pontas, o comprimento de onda depende do tamanho da parte que vibra, e esse tamanho não muda quando afinamos. A seção sobre ondas estacionárias mostra essa relação. Então, pela relação $v = \lambda f$, se a velocidade aumenta e o comprimento de onda na corda continua o mesmo, a frequência precisa aumentar. Por isso o som fica mais agudo, como veremos na seção sobre o som.
+
+Aqui, a própria corda é a fonte do som: ao afiná-la, mudamos a fonte. Na refração, que veremos adiante, a fonte não muda, e por isso a frequência continua a mesma.
+
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c24:b01}
+\begin{enumerate}
+    \item Explique, com suas palavras, o que é uma onda.
+    \item Dê um exemplo de onda mecânica e um exemplo de onda eletromagnética.
+    \item Uma onda tem frequência de $5\,\mathrm{Hz}$. Qual é o seu período?
+    \item Uma onda possui comprimento de onda de $2\,\mathrm{m}$ e frequência de $3\,\mathrm{Hz}$. Qual é a sua velocidade?
+\end{enumerate}
+\noindent\hyperref[gab:c24:b01]{Conferir o gabarito destas atividades.}
+
+
+\section{Direção da vibração da onda}
+
+As ondas também podem ser classificadas de acordo com a direção em que as partículas do meio vibram.
+
+\subsection{Ondas longitudinais}
+
+Numa \textbf{onda longitudinal}, as partículas do meio vibram na mesma direção em que a onda se propaga.
+
+O exemplo mais importante é o \textbf{som no ar}. Quando alguém fala em sala de aula, as partículas do ar sofrem compressões (regiões em que o ar fica mais apertado) e rarefações (regiões em que fica mais espalhado) sucessivas. A onda sonora se propaga porque essas regiões vão passando adiante.
+
+Imagine uma mola esticada. Se você empurra e puxa a mola na mesma direção do seu comprimento, formam-se regiões mais apertadas e mais afastadas. Esse é o comportamento de uma onda longitudinal.
+
+\subsection{Ondas transversais}
+
+Numa \textbf{onda transversal}, as partículas vibram em direção perpendicular à propagação da onda.
+
+O exemplo clássico é a \textbf{onda numa corda}. Se você movimenta a corda para cima e para baixo, a perturbação caminha para a frente, mas cada ponto da corda apenas sobe e desce.
+
+A luz também é uma onda transversal: como ela é uma onda eletromagnética, o que oscila perpendicularmente à direção de propagação são os campos elétrico e magnético, e não partículas de um meio.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Comparação em dois painéis. Em cima, onda longitudinal representada por camadas verticais com regiões de compressão e rarefação; uma camada destacada vibra na horizontal, na mesma direção da seta de propagação. Embaixo, onda transversal em uma corda; um ponto destacado vibra na vertical, perpendicular à seta horizontal de propagação.}]
+    % Painel (a): Onda longitudinal (período 3,8 cm; ak = 0,36*2*pi/3,8 = 0,60 < 1)
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,4.25) {(a) Onda longitudinal (ex.: som no ar)};
+    \draw[diag flow,draw=figBlue] (0.2,3.60) -- (2.5,3.60) node[right,text=figBlue] {propagação};
+    \foreach \i in {0,...,30} {
+        \pgfmathsetmacro{\xbase}{0.2 + \i*0.38}
+        \pgfmathsetmacro{\xpos}{\xbase + 0.36*sin(94.7368*(\xbase - 0.2))}
+        \draw[draw=figInk,line width=0.65pt] (\xpos,1.95) -- (\xpos,2.95);
+    }
+    % Destaque em i=15 -> xbase = 5,9 (onde ângulo = 540° -> deslocamento 0, em equilíbrio)
+    \draw[draw=figRed,line width=1.4pt] (5.9,1.92) -- (5.9,2.98);
+    \fill[figRed] (5.9,2.45) circle (0.08);
+    \draw[<->,line width=1.0pt,draw=figRed] (5.15,2.45) -- (6.65,2.45);
+    \node[diag label,text=figRed,anchor=south] at (5.9,3.05) {vibração};
+    % Compressões em x = 2,1, 5,9, 9,7; rarefações em x = 4,0, 7,8 (espaçamento amplo, sem encostar)
+    \node[anchor=north,text=figInk] at (2.1,1.82) {compressão};
+    \node[anchor=north,text=figGray] at (4.0,1.82) {rarefação};
+    \node[anchor=north,text=figGray] at (7.8,1.82) {rarefação};
+    \node[anchor=north,text=figInk] at (9.7,1.82) {compressão};
+
+    % Painel (b): Onda transversal
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,0.65) {(b) Onda transversal (ex.: corda)};
+    \draw[diag flow,draw=figBlue] (0.2,0.02) -- (2.5,0.02) node[right,text=figBlue] {propagação};
+    \draw[diag guide] (0.2,-1.35) -- (11.6,-1.35);
+    \draw[diag curve,domain=0.2:11.6,samples=180] plot (\x,{-1.35 + 0.65*sin(94.7368*(\x-0.2))});
+    \fill[figRed] (5.9,-1.35) circle (0.09);
+    \draw[<->,line width=1.0pt,draw=figRed] (5.9,-2.18) -- (5.9,-0.52);
+    \node[text=figRed,anchor=west] at (6.08,-0.75) {vibração};
+\end{tikzpicture}%
+}{Comparação entre a direção de vibração de uma partícula do meio (em destaque) e a direção de propagação da onda.}
+
+\begin{center}
+\textbf{Comparação entre ondas longitudinais e transversais}\par\nopagebreak\medskip
+\cabecalhotabela
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Tipo de onda} & \textbf{Direção da vibração} & \textbf{Exemplos} \\ \hline
+Longitudinal & Mesma direção da propagação & Som no ar, pulso em mola \\ \hline
+Transversal & Perpendicular à propagação & Corda, luz \\ \hline
+\end{tabular}
+\end{center}
+
+\section{O som e suas qualidades}
+
+O som é uma onda mecânica. Ele nasce da vibração de algum objeto, como as cordas vocais, a pele de um tambor ou a membrana de um alto-falante, e se propaga pelo ar, pela água ou por sólidos. No ar e na água, o som é uma onda longitudinal. Nos sólidos, além da onda longitudinal, também podem se propagar ondas transversais; nos exercícios, o mais comum é tratar do som no ar. No ar, sua velocidade é de cerca de $340\,\mathrm{m/s}$. Em líquidos e sólidos, o som costuma ser mais rápido: na água, chega a cerca de $1500\,\mathrm{m/s}$.
+
+O ouvido humano percebe, em geral, sons com frequências entre $20\,\mathrm{Hz}$ e $20\,000\,\mathrm{Hz}$. Abaixo dessa faixa estão os \textbf{infrassons}; acima dela, os \textbf{ultrassons}. Morcegos e golfinhos usam ultrassons para se orientar, e os exames de ultrassonografia usam ultrassons para formar imagens do interior do corpo.
+
+Três qualidades ajudam a descrever um som:
+
+\begin{itemize}
+    \item \textbf{Altura:} depende da frequência. Sons de frequência alta são \textbf{agudos}, como um apito. Sons de frequência baixa são \textbf{graves}, como o de um tambor grande. Atenção: no dia a dia, ``som alto'' costuma significar som forte. Em Física, um som ``alto'' é um som agudo.
+    \item \textbf{Intensidade:} depende da amplitude e da energia transportada. É o que distingue um som \textbf{forte} de um som \textbf{fraco}; quando aumentamos o volume de uma caixa de som, aumentamos a intensidade. O nível sonoro costuma ser medido em decibéis ($\mathrm{dB}$). A exposição prolongada a sons muito intensos pode prejudicar a audição.
+    \item \textbf{Timbre:} depende da forma da onda produzida por cada fonte. É o que permite distinguir um violão de uma flauta tocando a mesma nota, ou reconhecer a voz de uma pessoa conhecida.
+\end{itemize}
+
+A relação $v = \lambda f$ também vale para o som. Um som de $340\,\mathrm{Hz}$ no ar tem comprimento de onda $\lambda = v/f = 340/340 = 1\,\mathrm{m}$. Se a frequência dobra, como a velocidade no ar não muda, o comprimento de onda cai à metade.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c24:b02}
+\begin{enumerate}
+    \item No ar, o som é uma onda longitudinal ou transversal? Explique.
+    \item Quando você balança uma corda para cima e para baixo, a onda formada é longitudinal ou transversal? Por quê?
+    \item Um apito e um tambor grande soam ao mesmo tempo. Qual deles produz o som mais agudo? Qual qualidade do som explica essa diferença?
+    \item No ar, o som se propaga a cerca de $340\,\mathrm{m/s}$. Qual é o comprimento de onda de um som de $680\,\mathrm{Hz}$?
+\end{enumerate}
+\noindent\hyperref[gab:c24:b02]{Conferir o gabarito destas atividades.}
+
+
+\section{Fenômenos ondulatórios}
+
+Quando uma onda encontra um obstáculo, uma abertura ou passa de um meio para outro, ela pode apresentar diferentes comportamentos. Esses comportamentos são chamados de \textbf{fenômenos ondulatórios}.
+
+\subsection{Reflexão}
+
+A \textbf{reflexão} acontece quando a onda encontra uma superfície ou obstáculo e retorna para o meio de origem.
+
+Um exemplo simples é o \textbf{eco}. Quando você grita em um lugar amplo, como um ginásio ou diante de um paredão, o som vai até a superfície, reflete e volta para você, percorrendo o dobro da distância ($2d$). Assim, o tempo entre o grito e o eco obedece a $2d = v \Delta t$. Como o ouvido humano distingue dois sons separados por pelo menos $0{,}1\,\mathrm{s}$ e o som viaja no ar a cerca de $340\,\mathrm{m/s}$, a distância mínima para ouvir eco é $d = \frac{340 \cdot 0{,}1}{2} = 17\,\mathrm{m}$. Abaixo dessa distância, o som refletido se mistura ao original, produzindo \textbf{reverberação}.
+
+Outro exemplo é a luz no espelho. A luz sai do seu rosto, bate no espelho e retorna aos seus olhos, permitindo que você veja sua imagem.
+
+Numa corda, se a onda chega até uma extremidade fixa, ela volta invertida. Se a extremidade for livre, ela volta sem inversão.
+
+\subsection{Refração}
+
+A \textbf{refração} acontece quando a onda passa de um meio para outro e muda sua velocidade de propagação. Com isso, ela também pode mudar de direção.
+
+Um exemplo muito conhecido é quando colocamos uma colher ou um canudo dentro de um copo com água e ele parece ``quebrado''. Isso acontece porque a luz que vem da parte submersa atravessa a água e depois o ar até chegar ao nosso olho. Ao passar da água para o ar, ela muda de velocidade e de direção. Como o olho interpreta a luz como se ela tivesse vindo em linha reta, a parte submersa parece deslocada.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Corte lateral de um copo com água e um canudo inclinado. Um raio de luz sai da ponta submersa real do canudo na água, atinge a superfície e desvia afastando-se da reta normal ao passar para o ar, chegando ao olho do observador. O prolongamento tracejado do raio emergente mostra a parte submersa aparente do canudo em posição mais rasa e deslocada, dando a impressão de que o canudo está quebrado.}]
+    % Água (de y=-0.3 até y=3.0, entre paredes x=-2.6 e x=2.6)
+    \fill[figBlue!10] (-2.6,-0.3) rectangle (2.6,3.0);
+    \draw[draw=figBlue,line width=0.8pt] (-2.6,3.0) -- (2.6,3.0);
+    % Paredes e fundo do copo
+    \draw[line width=1.1pt,draw=figInk] (-2.6,3.6) -- (-2.6,-0.3) -- (2.6,-0.3) -- (2.6,3.6);
+    \node[anchor=west,text=figGray] at (-2.45,3.3) {ar};
+    \node[anchor=west,text=figBlue] at (-2.45,2.65) {água};
+
+    % Canudo real: entra em (-1.2, 3.0), fora de (-1.8, 4.5) a (-1.2, 3.0), submerso de (-1.2, 3.0) a (0, 0)
+    \draw[line width=2.2pt,draw=figInk] (-1.8,4.5) -- (-1.2,3.0) -- (0,0);
+    \fill[figInk] (0,0) circle (0.08);
+    \node[anchor=east] at (-1.82,4.35) {canudo};
+    \node[anchor=north,align=center] at (-0.15,-0.42) {ponta real};
+
+    % Canudo aparente: de (-1.2, 3.0) até ponta aparente (0.44, 1.55), tracejado longo em cinza
+    \draw[line width=2.0pt,draw=figGray,dash pattern=on 5pt off 3pt] (-1.2,3.0) -- (0.44,1.55);
+
+    % Normal pontilhada em x=1.73
+    \draw[dotted,line width=0.85pt,draw=figGray] (1.73,1.8) -- (1.73,4.25);
+    \node[anchor=south,text=figGray] at (1.73,4.3) {normal};
+
+    % Raio de luz: Snell exato (n_agua=1,33, theta1=30°, theta2=41,7°)
+    \draw[line width=1.2pt,draw=figBlue] (0,0) -- (1.73,3.00);
+    \draw[->,line width=1.2pt,draw=figBlue] (0.75,1.30) -- (0.95,1.65);
+    \draw[line width=1.2pt,draw=figRed] (1.73,3.00) -- (3.16,4.60);
+    \draw[->,line width=1.2pt,draw=figRed] (2.35,3.70) -- (2.55,3.92);
+    \node[text=figRed,anchor=west,align=left] at (2.82,3.78) {raio desviado\\(afasta-se da normal)};
+    % Rótulo do raio na água inteiramente dentro do espaço livre à direita do raio
+    \node[text=figBlue,anchor=west,font=\sffamily\footnotesize] at (0.58,0.52) {raio na água};
+
+    % Prolongamento tracejado fino do raio emergente: (1.73,3.00) -> (0.44,1.55)
+    \draw[densely dashed,line width=0.85pt,draw=figRed] (1.73,3.00) -- (0.44,1.55);
+    % Círculo branco desenhado por cima do prolongamento para não deixar ponto vermelho interno
+    \filldraw[fill=white,draw=figInk,line width=0.9pt] (0.44,1.55) circle (0.08);
+
+    % Rótulo acima da superfície da água, em região livre, com seta guia até a ponta aparente
+    \node[align=center,text=figInk,font=\sffamily\footnotesize] at (0.28,3.62) {posição\\aparente};
+    \draw[->,draw=figGray,line width=0.6pt] (0.35,3.22) -- (0.44,1.68);
+
+    % Olho estilizado em (3.35, 4.82)
+    \begin{scope}[shift={(3.35,4.82)},rotate=-42]
+        \draw[line width=0.9pt,draw=figInk] (-0.35,0) .. controls (-0.1,0.22) and (0.2,0.22) .. (0.42,0);
+        \draw[line width=0.9pt,draw=figInk] (-0.35,0) .. controls (-0.1,-0.22) and (0.2,-0.22) .. (0.42,0);
+        \fill[figInk] (-0.12,0) circle (0.09);
+    \end{scope}
+    \node[anchor=west] at (3.8,4.85) {olho};
+\end{tikzpicture}%
+}{Refração no copo com água: o raio sai da parte submersa para o ar, afasta-se da normal e chega ao olho; prolongando esse raio em linha reta, enxergamos a posição aparente aproximada do canudo, mais rasa e deslocada.}
+
+Na refração:
+
+\begin{itemize}
+    \item a \textbf{frequência não muda}, porque ela é definida pela fonte que produz a onda;
+    \item a \textbf{velocidade pode mudar};
+    \item o \textbf{comprimento de onda também pode mudar}.
+\end{itemize}
+
+\subsection{Interferência}
+
+A \textbf{interferência} acontece quando duas ou mais ondas se encontram no mesmo ponto do espaço.
+
+Quando elas se somam, temos \textbf{interferência construtiva}.
+Quando uma enfraquece a outra, temos \textbf{interferência destrutiva}.
+
+Imagine duas pessoas jogando pedras em uma poça ao mesmo tempo. As ondas se espalham e, ao se encontrarem, em alguns pontos a água sobe mais; em outros, quase não se mexe.
+
+Outro exemplo são os fones com cancelamento de ruído. Eles produzem ondas sonoras que reduzem o barulho externo por interferência destrutiva.
+
+Esse comportamento obedece ao \textbf{princípio da superposição}: quando duas ondas se encontram, a perturbação resultante é a soma das perturbações de cada uma.
+
+\subsection{Difração}
+
+A \textbf{difração} acontece quando a onda contorna obstáculos ou atravessa aberturas.
+
+É por isso que conseguimos ouvir uma pessoa falando mesmo sem vê-la diretamente, por exemplo quando ela está do outro lado de uma porta ou de uma parede com abertura. O som consegue se espalhar e contornar parte dos obstáculos.
+
+A difração é mais perceptível quando o tamanho da abertura ou do obstáculo é parecido com o comprimento de onda.
+
+\subsection{Efeito Doppler}
+
+O \textbf{efeito Doppler} acontece quando há movimento relativo entre a fonte da onda e o observador.
+
+Você percebe isso quando uma ambulância passa na rua com a sirene ligada. Enquanto ela se aproxima, o som parece mais agudo. Depois que passa e se afasta, o som parece mais grave.
+
+Isso acontece porque, na aproximação, as ondas chegam mais ``juntas'', aumentando a frequência percebida; por isso, o som fica mais agudo. No afastamento, elas chegam mais ``espaçadas'', diminuindo a frequência percebida; o som fica mais grave. A frequência emitida pela sirene não muda: o que muda é a frequência que chega ao ouvinte.
+
+O efeito Doppler vale para qualquer tipo de onda, inclusive para ondas de rádio e para a luz. Um exemplo importante é o \textbf{radar}, aparelho que envia ondas de rádio, espera que elas batam em um objeto e voltem. Se o objeto se aproxima, a onda que volta chega com frequência maior; se ele se afasta, chega com frequência menor. Por isso, os radares de trânsito que usam ondas de rádio, como os portáteis da fiscalização, conseguem medir a velocidade de um carro: basta comparar a frequência enviada com a frequência que retorna.
+
+\subsection{Batimentos}
+
+Os \textbf{batimentos} acontecem quando duas ondas de frequências muito próximas se superpõem.
+
+Nesse caso, o som resultante fica variando entre mais forte e mais fraco.
+
+Isso é comum quando dois instrumentos musicais estão quase afinados, mas ainda não exatamente iguais. O músico percebe essa variação e usa os batimentos para ajustar a afinação.
+
+\subsection{Ressonância}
+
+Todo objeto ou sistema capaz de vibrar tem uma \textbf{frequência natural} de oscilação, que depende de seu tamanho, forma e material. A \textbf{ressonância} acontece quando um sistema recebe impulsos periódicos com frequência igual (ou muito próxima) à sua frequência natural. Nessa situação, a transferência de energia é muito eficiente e a amplitude da vibração cresce bastante.
+
+Um exemplo cotidiano é empurrar uma criança no balanço: quando você empurra exatamente no ritmo natural do balanço, ele sobe cada vez mais alto com pouco esforço. A ressonância também aparece na caixa acústica do violão (que reforça o som das cordas), na sintonia de emissoras de rádio e em pontes ou estruturas que precisam ser projetadas para não entrar em ressonância com o vento ou com passos cadenciados.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c24:b03}
+\begin{enumerate}
+    \item Dê um exemplo do seu dia a dia em que acontece reflexão.
+    \item Por que um canudo dentro do copo parece torto?
+    \item Explique, com suas palavras, por que a sirene de uma ambulância parece mudar de som quando ela passa.
+    \item Por que conseguimos ouvir alguém falando mesmo sem enxergar a pessoa diretamente?
+    \item (ENEM 2024, adaptado) Uma ambulância com a sirene ligada aproxima-se de um radar. O radar envia ondas de rádio com frequência $f_0$ e recebe de volta ondas refletidas com frequência $f_r$. Durante a aproximação, como o operador percebe o som da sirene e qual é a relação entre $f_r$ e $f_0$?
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) Mais grave do que o som emitido e $f_r < f_0$. \\
+            b) Mais agudo do que o som emitido e $f_r < f_0$. \\
+            c) Mais agudo do que o som emitido e $f_r = f_0$. \\
+            d) Mais agudo do que o som emitido e $f_r > f_0$. \\
+            e) Mais grave do que o som emitido e $f_r > f_0$.
+        \end{tabular}
+    \end{center}
+    \item Uma pessoa grita diante de um paredão rochoso e ouve o eco $2\,\mathrm{s}$ depois. Adotando a velocidade do som no ar como $340\,\mathrm{m/s}$, qual é a distância até o paredão?
+    \item O que é ressonância? Cite um exemplo do cotidiano em que ela aparece.
+\end{enumerate}
+\noindent\hyperref[gab:c24:b03]{Conferir o gabarito destas atividades.}
+
+
+\section{Ondas estacionárias}
+
+As \textbf{ondas estacionárias} aparecem quando duas ondas de mesma frequência e mesma amplitude se propagam em sentidos opostos no mesmo meio e se superpõem.
+
+O resultado é uma figura que parece parada, com pontos que não vibram e pontos que vibram bastante.
+
+\begin{itemize}
+    \item Os pontos que ficam parados são chamados de \textbf{nós}.
+    \item Os pontos que vibram com amplitude máxima são chamados de \textbf{ventres}.
+\end{itemize}
+
+Um exemplo muito importante aparece nas cordas de instrumentos musicais, como violão. Quando a corda vibra, formam-se ondas estacionárias. Dependendo do comprimento da corda, da tensão e da forma de vibração, o som produzido muda.
+
+Na forma mais simples de vibração, a corda tem um nó em cada ponta e um ventre no meio. Nela cabe meia onda: o comprimento de onda é o dobro do comprimento da parte que vibra. Por isso, girar a tarraxa não muda $\lambda$; muda a velocidade da onda e, com ela, a frequência. Em modos de vibração com mais ventres, surgem também nós intermediários ao longo da corda, e a distância entre dois nós vizinhos continua sendo meia onda ($\lambda/2$).
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Dois painéis de ondas estacionárias na mesma corda presa nas pontas, de comprimento L. Em cima, o modo mais simples tem dois nós nas extremidades e um ventre no meio, com L igual a lambda dividido por dois. Embaixo, o segundo modo tem três nós, sendo um no centro, e dois ventres, com L igual a lambda e distância de lambda dividido por dois entre nós vizinhos. Em cada painel, a linha cheia e a linha tracejada mostram dois instantes extremos da mesma corda.}]
+    % Painel (a): Modo fundamental L = lambda/2
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,3.85) {(a) Modo mais simples ($L = \lambda/2$)};
+    \fill[figLight!45] (0.35,2.0) rectangle (0.6,3.4);
+    \draw[line width=1.0pt] (0.6,2.0) -- (0.6,3.4);
+    \fill[figLight!45] (6.6,2.0) rectangle (6.85,3.4);
+    \draw[line width=1.0pt] (6.6,2.0) -- (6.6,3.4);
+    \draw[diag guide] (0.6,2.7) -- (6.6,2.7);
+    \draw[diag curve,domain=0.6:6.6,samples=120] plot (\x,{2.7 + 0.65*sin(30*(\x-0.6))});
+    \draw[draw=figBlue,densely dashed,line width=0.95pt,domain=0.6:6.6,samples=120] plot (\x,{2.7 - 0.65*sin(30*(\x-0.6))});
+    \fill[figInk] (0.6,2.7) circle (0.09);
+    \fill[figInk] (6.6,2.7) circle (0.09);
+    \node[anchor=north] at (0.6,1.94) {nó};
+    \node[anchor=north] at (6.6,1.94) {nó};
+    \draw[<->,line width=0.9pt,draw=figRed] (3.6,2.08) -- (3.6,3.32);
+    \node[diag label,text=figRed] at (3.6,2.7) {ventre};
+    \draw[<->,draw=figGray,line width=0.75pt] (0.6,1.25) -- (6.6,1.25) node[midway,below,text=figInk] {$L = \lambda/2$};
+
+    % Painel (b): Segundo modo L = lambda (3 nós e 2 ventres)
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,0.22) {(b) Segundo modo ($L = \lambda$)};
+    \fill[figLight!45] (0.35,-1.6) rectangle (0.6,-0.2);
+    \draw[line width=1.0pt] (0.6,-1.6) -- (0.6,-0.2);
+    \fill[figLight!45] (6.6,-1.6) rectangle (6.85,-0.2);
+    \draw[line width=1.0pt] (6.6,-1.6) -- (6.6,-0.2);
+    \draw[diag guide] (0.6,-0.9) -- (6.6,-0.9);
+    \draw[diag curve,domain=0.6:6.6,samples=160] plot (\x,{-0.9 + 0.65*sin(60*(\x-0.6))});
+    \draw[draw=figBlue,densely dashed,line width=0.95pt,domain=0.6:6.6,samples=160] plot (\x,{-0.9 - 0.65*sin(60*(\x-0.6))});
+    \foreach \x in {0.6,3.6,6.6} {\fill[figInk] (\x,-0.9) circle (0.09);}
+    \node[anchor=north] at (0.6,-1.66) {nó};
+    \node[anchor=north] at (3.6,-1.66) {nó};
+    \node[anchor=north] at (6.6,-1.66) {nó};
+    \draw[<->,line width=0.9pt,draw=figRed] (2.1,-1.52) -- (2.1,-0.28);
+    \node[diag label,text=figRed] at (2.1,-0.9) {ventre};
+    \draw[<->,line width=0.9pt,draw=figRed] (5.1,-1.52) -- (5.1,-0.28);
+    \node[diag label,text=figRed] at (5.1,-0.9) {ventre};
+    \draw[<->,draw=figBlue,line width=0.75pt] (0.6,-2.32) -- (3.6,-2.32) node[midway,below,text=figBlue] {$\lambda/2$};
+    \draw[<->,draw=figGray,line width=0.75pt] (0.6,-2.95) -- (6.6,-2.95) node[midway,below,text=figInk] {$L = \lambda$};
+\end{tikzpicture}%
+}{Ondas estacionárias em uma corda de comprimento $L$: a curva cheia e a tracejada mostram dois instantes opostos da mesma corda (não duas cordas). Nós permanecem parados; ventres vibram com amplitude máxima.}
+
+Se você aperta a corda do violão em uma casa diferente, muda o tamanho da parte que vibra. Com isso, muda o comprimento de onda, muda a frequência da onda estacionária e, portanto, muda a nota musical.
+
+Se a corda for tocada com mais força, a amplitude da vibração aumenta. O som fica mais intenso, mas a frequência da nota não muda apenas por isso.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c24:b04}
+\begin{enumerate}
+    \item O que são nós em uma onda estacionária?
+    \item O que são ventres?
+    \item Cite um exemplo do cotidiano em que aparecem ondas estacionárias.
+\end{enumerate}
+\noindent\hyperref[gab:c24:b04]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c24:b05}
+\begin{enumerate}
+\item Uma turma registra ondas em uma cuba com água. A tabela descreve duas regulagens do gerador, sem mudar a profundidade da água.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Registro} & \textbf{Cristas por segundo} & \textbf{Distância entre cristas} \\ \hline
+A & 4 & $0{,}50\,\mathrm{m}$ \\ \hline
+B & 8 & $0{,}25\,\mathrm{m}$ \\ \hline
+\end{tabular}
+\end{center}
+Qual conclusão os dados sustentam?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) A velocidade dobrou em B. \\
+b) A velocidade caiu à metade em B. \\
+c) A velocidade é $2\,\mathrm{m/s}$ nas duas regulagens. \\
+d) A frequência é a mesma nas duas regulagens. \\
+e) O período é maior em B. \\
+\end{tabular}
+\end{center}
+\item Uma ambulância com sirene de frequência constante passa por uma pessoa parada na calçada. Depois da passagem, o som parece mais grave. Isso ocorre porque
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) a sirene passa a vibrar mais lentamente. \\
+b) o afastamento faz as cristas da onda chegarem em intervalos maiores. \\
+c) o som deixa de precisar do ar. \\
+d) a velocidade do som no ar dobra. \\
+e) a frequência aumenta enquanto a ambulância se afasta. \\
+\end{tabular}
+\end{center}
+\item Duas cordas de violão produzem a mesma nota, mas uma é tocada com mais força e soa mais intensa. Qual grandeza da onda aumenta principalmente?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) O período. \\
+b) O comprimento de onda. \\
+c) A velocidade de propagação no ar. \\
+d) A frequência. \\
+e) A amplitude. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c24:b05]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+Neste capítulo, vimos que:
+
+\begin{itemize}
+    \item ondas são perturbações que transportam energia;
+    \item podem ser mecânicas ou eletromagnéticas;
+    \item possuem amplitude, comprimento de onda, frequência, período e velocidade;
+    \item podem ser longitudinais ou transversais;
+    \item o som é uma onda mecânica, longitudinal no ar e na água; sua altura depende da frequência (agudo ou grave), sua intensidade depende da amplitude (forte ou fraco) e o timbre distingue as fontes;
+    \item apresentam fenômenos como reflexão (incluindo o eco, com $2d = v\Delta t$), refração, interferência, difração, efeito Doppler, batimentos e ressonância;
+    \item podem formar ondas estacionárias, com nós e ventres.
+\end{itemize}
+
+Esses conceitos aparecem em muitas situações do dia a dia: no som da sala de aula, na música da festa, na luz do espelho, na sirene da ambulância, no violão da igreja, no sinal do celular e nas ondas da água depois da chuva.
+
+\chapter{Luz, espelhos e formação de imagens}
+\label{cap:c25}
+
+\section{Luz e propagação}
+
+A \textbf{luz} é uma onda eletromagnética capaz de sensibilizar nossos olhos. Ela permite enxergar objetos porque chega aos olhos diretamente de uma fonte luminosa ou depois de ser refletida por uma superfície.
+
+Uma lâmpada, o Sol e a tela de um celular são fontes de luz. Um livro, uma parede e uma pessoa iluminada não produzem luz visível própria em condições comuns; nós os vemos porque refletem luz.
+
+Em meios homogêneos, a luz se propaga em linha reta. Essa ideia ajuda a explicar sombras, eclipses e o funcionamento de câmaras escuras.
+
+\section{Cores dos objetos}
+
+A luz branca, como a luz do Sol, é composta pela mistura de todas as cores do espectro visível. A cor que enxergamos em um objeto opaco depende da luz que o ilumina e das cores que sua superfície reflete ou absorve:
+
+\begin{itemize}
+    \item um objeto \textbf{branco} reflete quase todas as cores da luz branca incidente;
+    \item um objeto \textbf{preto} absorve quase toda a luz visível que recebe (transformando grande parte dessa energia em calor, como veremos em Termologia);
+    \item um objeto \textbf{vermelho} iluminado por luz branca reflete predominantemente a luz vermelha e absorve as demais cores.
+\end{itemize}
+
+Por isso, a cor aparente muda quando a iluminação não é branca: se iluminarmos uma camiseta azul apenas com luz vermelha pura, ela absorverá o vermelho e não terá luz azul para refletir, parecendo escura (preta).
+
+\section{Reflexão da luz}
+
+A \textbf{reflexão} ocorre quando a luz incide em uma superfície e retorna ao meio de origem. Em um espelho plano, a reflexão é regular, pois a superfície é bem lisa. Em uma parede comum, a reflexão é difusa, pois a superfície apresenta irregularidades microscópicas.
+
+Para descrever a reflexão, usamos dois nomes importantes. O \textbf{raio incidente} é o raio de luz que chega à superfície; o \textbf{raio refletido} é o que sai dela. A reta perpendicular à superfície no ponto em que a luz bate recebe o nome de \textbf{normal}.
+
+Os ângulos são medidos em relação à normal, não em relação ao espelho. O \textbf{ângulo de incidência} ($\theta_i$) fica entre o raio incidente e a normal. O \textbf{ângulo de reflexão} ($\theta_r$) fica entre o raio refletido e a normal.
+
+A \textbf{lei da reflexão} diz que os dois ângulos são sempre iguais:
+
+\begin{equation}
+    \theta_i = \theta_r
+\end{equation}
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Raio incidente e raio refletido sobre um espelho plano. Seus ângulos são iguais e medidos em relação à normal perpendicular à superfície.}]
+    \fill[figLight!20] (0,-0.25) rectangle (6.6,0);
+    \draw[line width=1.1pt] (0,0) -- (6.6,0);
+    \foreach \x in {0.1,0.55,...,6.3} {\draw[draw=figGray] (\x,-0.2) -- (\x+0.2,0);}
+    \draw[diag guide] (3.3,0) -- (3.3,3.1);
+    \node[anchor=south] at (3.3,3.15) {normal};
+    \draw[diag flow,draw=figBlue] (1.1,2.2) -- (3.3,0);
+    \draw[diag flow,draw=figRed] (3.3,0) -- (5.5,2.2);
+    \node[text=figBlue,anchor=east] at (1.8,2.4) {raio incidente};
+    \node[text=figRed,anchor=west] at (4.8,2.4) {raio refletido};
+    \draw (3.3,0.8) arc[start angle=90,end angle=135,radius=0.8];
+    \draw (3.3,0.8) arc[start angle=90,end angle=45,radius=0.8];
+    \node at (2.8,1.12) {$\theta_i$};
+    \node at (3.8,1.12) {$\theta_r$};
+    \node[anchor=north] at (3.3,-0.4) {espelho};
+\end{tikzpicture}
+}
+\begin{center}\textit{Lei da reflexão: ângulos medidos a partir da normal são iguais.}\end{center}
+
+Uma \textbf{imagem real} se forma onde os raios de luz efetivamente se encontram. Podemos projetá-la em uma tela. Uma \textbf{imagem virtual} se forma onde os prolongamentos dos raios parecem se encontrar. Os raios não passam por esse ponto, e uma tela colocada ali não recebe a imagem.
+
+No espelho plano, os raios refletidos chegam ao observador pela frente do espelho. Ao prolongar seus caminhos para trás, encontramos a posição aparente da imagem:
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=1cm,alt={Objeto à frente de um espelho plano e imagem virtual atrás dele, à mesma distância. Raios refletidos divergem pela frente; seus prolongamentos tracejados se encontram na posição aparente da imagem.}]
+    \draw[line width=1.2pt] (0,-0.5)--(0,3.5) node[above] {espelho};
+    \draw[diag flow] (-2,0)--(-2,2) node[above] {objeto};
+    \draw[diag guide] (2,0)--(2,2) node[above] {imagem virtual};
+    \draw[diag flow,draw=figBlue] (-2,2)--(0,2)--(-2.5,2);
+    \draw[diag flow,draw=figRed] (-2,2)--(0,1)--(-2.5,-0.25);
+    \draw[diag guide] (0,2)--(2,2) (0,1)--(2,2);
+    \draw[draw=figGray] (-2,-0.4)--(2,-0.4);
+    \node[below] at (-1,-0.4) {$d$};\node[below] at (1,-0.4) {$d$};
+\end{tikzpicture}}
+
+As linhas tracejadas são prolongamentos, não trajetórias de luz atrás do espelho. Objeto e imagem ficam a uma mesma distância $d$ do espelho.
+
+Na reflexão em espelhos planos, a imagem possui características importantes:
+
+\begin{itemize}
+    \item é virtual, pois parece estar atrás do espelho;
+    \item tem o mesmo tamanho do objeto;
+    \item fica à mesma distância do espelho que o objeto;
+    \item mantém cima e baixo; o que o espelho inverte é frente e trás. A troca de esquerda e direita é só aparente: é a chamada \textbf{inversão lateral}.
+\end{itemize}
+
+Cada ponto da imagem fica exatamente atrás do ponto correspondente do objeto, do outro lado do espelho. Levante a mão direita: na imagem, a mão levantada fica do mesmo lado que a sua. Mas, se imaginarmos a imagem como outra pessoa virada para nós, essa seria a mão esquerda dela.
+
+Você pode observar a inversão lateral escrevendo uma palavra à mão e olhando-a pelo espelho: ela aparece espelhada. Para mostrar a folha ao espelho, você precisa virá-la de frente para ele. É esse giro da folha, e não o espelho, que troca a esquerda e a direita da palavra; o espelho só inverte frente e trás.
+
+A mesma ideia explica as ambulâncias que têm o próprio nome escrito invertido no capô. Quem se vira para trás e olha o capô de frente lê o nome invertido, como foi pintado. O motorista do carro da frente, porém, não se vira: vê a ambulância pelo retrovisor. Sem esse giro, ele enxerga o nome trocado em relação a quem se virou, isto é, na posição correta.
+
+Essas características aparecem em banheiros, retrovisores, salões, lojas e instrumentos ópticos simples.
+
+\section{Espelhos esféricos}
+
+Espelhos curvos podem ser côncavos ou convexos. Um espelho \textbf{côncavo} tem a parte refletora voltada para dentro, como o lado interno de uma colher. Um espelho \textbf{convexo} tem a parte refletora voltada para fora, como o lado externo de uma colher.
+
+Espelhos convexos formam sempre imagens \textbf{virtuais}, \textbf{direitas} (de cabeça para cima, não invertidas) e \textbf{menores}, o que amplia o campo de visão. Por isso, são usados em retrovisores e em esquinas de corredores ou estacionamentos.
+
+Espelhos côncavos possuem dois pontos de referência importantes sobre seu eixo: o \textbf{centro de curvatura} ($C$, centro da esfera da qual o espelho faz parte) e o \textbf{foco} ($F$, a meio caminho entre $C$ e o espelho). A posição do objeto em relação a $C$ e $F$ determina o tipo e o tamanho da imagem formada, conforme resume a tabela abaixo.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}p{0.27\linewidth}|>{\raggedright\arraybackslash}p{0.37\linewidth}|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{Espelho e posição do objeto} & \textbf{Imagem formada} & \textbf{Uso comum} \\ \hline
+Plano (qualquer posição) & virtual, direita e do mesmo tamanho & banheiros, salas e provadores \\ \hline
+Convexo (qualquer posição) & sempre virtual, direita e menor & retrovisores e corredores (campo amplo) \\ \hline
+Côncavo: além de $C$ & real, invertida e menor & telescópios refletores \\ \hline
+Côncavo: sobre $C$ & real, invertida e do mesmo tamanho & caso de referência geométrica \\ \hline
+Côncavo: entre $C$ e $F$ & real, invertida e maior & projeção ampliada em tela \\ \hline
+Côncavo: sobre o foco $F$ & raios refletidos paralelos (sem imagem a distância finita) & faróis e holofotes (feixe paralelo) \\ \hline
+Côncavo: entre $F$ e o espelho & virtual, direita e maior & espelho de maquiagem e dentista \\ \hline
+\end{tabularx}
+\end{center}
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c25:b01}
+\begin{enumerate}
+    \item Explique por que conseguimos ver um objeto que não produz luz própria.
+    \item Cite uma evidência cotidiana de que a luz se propaga em linha reta.
+    \item Liste duas características da imagem formada por um espelho plano.
+    \item Por que espelhos convexos são úteis em retrovisores?
+    \item Por que uma camiseta azul parece azul à luz do Sol, mas pareceria escura em uma sala iluminada apenas por luz vermelha pura?
+    \item Compare a imagem formada por um espelho côncavo quando o objeto está bem próximo com a imagem formada por um espelho convexo.
+\end{enumerate}
+\noindent\hyperref[gab:c25:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c25:b02}
+\begin{enumerate}
+\item Um espelho plano vertical está na parede de uma sala. A tabela mostra as distâncias de dois objetos à superfície do espelho.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Objeto} & \textbf{Distância ao espelho} \\ \hline
+Pessoa & $1{,}2\,\mathrm{m}$ \\ \hline
+Cartaz & $2{,}0\,\mathrm{m}$ \\ \hline
+\end{tabular}
+\end{center}
+A distância entre a pessoa e sua própria imagem é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $0{,}6\,\mathrm{m}$. \\
+b) $1{,}2\,\mathrm{m}$. \\
+c) $2{,}0\,\mathrm{m}$. \\
+d) $2{,}4\,\mathrm{m}$. \\
+e) $4{,}0\,\mathrm{m}$. \\
+\end{tabular}
+\end{center}
+\item Um raio de luz incide em um espelho plano fazendo um ângulo de $35^\circ$ com a normal, linha perpendicular ao espelho. Qual é o ângulo do raio refletido com essa mesma normal?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $35^\circ$. \\
+b) $55^\circ$. \\
+c) $70^\circ$. \\
+d) $90^\circ$. \\
+e) $145^\circ$. \\
+\end{tabular}
+\end{center}
+\item Um motorista usa um espelho convexo para observar uma área maior atrás do veículo. A imagem dos carros nesse espelho é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) real, invertida e maior. \\
+b) real, direita e menor. \\
+c) virtual, direita e menor. \\
+d) virtual, invertida e maior. \\
+e) real e do mesmo tamanho. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c25:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item objetos visíveis refletem ou emitem luz; a cor de um objeto depende das cores que sua superfície reflete sob a luz que o ilumina;
+    \item reflexão obedece à lei dos ângulos iguais ($\theta_i = \theta_r$);
+    \item espelho plano forma imagem virtual, direita, do mesmo tamanho e à mesma distância; inverte frente e trás;
+    \item espelhos convexos formam imagens virtuais, direitas e menores (campo amplo); côncavos podem ampliar imagens próximas (virtuais e direitas) ou formar imagens reais e invertidas de objetos distantes.
+\end{itemize}
+
+\chapter{Lentes e instrumentos ópticos}
+\label{cap:c26}
+
+\section{Refração e lentes}
+
+A \textbf{refração} ocorre quando a luz passa de um meio para outro e muda sua velocidade de propagação. Em muitas situações, essa mudança vem acompanhada de desvio na direção da luz, exceto quando a luz incide perpendicularmente à superfície.
+
+É por causa da refração que um lápis parcialmente mergulhado em um copo com água parece quebrado. A luz que vem da parte submersa muda de direção ao passar da água para o ar.
+
+\subsection{Índice de refração, reflexão total e dispersão}
+
+Para comparar o quanto um meio transparente reduz a velocidade da luz, usamos o \textbf{índice de refração} ($n$):
+
+\begin{equation}
+    n = \frac{c}{v}
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $n$ é o índice de refração do meio (um número sem unidade, sempre maior ou igual a $1$);
+    \item $c \approx 3 \cdot 10^8\,\mathrm{m/s}$ é a velocidade da luz no vácuo;
+    \item $v$ é a velocidade da luz no meio considerado, em $\mathrm{m/s}$.
+\end{itemize}
+
+Quanto maior o índice de refração, mais devagar a luz se propaga naquele meio: no ar, $n \approx 1{,}0$; na água, $n \approx 1{,}33$; em um vidro comum onde $v = 2 \cdot 10^8\,\mathrm{m/s}$, temos $n = \frac{3 \cdot 10^8}{2 \cdot 10^8} = 1{,}5$. Ao passar obliquamente para um meio de índice maior (mais refringente), a luz desacelera e se aproxima da normal; ao passar para um meio de índice menor, ela acelera e se afasta da normal.
+
+Quando a luz tenta sair de um meio de índice maior para um de índice menor (por exemplo, de vidro para ar) com um ângulo de incidência suficientemente grande (acima do chamado \emph{ângulo limite}), ela não atravessa para o outro meio e reflete integralmente de volta. Esse fenômeno chama-se \textbf{reflexão interna total}. Ele é o princípio da \textbf{fibra óptica}, usada em cabos de internet de alta velocidade e em exames médicos: a luz vai sofrendo sucessivas reflexões internas totais ao longo do filamento, percorrendo longas distâncias com pouquíssima perda.
+
+Além disso, em um mesmo material transparente, o índice de refração varia ligeiramente conforme a cor (frequência) da luz. Ao atravessar um prisma de vidro ou gotas de chuva, cada cor sofre um desvio diferente — a luz violeta desvia mais e a vermelha desvia menos. Essa separação da luz branca em suas cores componentes chama-se \textbf{dispersão da luz} e explica a formação do arco-íris.
+
+As \textbf{lentes} usam a refração para desviar raios de luz e formar imagens. Elas podem ser convergentes ou divergentes.
+
+\begin{itemize}
+    \item Lentes convergentes tendem a aproximar os raios de luz.
+    \item Lentes divergentes tendem a afastar os raios de luz.
+\end{itemize}
+
+O desvio da luz depende dos meios envolvidos e da forma da lente. Uma lente mais espessa no centro, em geral, comporta-se como convergente no ar. Uma lente mais fina no centro, em geral, comporta-se como divergente. Essa descrição é suficiente para interpretar a maioria das questões introdutórias.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Tipo de lente} & \textbf{Efeito sobre raios paralelos} & \textbf{Uso comum} \\ \hline
+Convergente & aproxima os raios & lupa e correção de hipermetropia \\ \hline
+Divergente & afasta os raios & correção de miopia \\ \hline
+\end{tabular}
+\end{center}
+
+Em questões do ENEM, muitas vezes não é preciso calcular posição de imagem. O mais importante é reconhecer se a lente concentra ou espalha a luz e relacionar isso ao problema apresentado.
+
+\subsection{Uma imagem real formada por lente}
+
+Uma lente convergente pode reunir raios e formar uma imagem real. O \textbf{foco}, marcado por F, é o ponto em que chegam raios que incidem paralelos ao eixo, no modelo de lente fina. No desenho, o objeto está a duas distâncias focais da lente. Um raio paralelo sai em direção ao foco; outro passa pelo centro sem desvio nesse modelo. Eles se encontram do outro lado, formando uma imagem real invertida.
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=1cm,alt={Lente convergente com objeto a duas distâncias focais. Um raio paralelo sai passando pelo foco; outro atravessa o centro. Os raios se encontram do outro lado e formam imagem real invertida, projetável em tela.}]
+    \draw[draw=figGray] (-4,0)--(4,0) node[right] {eixo};
+    \draw[diag flow,<->] (0,-2.2)--(0,2.2) node[above] {lente};
+    \draw[diag flow] (-3,0)--(-3,1.5) node[above] {objeto};
+    \draw[diag flow] (3,0)--(3,-1.5) node[below] {imagem real};
+    \foreach \x in {-1.5,1.5} {\fill (\x,0) circle (0.05);\node[below] at (\x,0) {F};}
+    \draw[diag flow,draw=figBlue] (-3,1.5)--(0,1.5)--(3,-1.5);
+    \draw[diag flow,draw=figRed] (-3,1.5)--(3,-1.5);
+    \draw[diag guide] (3,-1.9)--(3,0.4) node[above] {tela};
+\end{tikzpicture}}
+
+Uma tela na posição de encontro dos raios recebe a imagem. O desenho apresenta um caso específico; outras posições do objeto podem produzir outro tamanho de imagem ou uma imagem virtual.
+
+\section{Olho humano e correção da visão}
+
+O olho humano funciona como um sistema óptico. A córnea e o cristalino ajudam a desviar a luz para formar imagem na retina. A retina é a região sensível à luz, onde a informação visual começa a ser transformada em sinais enviados ao cérebro.
+
+Problemas de visão podem ocorrer quando a imagem não se forma adequadamente na retina.
+
+Na miopia, a imagem de objetos distantes tende a se formar antes da retina. A lente divergente ajuda a espalhar os raios antes de entrarem no olho, deslocando a formação da imagem para a retina. Na hipermetropia, a imagem tende a se formar depois da retina; a lente convergente ajuda a concentrar os raios.
+
+O olho também ajusta o cristalino para focalizar objetos a diferentes distâncias. Esse ajuste é chamado de acomodação visual. Com a idade, a capacidade de acomodação pode diminuir, dificultando a visão de perto. Esse problema é a \textbf{presbiopia}, conhecida como ``vista cansada'', e costuma ser corrigido com lentes convergentes para leitura.
+
+No \textbf{astigmatismo}, a córnea tem curvatura diferente em direções diferentes, como uma colher, que é mais curva em um sentido do que no outro. A imagem fica distorcida, e a correção usa lentes cilíndricas, que desviam a luz mais em uma direção do que na outra.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Problema} & \textbf{Descrição simples} & \textbf{Correção comum} \\ \hline
+Miopia & dificuldade para ver longe & lente divergente \\ \hline
+Hipermetropia & dificuldade para ver perto & lente convergente \\ \hline
+Presbiopia & perda gradual de foco para perto & lente convergente para leitura \\ \hline
+Astigmatismo & distorção por curvatura irregular & lentes cilíndricas \\ \hline
+\end{tabular}
+\end{center}
+
+\section{Instrumentos ópticos}
+
+Instrumentos ópticos usam espelhos, lentes ou combinações desses elementos para ampliar imagens, corrigir a visão ou registrar cenas.
+
+Alguns exemplos:
+
+\begin{itemize}
+    \item a lupa usa lente convergente para ampliar objetos próximos;
+    \item óculos corrigem a formação da imagem no olho;
+    \item câmeras formam imagens em sensores ou filmes;
+    \item microscópios ampliam objetos muito pequenos;
+    \item telescópios ajudam a observar objetos distantes.
+\end{itemize}
+
+No ENEM, a óptica costuma aparecer associada a situações reais: escolha de espelhos, segurança no trânsito, formação de sombras, correção visual, fotografia, instrumentos médicos e leitura de esquemas.
+
+Uma câmera fotográfica, por exemplo, usa lentes para formar uma imagem real sobre um sensor. Um microscópio combina lentes para ampliar objetos pequenos. Um telescópio coleta luz de objetos distantes e forma uma imagem que pode ser ampliada. Em todos esses casos, a pergunta física é parecida: como a luz é desviada e onde a imagem se forma?
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c26:b01}
+\begin{enumerate}
+    \item O que é refração?
+    \item Por que um lápis dentro de um copo com água pode parecer quebrado?
+    \item Qual é a diferença básica entre lente convergente e lente divergente?
+    \item Que tipo de lente costuma corrigir miopia?
+    \item Cite um instrumento óptico e explique sua função.
+    \item Em um plástico transparente, a luz se propaga com velocidade de $2 \cdot 10^8\,\mathrm{m/s}$. Usando $c = 3 \cdot 10^8\,\mathrm{m/s}$, calcule o índice de refração desse material.
+    \item Qual fenômeno óptico mantém a luz guiada dentro de uma fibra óptica, e qual fenômeno separa a luz branca nas cores do arco-íris?
+\end{enumerate}
+\noindent\hyperref[gab:c26:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c26:b02}
+\begin{enumerate}
+\item Em uma oficina de óptica, duas lentes transparentes são testadas com feixes paralelos. Os resultados estão na tabela.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Lente no ar} & \textbf{Raios inicialmente paralelos} \\ \hline
+I & Aproximam-se após atravessar a lente \\ \hline
+II & Afastam-se após atravessar a lente \\ \hline
+\end{tabular}
+\end{center}
+Qual lente pode concentrar luz solar em um pequeno ponto sobre uma tela?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) Somente II, porque é divergente. \\
+b) Somente I, porque é convergente. \\
+c) As duas, porque toda lente concentra luz. \\
+d) Nenhuma, porque a luz não se desvia em lentes. \\
+e) Somente II, porque é um espelho. \\
+\end{tabular}
+\end{center}
+\item Um esquema de olho míope mostra a imagem de um objeto distante formada antes da retina. A lente corretiva deve
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) concentrar ainda mais os raios. \\
+b) impedir a refração na córnea. \\
+c) substituir a retina. \\
+d) ser divergente para deslocar a formação da imagem até a retina. \\
+e) ser opaca para bloquear a luz. \\
+\end{tabular}
+\end{center}
+\item Uma turma quer projetar numa parede a imagem de uma seta luminosa. Com uma lente convergente, coloca a seta a duas distâncias focais da lente. A imagem obtida é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) real, invertida e projetável. \\
+b) virtual, direita e projetável. \\
+c) real, direita e não projetável. \\
+d) virtual, invertida e não projetável. \\
+e) sempre maior, qualquer que seja a posição. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c26:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item refração envolve mudança de velocidade da luz ao passar de um meio para outro; o índice de refração mede essa redução ($n = c/v$);
+    \item a reflexão interna total guia a luz em fibras ópticas, e a dispersão separa a luz branca em cores no prisma e no arco-íris;
+    \item lentes convergentes aproximam raios; divergentes afastam raios;
+    \item miopia costuma ser corrigida com lente divergente; hipermetropia, com convergente;
+    \item câmeras, microscópios e telescópios usam lentes para formar ou ampliar imagens.
+\end{itemize}
+
+\chapter{Radiação e ondas eletromagnéticas}
+\label{cap:c27}
+
+\section{O que entra neste capítulo}
+
+A palavra \textbf{radiação} pode assustar, mas ela aparece em muitas situações comuns. A luz do Sol, o sinal de rádio, o Wi-Fi, o controle remoto, o forno de micro-ondas, a radiografia e a luz emitida por uma lâmpada são exemplos ligados à radiação eletromagnética.
+
+Neste capítulo, vamos estudar uma versão enxuta de \textbf{Física Moderna}, nome dado às ideias desenvolvidas a partir do início do século XX para explicar a luz, os átomos e os núcleos atômicos. A Física estudada nos capítulos anteriores, de Newton e de outros cientistas, é chamada de \textbf{Física Clássica}. O foco será entender ideias, comparar situações e interpretar aplicações tecnológicas, no nível do ENEM.
+
+Entram agora:
+
+\begin{itemize}
+    \item radiação eletromagnética;
+    \item espectro eletromagnético;
+    \item radiações ionizantes e não ionizantes;
+    \item quantização da energia;
+    \item efeito fotoelétrico;
+    \item modelo atômico em linguagem introdutória;
+    \item radioatividade básica;
+    \item aplicações cotidianas, médicas, ambientais e tecnológicas.
+\end{itemize}
+
+Ficam fora desta apostila a teoria da relatividade, o tratamento matemático completo da Física Quântica e os cálculos detalhados de decaimentos e de energia nuclear. Quando esses temas aparecerem em uma questão, o texto da própria questão costuma trazer as informações necessárias.
+
+\section{Radiação eletromagnética}
+
+A \textbf{radiação eletromagnética} é uma forma de energia que se propaga por ondas eletromagnéticas. Ela não precisa de ar, água ou outro meio material para viajar. Por isso, a luz do Sol consegue atravessar o espaço e chegar à Terra.
+
+As ondas eletromagnéticas possuem campos elétricos e magnéticos que variam durante a propagação. Para o nosso nível, a ideia principal é esta:
+
+\begin{quote}
+\textbf{toda radiação eletromagnética transporta energia, mas nem toda radiação tem o mesmo efeito sobre a matéria.}
+\end{quote}
+
+A diferença entre as radiações está principalmente na frequência, no comprimento de onda e na energia associada.
+
+Como vimos em Ondulatória:
+
+\begin{equation}
+    v = \lambda f
+\end{equation}
+
+Para ondas eletromagnéticas no vácuo, a velocidade é a velocidade da luz:
+
+\begin{equation}
+    c \approx 3 \cdot 10^8\,\mathrm{m}/\mathrm{s}
+\end{equation}
+
+Assim:
+
+\begin{equation}
+    c = \lambda f
+\end{equation}
+
+Se a frequência aumenta, o comprimento de onda diminui. Se o comprimento de onda aumenta, a frequência diminui. Como $c$ é fixo, frequência e comprimento de onda são inversamente proporcionais.
+
+Por exemplo, uma rádio FM transmite em $100\,\mathrm{MHz}$, isto é, $100 \cdot 10^{6} = 1 \cdot 10^{8}\,\mathrm{Hz}$. Seu comprimento de onda é:
+
+\begin{equation}
+    \lambda = \frac{c}{f} = \frac{3 \cdot 10^{8}}{1 \cdot 10^{8}} = 3\,\mathrm{m}
+\end{equation}
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Duas ondas no mesmo meio: a superior tem comprimento de onda maior e frequência menor; a inferior tem comprimento menor e frequência maior.}]
+    \draw[diag guide] (0,0) -- (7.4,0);
+    \draw[diag guide] (0,-1.7) -- (7.4,-1.7);
+    \draw[diag curve,domain=0:7.4,samples=160] plot (\x,{0.35*sin(120*\x)});
+    \draw[diag curve,draw=figRed,domain=0:7.4,samples=240] plot (\x,{-1.7+0.35*sin(360*\x)});
+    \draw[<->,draw=figBlue] (0.75,0.65) -- (3.75,0.65) node[midway,above] {$\lambda$ maior};
+    \draw[<->,draw=figRed] (0.25,-1.05) -- (1.25,-1.05) node[midway,above] {$\lambda$ menor};
+    \node[anchor=west] at (7.7,0) {$f$ menor};
+    \node[anchor=west] at (7.7,-1.7) {$f$ maior};
+\end{tikzpicture}
+}
+\begin{center}\textit{Em cima: onda de menor frequência. Embaixo: onda de maior frequência.}\end{center}
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Radiação atravessando o espaço entre Sol e Terra. Ondas eletromagnéticas não precisam de ar ou de outro meio material.}]
+    \filldraw[fill=figWarm!20,draw=figWarm] (0.8,1.4) circle (0.7);
+    \node at (0.8,1.4) {Sol};
+    \foreach \a in {45,90,135,180,225,270,315} {
+        \draw[draw=figWarm] (0.8,1.4) ++(\a:0.8) -- ++(\a:0.2);
+    }
+    \filldraw[fill=figBlue!12,draw=figBlue] (7,1.4) circle (0.85);
+    \node at (7,1.4) {Terra};
+    \draw[diag flow,draw=figWarm] (1.7,1.4) -- (5.95,1.4) node[midway,above] {radiação};
+    \node at (3.85,0.55) {espaço sem ar};
+\end{tikzpicture}
+}
+\begin{center}\textit{Ondas eletromagnéticas propagam-se no vácuo.}\end{center}
+
+\section{O espectro eletromagnético}
+
+O \textbf{espectro eletromagnético} organiza as ondas eletromagnéticas de acordo com frequência, comprimento de onda e energia.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Faixa} & \textbf{Uso ou ocorrência} & \textbf{Energia relativa} \\ \hline
+Ondas de rádio & rádio, TV e comunicação & menor \\ \hline
+Micro-ondas & forno de micro-ondas, Wi-Fi e radar & baixa \\ \hline
+Infravermelho & controle remoto e calor emitido por corpos & baixa a intermediária \\ \hline
+Luz visível & visão humana, lâmpadas e Sol & intermediária \\ \hline
+Ultravioleta & Sol, bronzeamento e esterilização & alta \\ \hline
+Raios X & radiografias e tomografias & muito alta \\ \hline
+Raios gama & materiais radioativos e fenômenos nucleares & altíssima \\ \hline
+\end{tabular}
+\end{center}
+
+\diagrama[0.98]{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Espectro em ordem de frequência crescente: rádio, micro-ondas, infravermelho, visível, ultravioleta, raios X e gama. Energia cresce nessa ordem; comprimento de onda diminui.}]
+    \foreach \x/\lab/\cor in {0/Rádio/figBlue,1.8/{Micro-\\ondas}/figBlue,3.6/{Infra-\\vermelho}/figWarm,5.4/Visível/figGreen,7.2/{Ultra-\\violeta}/figRed,9/{Raios X}/figRed,10.8/{Raios\\gama}/figRed} {
+        \filldraw[fill=\cor!12,draw=\cor,rounded corners=2pt] (\x,0) rectangle ++(1.65,1.3);
+        \node[align=center] at (\x+0.825,0.65) {\lab};
+    }
+    \draw[diag flow] (0,1.85) -- (12.45,1.85) node[midway,above] {frequência e energia aumentam};
+    \draw[diag flow] (12.45,-0.55) -- (0,-0.55) node[midway,below] {comprimento de onda aumenta};
+\end{tikzpicture}
+}
+\begin{center}\textit{Frequência e energia aumentam da esquerda para a direita.}\end{center}
+
+A luz visível é apenas uma pequena parte do espectro. Nossos olhos conseguem perceber cores como vermelho, laranja, amarelo, verde, azul e violeta, mas existem muitas radiações que não enxergamos. Note também que micro-ondas são uma subfaixa das ondas de rádio de frequência mais alta; por isso, radares podem ser descritos tanto como ondas de rádio quanto como micro-ondas.
+
+O infravermelho, por exemplo, está associado à sensação de calor. Já o ultravioleta, mesmo invisível, pode causar queimaduras na pele e aumentar o risco de problemas de saúde quando a exposição ao Sol é excessiva.
+
+\section{Radiação ionizante e não ionizante}
+
+Uma distinção importante é entre \textbf{radiações ionizantes} e \textbf{radiações não ionizantes}.
+
+A radiação é chamada de ionizante quando tem energia suficiente para arrancar elétrons de átomos ou moléculas. Um átomo ou molécula que perdeu ou ganhou elétrons passa a ter carga elétrica e recebe o nome de \textbf{íon}; daí vem a palavra ``ionizante''. Isso pode alterar células e materiais.
+
+São exemplos de radiações ionizantes:
+
+\begin{itemize}
+    \item raios X;
+    \item raios gama;
+    \item parte da radiação ultravioleta mais energética.
+\end{itemize}
+
+São exemplos de radiações não ionizantes:
+
+\begin{itemize}
+    \item ondas de rádio;
+    \item micro-ondas;
+    \item infravermelho;
+    \item luz visível;
+    \item parte da radiação ultravioleta menos energética.
+\end{itemize}
+
+Isso não significa que toda radiação não ionizante seja inofensiva. Um forno de micro-ondas pode aquecer alimentos porque transfere energia para moléculas de água. Uma luz muito intensa pode prejudicar os olhos. O ponto principal é que os mecanismos de interação com a matéria são diferentes.
+
+\section{Quantização da energia}
+
+Na Física Clássica, muitas grandezas parecem variar de modo contínuo. Podemos imaginar uma lâmpada ficando mais fraca ou mais forte aos poucos, por exemplo.
+
+Na Física Moderna, aparece uma ideia nova: em certas situações, a energia é transferida em ``pacotes''. Esses pacotes são chamados de \textbf{quanta}. No caso da luz e de outras radiações eletromagnéticas, usamos o nome \textbf{fóton}.
+
+Um fóton é um pacote de energia da radiação eletromagnética.
+
+A energia de um fóton depende da frequência da radiação:
+
+\begin{equation}
+    E = h f
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $E$ é a energia do fóton;
+    \item $h$ é a constante de Planck, cerca de $6{,}6 \cdot 10^{-34}\,\mathrm{J\cdot s}$, um número muito pequeno;
+    \item $f$ é a frequência da radiação.
+\end{itemize}
+
+Para o ENEM, o mais importante é interpretar a relação:
+
+\begin{quote}
+\textbf{quanto maior a frequência, maior a energia de cada fóton.}
+\end{quote}
+
+Por isso, raios X e raios gama são mais energéticos que ondas de rádio e micro-ondas.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=0.85cm,alt={Gráfico de energia do fóton por frequência: reta crescente passando pela origem, expressa por energia igual a constante de Planck vezes frequência.}]
+    \draw[diag axis] (0,0) -- (6.8,0) node[right] {frequência ($f$)};
+    \draw[diag axis] (0,0) -- (0,4.7) node[above] {energia ($E$)};
+    \draw[diag curve] (0,0) -- (6.2,3.7);
+    \node[text=figBlue,anchor=south east] at (5.6,3.85) {$E=hf$};
+    \node[below left] at (0,0) {$0$};
+\end{tikzpicture}
+}
+\begin{center}\textit{Baixa frequência: fóton menos energético. Alta frequência: fóton mais energético.}\end{center}
+
+\section{Efeito fotoelétrico}
+
+O \textbf{efeito fotoelétrico} acontece quando a luz incide sobre um material e consegue arrancar elétrons dele.
+
+Esse fenômeno foi importante porque mostrou que a luz pode se comportar como pacotes de energia. Não basta aumentar a intensidade de uma luz qualquer. Para arrancar elétrons, cada fóton precisa ter energia suficiente.
+
+Como a energia do fóton é dada por:
+
+\begin{equation}
+    E = h f
+\end{equation}
+
+a frequência da radiação é decisiva.
+
+Uma forma simples de comparar:
+
+\begin{itemize}
+    \item luz de baixa frequência pode não arrancar elétrons, mesmo que seja intensa;
+    \item luz de frequência suficientemente alta pode arrancar elétrons;
+    \item aumentar a intensidade aumenta a quantidade de fótons, mas não aumenta a energia de cada fóton.
+\end{itemize}
+
+No efeito fotoelétrico \textbf{externo} mostrado aqui, elétrons saem da superfície do material. Um aparelho que funciona assim é o \textbf{fototubo}. A luz chega a uma placa de metal e arranca elétrons. Esses elétrons atravessam o espaço vazio do tubo e chegam a outra placa.
+
+Sensores de luz comuns e as portas automáticas comuns não funcionam por essa saída de elétrons. No sensor de luz usual, feito de semicondutor, a luz cede energia aos elétrons e eles permanecem no material. Esse processo é o \textbf{efeito fotoelétrico interno}. Uma dessas portas pode usar esse semicondutor ou um sensor que apenas percebe a aproximação de alguém. Painéis solares também mantêm as cargas dentro do material.
+
+Numa célula \textbf{fotovoltaica}, a luz fornece energia para liberar cargas que podem se mover dentro do semicondutor. A estrutura interna da célula separa essas cargas. Quando conectamos um circuito, elas podem produzir corrente elétrica. Assim, a célula transforma parte da energia da luz em energia elétrica.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Efeito fotoelétrico externo: fótons incidentes em um metal produzem elétrons ejetados quando sua energia supera o limiar do material.}]
+    \filldraw[fill=figLight!25] (2.5,0) rectangle (7.5,0.5);
+    \node at (5,0.25) {metal};
+    \foreach \x in {0.4,1.1,1.8} {
+        \draw[diag flow,draw=figWarm] (\x,2.9) -- (\x+2.1,0.6);
+    }
+    \node[text=figWarm,anchor=south] at (1.1,3.05) {fótons incidentes};
+    \foreach \x/\y in {4.2/1.7,5.2/2.2,6.2/1.9} {
+        \draw[diag flow,draw=figBlue] (\x,0.6) -- (\x+0.6,\y);
+        \filldraw[fill=white,draw=figBlue] (\x+0.6,\y+0.17) circle (0.1);
+    }
+    \node[text=figBlue,anchor=south] at (5.9,2.6) {elétrons ejetados};
+\end{tikzpicture}
+}
+\begin{center}\textit{Elétrons são arrancados quando a frequência da luz é suficiente.}\end{center}
+
+\section{Modelo atômico e emissão de luz}
+
+Como vimos em Eletricidade, o átomo pode ser pensado, em uma visão introdutória, como uma região central chamada \textbf{núcleo}, formada por prótons e, exceto no hidrogênio comum, também por nêutrons, ao redor da qual ficam os elétrons.
+
+Na Física Moderna, os elétrons não podem ter qualquer energia. Eles ocupam níveis de energia. Quando um elétron recebe energia, pode passar para um nível mais alto. Quando retorna para um nível mais baixo, pode emitir energia na forma de radiação.
+
+Essa ideia ajuda a entender por que certos materiais emitem cores específicas.
+
+Exemplos:
+
+\begin{itemize}
+    \item lâmpadas de vapor de sódio emitem luz amarelada;
+    \item fogos de artifício usam substâncias que emitem cores diferentes;
+    \item estrelas e lâmpadas podem ser estudadas pela luz que emitem.
+\end{itemize}
+
+No ENEM, esse tema costuma aparecer ligado à interpretação de textos, espectros, tecnologias e aplicações, mais do que a cálculos detalhados.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Elétron passando de um nível atômico de maior energia para outro de menor energia e emitindo um fóton correspondente à diferença.}]
+    \draw[diag axis] (0,0.4) -- (0,3.9) node[above] {energia};
+    \draw[line width=1.1pt] (0.5,3.1) -- (5.2,3.1) node[right] {$n=2$};
+    \draw[line width=1.1pt] (0.5,1) -- (5.2,1) node[right] {$n=1$};
+    \fill[figBlue] (1.7,3.1) circle (0.1);
+    \fill[figBlue] (1.7,1) circle (0.1);
+    \draw[diag flow,draw=figGreen] (1.7,2.9) -- (1.7,1.2);
+    \node[anchor=east,align=right] at (1.4,2) {elétron};
+    \draw[diag flow,draw=figWarm,domain=0:2.4,samples=100] plot (\x+2.2,{2+0.15*sin(720*\x)});
+    \node[text=figWarm,anchor=south] at (3.6,2.35) {fóton emitido};
+\end{tikzpicture}
+}
+\begin{center}\textit{Elétron desce de nível e emite luz.}\end{center}
+
+\section{Radioatividade básica}
+
+A \textbf{radioatividade} ocorre quando núcleos atômicos instáveis emitem radiação para se tornar mais estáveis.
+
+Existem diferentes tipos de radiação nuclear. Em uma visão introdutória:
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|p{0.16\textwidth}|p{0.50\textwidth}|p{0.18\textwidth}|}
+\hline
+\textbf{Tipo} & \textbf{Característica} & \textbf{Penetração} \\ \hline
+Alfa ($\alpha$) & partícula com carga positiva & baixa \\ \hline
+Beta ($\beta$) & elétron emitido pelo núcleo (ou pósitron, partícula parecida com carga positiva) & intermediária \\ \hline
+Gama ($\gamma$) & radiação eletromagnética muito energética & alta \\ \hline
+\end{tabular}
+\end{center}
+
+\diagrama[0.95]{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Comparação esquemática de penetração: radiação alfa barrada por papel, beta por alumínio e gama atenuada por chumbo. A blindagem necessária depende também da energia e da espessura.}]
+    \node[diag box,fill=figWarm!12,minimum height=2.5cm] at (0,1.4) {fonte\\radioativa};
+    \filldraw[fill=figLight!15] (2.5,0) rectangle (2.8,2.8);
+    \filldraw[fill=figLight!35] (4.8,0) rectangle (5.2,2.8);
+    \filldraw[fill=figGray!45] (7.2,0) rectangle (7.85,2.8);
+    \draw[diag flow,draw=figBlue] (1.05,2.15) -- (2.4,2.15) node[midway,above] {$\alpha$};
+    \draw[diag flow,draw=figRed,dashed] (1.05,1.4) -- (4.7,1.4) node[pos=0.75,above] {$\beta$};
+    \draw[diag flow,draw=figGreen] (1.05,0.65) -- (7.05,0.65) node[pos=0.8,above] {$\gamma$};
+    \node[anchor=north] at (2.65,-0.2) {papel};
+    \node[anchor=north] at (5,-0.2) {alumínio};
+    \node[anchor=north] at (7.5,-0.2) {chumbo};
+\end{tikzpicture}
+}
+\begin{center}\textit{$\alpha$: barrado por papel. $\beta$: barrado por alumínio. $\gamma$: exige chumbo ou concreto.}\end{center}
+
+A radiação alfa pode ser barrada por uma folha de papel ou pela camada externa da pele, mas pode ser perigosa se uma substância emissora for ingerida ou inalada. A radiação beta penetra mais. A radiação gama é mais penetrante e exige blindagens mais fortes, como chumbo ou concreto, dependendo da situação.
+
+\subsection{Meia-vida}
+
+A \textbf{meia-vida} é o tempo necessário para que metade dos núcleos radioativos de uma amostra decaia.
+
+Se uma amostra tem meia-vida de 10 anos, isso significa que:
+
+\begin{itemize}
+    \item depois de 10 anos, resta metade da quantidade inicial ($1/2$);
+    \item depois de 20 anos, resta metade da metade ($1/4$);
+    \item depois de 30 anos, resta metade do valor anterior ($1/8$).
+\end{itemize}
+
+A cada meia-vida, a quantidade que resta é dividida por $2$. A quantidade não chega a zero de uma vez: ela diminui cada vez mais devagar.
+
+Esse conceito aparece em datação de materiais, medicina nuclear, controle de rejeitos radioativos e estudos ambientais.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Curva exponencial de decaimento. No início há N0; após uma meia-vida N0 dividido por 2; após duas, N0 dividido por 4; após três, N0 dividido por 8.}]
+    \foreach \x/\y in {1.5/1.65,3/0.825,4.5/0.4125} {\draw[diag guide] (\x,0) -- (\x,\y);}
+    \draw[diag axis] (0,0) -- (6.2,0) node[right] {tempo};
+    \draw[diag axis] (0,0) -- (0,4.2) node[above] {quantidade};
+    \draw[diag curve,domain=0:5.5,samples=120] plot (\x,{3.3*pow(0.5,\x/1.5)});
+    \filldraw[fill=white,draw=figBlue] (0,3.3) circle (0.08);
+    \node[anchor=east] at (-0.15,3.3) {$N_0$};
+    \foreach \x/\y/\lab in {1.5/1.65/{N_0/2},3/0.825/{N_0/4},4.5/0.4125/{N_0/8}} {
+        \filldraw[fill=white,draw=figBlue] (\x,\y) circle (0.08);
+        \node[anchor=south] at (\x,\y+0.18) {$\lab$};
+    }
+    \foreach \x/\t in {0/0,1.5/1,3/2,4.5/3} {
+        \draw (\x,0.06) -- (\x,-0.06);
+        \node[below] at (\x,-0.15) {\t};
+    }
+\end{tikzpicture}
+}
+\begin{center}\textit{A queda é contínua: a quantidade cai pela metade a cada meia-vida (unidades do eixo horizontal). Os pontos marcam o fim de cada intervalo.}\end{center}
+
+\subsection{Fissão e fusão nuclear}
+
+Além do decaimento radioativo espontâneo, duas reações nucleares muito citadas em provas liberam grandes quantidades de energia:
+
+\begin{itemize}
+    \item \textbf{Fissão nuclear:} ocorre quando um núcleo pesado e instável (como o urânio-235) absorve um nêutron e se divide em dois núcleos menores, liberando energia e novos nêutrons. Esses nêutrons podem atingir outros núcleos, mantendo uma reação em cadeia. De forma controlada, a fissão gera calor para produzir eletricidade em usinas nucleares (como as usinas de Angra dos Reis).
+    \item \textbf{Fusão nuclear:} ocorre quando núcleos muito leves (como formas do hidrogênio) se unem para formar um núcleo mais pesado (como o hélio), exigindo temperaturas e pressões altíssimas. É o processo que produz a energia do Sol e das demais estrelas.
+\end{itemize}
+
+\section{Aplicações e cuidados}
+
+A radiação não é apenas risco. Ela também é ferramenta.
+
+Na medicina, raios X ajudam a visualizar ossos e estruturas internas. A radioterapia pode ser usada no tratamento de alguns tipos de câncer. Exames de medicina nuclear usam substâncias radioativas controladas para obter informações sobre o funcionamento do corpo.
+
+Na indústria e na agricultura, radiações podem ser usadas para inspeção de materiais, esterilização, conservação de alimentos e controle de qualidade.
+
+No cotidiano, usamos radiação eletromagnética em comunicação, aquecimento, iluminação, sensores, internet sem fio e aparelhos eletrônicos.
+
+O cuidado depende do tipo de radiação, da energia, do tempo de exposição, da distância da fonte e da proteção usada.
+
+Três ideias práticas são importantes:
+
+\begin{itemize}
+    \item reduzir o tempo de exposição;
+    \item aumentar a distância da fonte quando possível;
+    \item usar blindagem adequada quando necessário.
+\end{itemize}
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c27:b01}
+\begin{enumerate}
+    \item Explique por que a luz do Sol consegue chegar até a Terra mesmo atravessando o espaço.
+    \item Organize, da menor para a maior energia, as seguintes radiações: raios X, ondas de rádio, luz visível e micro-ondas.
+    \item O que diferencia uma radiação ionizante de uma radiação não ionizante?
+    \item Por que aumentar a intensidade de uma luz não garante, sozinho, que ela arrancará elétrons no efeito fotoelétrico?
+    \item Cite uma aplicação cotidiana de radiação eletromagnética não ionizante.
+    \item Cite uma aplicação médica de radiação ionizante.
+    \item Uma amostra radioativa tem meia-vida de 5 anos. Depois de 10 anos, que fração da quantidade inicial ainda resta?
+    \item Por que a radiação gama exige mais blindagem que a radiação alfa?
+    \item Explique como a emissão de luz por átomos pode estar relacionada a cores diferentes em lâmpadas ou fogos de artifício.
+    \item Escreva uma frase explicando por que a radiação deve ser tratada como ferramenta e também como possível risco.
+    \item Use o gráfico de meia-vida deste capítulo. Se $N_0$ representar $80\,\mathrm{g}$ e cada unidade de tempo valer $2\,\mathrm{h}$, quanto material não decaiu após $4\,\mathrm{h}$?
+    \item Nesse gráfico, após quanto tempo resta $N_0/8$? Os mesmos $40\,\mathrm{g}$ decaem em cada intervalo de meia-vida? Justifique.
+    \item Uma rádio AM transmite em $1\,\mathrm{MHz}$, isto é, $1 \cdot 10^{6}\,\mathrm{Hz}$. Use $c = 3 \cdot 10^{8}\,\mathrm{m/s}$ e calcule o comprimento de onda.
+    \item Um forno de micro-ondas usa ondas com comprimento de cerca de $0{,}12\,\mathrm{m}$. Qual é a frequência dessas ondas? Compare com a rádio AM da atividade anterior.
+    \item Qual é a diferença básica entre fissão nuclear e fusão nuclear? Cite onde cada uma ocorre.
+\end{enumerate}
+\noindent\hyperref[gab:c27:b01]{Conferir o gabarito destas atividades.}
+
+
+
+\subsection*{Questões no estilo do ENEM}
+
+\phantomsection\label{atv:c27:b02}
+\begin{enumerate}
+\item Os valores da tabela são aproximações para comparar sinais eletromagnéticos.
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Sinal} & \textbf{Frequência} \\ \hline
+Rádio AM & $10^6\,\mathrm{Hz}$ \\ \hline
+Rádio FM & $10^8\,\mathrm{Hz}$ \\ \hline
+Controle infravermelho & $10^{14}\,\mathrm{Hz}$ \\ \hline
+\end{tabular}
+\end{center}
+No vácuo, todos viajam a $3\cdot10^8\,\mathrm{m/s}$. Qual tem o maior comprimento de onda?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) O infravermelho, por ter maior frequência. \\
+b) O FM, por viajar mais depressa. \\
+c) Todos têm o mesmo comprimento de onda. \\
+d) Não é possível comparar sem a intensidade. \\
+e) O AM, por ter menor frequência. \\
+\end{tabular}
+\end{center}
+\item Uma amostra radioativa tem meia-vida de 6 horas. Sem acrescentar material, que fração dos núcleos radioativos iniciais resta após 18 horas?
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) $1/2$. \\
+b) $1/3$. \\
+c) $1/8$. \\
+d) $1/6$. \\
+e) Zero. \\
+\end{tabular}
+\end{center}
+\item Em uma placa fotovoltaica, a incidência de luz permite fornecer energia a um circuito externo. A transformação de energia pretendida é
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+a) elétrica em nuclear. \\
+b) radiante em elétrica. \\
+c) térmica em gravitacional. \\
+d) química em sonora. \\
+e) elétrica em radiante. \\
+\end{tabular}
+\end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c27:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+Neste capítulo, vimos que a Física Moderna ajuda a entender fenômenos que não são explicados apenas pela Física Clássica. A radiação eletromagnética aparece em comunicação, iluminação, medicina, indústria e tecnologias cotidianas. O espectro eletromagnético organiza essas radiações por frequência, comprimento de onda e energia.
+
+Também estudamos a ideia de quantização: a energia da luz pode ser transferida em fótons, e a energia de cada fóton depende da frequência. Essa ideia ajuda a compreender o efeito fotoelétrico, a emissão de luz por átomos e a diferença entre radiações de baixa e alta energia.
+
+Em revisão:
+
+\begin{itemize}
+    \item radiação eletromagnética transporta energia e pode se propagar no vácuo;
+    \item o espectro eletromagnético inclui rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e raios gama;
+    \item radiações ionizantes podem arrancar elétrons de átomos e moléculas;
+    \item a energia da radiação pode ser transferida em fótons;
+    \item a energia de um fóton aumenta com a frequência;
+    \item o efeito fotoelétrico mostra a importância da frequência da luz;
+    \item átomos podem emitir luz quando elétrons mudam de nível de energia;
+    \item radioatividade envolve núcleos instáveis emitindo radiação; fissão divide núcleos pesados (usinas nucleares) e fusão une núcleos leves (Sol e estrelas);
+    \item radiação tem aplicações importantes, mas exige cuidados proporcionais ao risco.
+\end{itemize}
+
+Por fim, vimos que a radioatividade envolve núcleos instáveis e pode gerar radiações alfa, beta e gama. Esses fenômenos têm aplicações importantes, mas exigem cuidado, proteção e interpretação responsável.

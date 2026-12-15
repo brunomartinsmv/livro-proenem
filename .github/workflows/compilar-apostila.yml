@@ -1,0 +1,34 @@
+name: Compilar apostila
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  compilar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    container:
+      # TeX Live 2026, imagem completa de 2026-11-22 (Island of TeX).
+      image: texlive/texlive@sha256:b20c42c2a5b1be892c26e6d3b896e9aa20350528ddd0d4444d23e5925ea1545d
+    steps:
+      - name: Obter fontes
+        id: fontes
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Compilar edição de impressão
+        run: latexmk -pdf -halt-on-error -interaction=nonstopmode src/main.tex
+      - name: Compilar edição com marcação estrutural
+        if: ${{ !cancelled() && steps.fontes.outcome == 'success' }}
+        run: latexmk -lualatex -halt-on-error -interaction=nonstopmode src/leitura_marcada.tex

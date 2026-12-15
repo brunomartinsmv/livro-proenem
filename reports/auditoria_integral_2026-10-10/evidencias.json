@@ -1,0 +1,297 @@
+{
+  "data": "2026-10-10",
+  "branch": "main",
+  "head": "f4828bb8081d5f294342e44146d1e0c170f331e1",
+  "versao_editorial": "1.0.1 com alterações locais não publicadas",
+  "pdf": "build/main.pdf",
+  "pdf_sha256": "4bea5cf39e6dc3d386b6a6f6303b5583ddb2faee7ed0e212deffb25a97c4d4bc",
+  "pdf_paginas": 170,
+  "fontes_sha256": {
+    "src/capitulos/cinematica.tex": "60291a4fa4e80043b949d26aabbf77c18854e0dbaeed5c4cbcbe83c18942a534",
+    "src/capitulos/ondulatoria.tex": "029a9386f72881539e5daa551335e37ad10fb3be2f9b7dba0c4cc0a664c8a18b",
+    "src/figuras/estilo.tex": "816fb6b8ab301c0302512cccdc4056b11e45235deb360c7b03cc8c909e85d184",
+    "src/main.tex": "a3cd37242ad6bdb43cf91e1c3b4baf3507b293547e27c3736767dc4bdd087936",
+    "src/partes/eletricidade_magnetismo.tex": "d5f652dbb1542637027d58e9f4ab355df250dbadf8229d9779b08c82083885f6",
+    "src/partes/energia.tex": "659e95302f472565dfb397cf3f278f66191c8d485e83991447fdea9a83036b30",
+    "src/partes/fechamento.tex": "986b230c1fdefeb77beb998bcaad0a696924ff64da7549773ef14a9d10ae5dd3",
+    "src/partes/fundamentos.tex": "43b4d8b6d0e541ff12441187e18dcfe65054e078babac98b7d6a6f87876761c1",
+    "src/partes/gabarito_miolo_atividades.tex": "d383d4c4a1ff17726ab642ab3b5f04c7fa237d2b9593fee84336624a8c53a5ee",
+    "src/partes/gravitacao.tex": "5445ebb6f368e3fa2828f713089b3b25001b580129bc0155af1d1e35aa3f4586",
+    "src/partes/mecanica.tex": "7d86f2c651c376af9e33a8d6e45773db0e1d430ec993e8cc62e0fab9c763573a",
+    "src/partes/ondas_optica_radiacao.tex": "7c175dffa993de64b6330d4aeaca4f7aa6155fe81b360e40ac7a7549297d623e",
+    "src/partes/termologia.tex": "c8ad7fc02407f7a1fe6b792ac35678fc6cf47caaad6eeb3b5ee7bffd338c4b21",
+    "src/pre-textuais/agradecimentos.tex": "234afb451714e6383f3843f87e281850930f47cbb5488d69e4dd79e34b802054",
+    "src/pre-textuais/capa.tex": "23d3e150b3fb6377afa9dec51f9b2c0ada7a36ce1c6fd6f141f4ad9fccf4d406",
+    "src/pre-textuais/contracapa.tex": "761d80eb75cadfd53659a66980f8ff2ed6fb2cd695db68baae619b4421eaa99f",
+    "src/pre-textuais/direitos-autorais.tex": "09cc7fc5dc5ea6e35345b1678bdf739ec2a2234fb5b0ff51b6316ef73a2eac7f",
+    "src/pre-textuais/prefacio.tex": "d0fdf171f9514f3996029b2ae12921197ee12b4b41b3438128d06f7d0c7baad7",
+    "src/classes/abntex2UFMT.cls": "04c56dcc95686fac3367cca31d186c399bb8e5ef4e3b690ae4084c59886c1a47",
+    "latexmkrc": "8cb0c2f18f8f7576b997139948988cc69ce5b13ec295eb3bfa038546a38c2e60"
+  },
+  "inventario": {
+    "fundamentos": {
+      "capitulos": 3,
+      "diagramas": 0,
+      "blocos_enumerados": 5,
+      "itens_enumerados": 27
+    },
+    "mecanica": {
+      "capitulos": 7,
+      "diagramas": 5,
+      "blocos_enumerados": 13,
+      "itens_enumerados": 72
+    },
+    "energia": {
+      "capitulos": 4,
+      "diagramas": 8,
+      "blocos_enumerados": 5,
+      "itens_enumerados": 23
+    },
+    "gravitacao": {
+      "capitulos": 3,
+      "diagramas": 0,
+      "blocos_enumerados": 3,
+      "itens_enumerados": 10
+    },
+    "eletricidade_magnetismo": {
+      "capitulos": 6,
+      "diagramas": 0,
+      "blocos_enumerados": 6,
+      "itens_enumerados": 21
+    },
+    "ondas_optica_radiacao": {
+      "capitulos": 4,
+      "diagramas": 10,
+      "blocos_enumerados": 7,
+      "itens_enumerados": 33
+    },
+    "termologia": {
+      "capitulos": 6,
+      "diagramas": 8,
+      "blocos_enumerados": 7,
+      "itens_enumerados": 29
+    },
+    "fechamento": {
+      "capitulos": 5,
+      "diagramas": 0,
+      "blocos_enumerados": 7,
+      "itens_enumerados": 42
+    },
+    "gabarito_miolo_atividades": {
+      "capitulos": 0,
+      "diagramas": 0,
+      "blocos_enumerados": 46,
+      "itens_enumerados": 215
+    }
+  },
+  "capitulos": [
+    {
+      "numero": 1,
+      "titulo": "Grandezas físicas, unidades e notação científica",
+      "pagina": 13
+    },
+    {
+      "numero": 2,
+      "titulo": "Ordem de grandeza, medidas e interpretação de fenômenos",
+      "pagina": 21
+    },
+    {
+      "numero": 3,
+      "titulo": "Gráficos, vetores e operações básicas",
+      "pagina": 26
+    },
+    {
+      "numero": 4,
+      "titulo": "Cinemática",
+      "pagina": 33
+    },
+    {
+      "numero": 5,
+      "titulo": "Leis de Newton e diagramas de forças",
+      "pagina": 45
+    },
+    {
+      "numero": 6,
+      "titulo": "Forças no cotidiano: peso, normal, atrito e tração",
+      "pagina": 48
+    },
+    {
+      "numero": 7,
+      "titulo": "Quantidade de movimento, impulso e conservação",
+      "pagina": 51
+    },
+    {
+      "numero": 8,
+      "titulo": "Movimento circular e força centrípeta",
+      "pagina": 55
+    },
+    {
+      "numero": 9,
+      "titulo": "Equilíbrio, torque e centro de massa",
+      "pagina": 58
+    },
+    {
+      "numero": 10,
+      "titulo": "Hidrostática: pressão, empuxo e flutuação",
+      "pagina": 61
+    },
+    {
+      "numero": 11,
+      "titulo": "Trabalho e potência",
+      "pagina": 67
+    },
+    {
+      "numero": 12,
+      "titulo": "Energia cinética e energia potencial",
+      "pagina": 71
+    },
+    {
+      "numero": 13,
+      "titulo": "Conservação da energia mecânica",
+      "pagina": 74
+    },
+    {
+      "numero": 14,
+      "titulo": "Rendimento e uso responsável da energia",
+      "pagina": 77
+    },
+    {
+      "numero": 15,
+      "titulo": "Força peso e aceleração da gravidade",
+      "pagina": 82
+    },
+    {
+      "numero": 16,
+      "titulo": "Gravitação universal e leis de Kepler",
+      "pagina": 85
+    },
+    {
+      "numero": 17,
+      "titulo": "Movimentos celestes, marés e modelos de Universo",
+      "pagina": 88
+    },
+    {
+      "numero": 18,
+      "titulo": "Carga elétrica, força elétrica e campo elétrico",
+      "pagina": 91
+    },
+    {
+      "numero": 19,
+      "titulo": "Potencial elétrico, capacitores e blindagem",
+      "pagina": 93
+    },
+    {
+      "numero": 20,
+      "titulo": "Corrente elétrica, resistência e lei de Ohm",
+      "pagina": 95
+    },
+    {
+      "numero": 21,
+      "titulo": "Circuitos elétricos, potência e consumo de energia",
+      "pagina": 97
+    },
+    {
+      "numero": 22,
+      "titulo": "Corrente contínua, corrente alternada e medidores elétricos",
+      "pagina": 99
+    },
+    {
+      "numero": 23,
+      "titulo": "Campo magnético, ímãs e magnetismo terrestre",
+      "pagina": 101
+    },
+    {
+      "numero": 24,
+      "titulo": "Ondulatória",
+      "pagina": 104
+    },
+    {
+      "numero": 25,
+      "titulo": "Luz, espelhos e formação de imagens",
+      "pagina": 112
+    },
+    {
+      "numero": 26,
+      "titulo": "Lentes e instrumentos ópticos",
+      "pagina": 114
+    },
+    {
+      "numero": 27,
+      "titulo": "Radiação e ondas eletromagnéticas",
+      "pagina": 117
+    },
+    {
+      "numero": 28,
+      "titulo": "Temperatura, calor e escalas termométricas",
+      "pagina": 127
+    },
+    {
+      "numero": 29,
+      "titulo": "Transferência de calor e equilíbrio térmico",
+      "pagina": 129
+    },
+    {
+      "numero": 30,
+      "titulo": "Dilatação térmica, calor específico e calor latente",
+      "pagina": 131
+    },
+    {
+      "numero": 31,
+      "titulo": "Gases ideais e transformações gasosas",
+      "pagina": 134
+    },
+    {
+      "numero": 32,
+      "titulo": "Leis da Termodinâmica, máquinas térmicas e ciclo de Carnot",
+      "pagina": 137
+    },
+    {
+      "numero": 33,
+      "titulo": "Fenômenos térmicos do cotidiano, clima e ciclo da água",
+      "pagina": 139
+    },
+    {
+      "numero": 34,
+      "titulo": "Revisão geral por competências",
+      "pagina": 143
+    },
+    {
+      "numero": 35,
+      "titulo": "Lista de fórmulas comentada",
+      "pagina": 145
+    },
+    {
+      "numero": 36,
+      "titulo": "Questões integradoras no estilo ENEM",
+      "pagina": 147
+    },
+    {
+      "numero": 37,
+      "titulo": "Gabarito comentado",
+      "pagina": 150
+    },
+    {
+      "numero": 38,
+      "titulo": "Fontes e rastreabilidade",
+      "pagina": 166
+    }
+  ],
+  "verificacoes": {
+    "compilacao": "latexmk -pdf src/main.tex: exit 0",
+    "recompilacao_forcada": "latexmk -g -pdf -interaction=nonstopmode -halt-on-error src/main.tex: exit 0",
+    "inspecao_visual": "170 páginas em nove folhas de contato; páginas selecionadas ampliadas",
+    "tagged": false,
+    "blocos_atividades_miolo": 46,
+    "itens_miolo": 215,
+    "respostas_miolo": 215,
+    "itens_fechamento": 22,
+    "respostas_fechamento": 16,
+    "overfull_hbox": 16,
+    "maior_overfull_pt": 2.03773
+  },
+  "limites": [
+    "Não houve teste com estudantes ou leitor de tela.",
+    "Alguns PDFs externos foram conferidos por trechos indexados oficiais; a recuperação integral falhou no ambiente.",
+    "Contagens de itens incluem as quatro questões oficiais repetidas entre miolo e fechamento."
+  ]
+}

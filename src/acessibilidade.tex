@@ -1,0 +1,10 @@
+\ifdefined\tagpdfsetup
+    \newcommand{\cabecalhotabela}{\tagpdfsetup{table/tagging=true, table/header-rows={1}}}
+    \newcommand{\tabelaapresentacao}{\tagpdfsetup{table/tagging=presentation}}
+    \newcommand{\incluirlogo}[2]{\includegraphics[width=#1,alt={#2}]{figuras/logo-proenem-claro.png}}
+\else
+    \tikzset{alt/.code={}}
+    \newcommand{\cabecalhotabela}{}
+    \newcommand{\tabelaapresentacao}{}
+    \newcommand{\incluirlogo}[2]{\includegraphics[width=#1]{figuras/logo-proenem-claro.png}}
+\fi

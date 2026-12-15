@@ -1,0 +1,1105 @@
+\part{Eletricidade e Magnetismo}
+
+\chapter{Carga elétrica, força elétrica e campo elétrico}
+\label{cap:c18}
+
+\section{Carga elétrica}
+
+A \textbf{carga elétrica} é uma propriedade da matéria. Ela aparece em fenômenos como choque ao tocar uma maçaneta, atração de pedacinhos de papel por uma régua atritada, raios durante tempestades e funcionamento de aparelhos eletrônicos.
+
+Para entender de onde vêm as cargas, lembre que toda matéria é formada por \textbf{átomos}. No centro de cada átomo fica o \textbf{núcleo}. Ele tem \textbf{prótons}, que têm carga positiva, e pode ter também \textbf{nêutrons}, que não têm carga. O hidrogênio comum é a exceção: seu núcleo é um único próton, sem nêutron. Ao redor do núcleo ficam os \textbf{elétrons}, que têm carga negativa. A carga de um próton e a de um elétron têm o mesmo tamanho e sinais opostos.
+
+Existem, portanto, dois tipos de carga elétrica: positiva e negativa. Cargas de mesmo sinal se repelem. Cargas de sinais opostos se atraem.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Situação} & \textbf{Efeito} \\ \hline
+Carga positiva com positiva & repulsão \\ \hline
+Carga negativa com negativa & repulsão \\ \hline
+Carga positiva com negativa & atração \\ \hline
+\end{tabular}
+\end{center}
+
+Um corpo eletricamente neutro possui a mesma quantidade de prótons e de elétrons. Quando ganha ou perde elétrons, fica eletrizado. Nos processos de eletrização de objetos sólidos do dia a dia, são os elétrons que se deslocam: os prótons ficam presos no núcleo.
+
+A carga elétrica é medida em coulomb ($\mathrm{C}$). A carga de um único elétron é muito pequena, cerca de $1{,}6 \cdot 10^{-19}\,\mathrm{C}$ em módulo. Por isso, a carga de um corpo eletrizado no cotidiano corresponde a bilhões de elétrons a mais ou a menos.
+
+Os materiais também se diferenciam pela facilidade com que deixam os elétrons se mover. Nos \textbf{condutores}, como os metais, parte dos elétrons se move com facilidade; eles são chamados de elétrons livres. Nos \textbf{isolantes}, como borracha, plástico, vidro e madeira seca, os elétrons ficam presos aos átomos.
+
+Essa observação é importante para evitar uma confusão comum: um corpo positivo não é um corpo que ganhou prótons. Em situações comuns de eletrização, o corpo fica positivo porque perdeu elétrons. Se ganha elétrons, fica negativo.
+
+Há três processos de eletrização que aparecem com frequência em exercícios:
+
+\begin{itemize}
+    \item \textbf{atrito}: dois corpos são esfregados e há transferência de elétrons entre eles;
+    \item \textbf{contato}: um corpo eletrizado toca outro e parte da carga se redistribui;
+    \item \textbf{indução}: um corpo eletrizado aproxima-se de um condutor e provoca separação de cargas. Para deixar o condutor com carga total diferente de zero, é preciso completar um procedimento, como o aterramento descrito a seguir.
+\end{itemize}
+
+A aproximação, sozinha, não eletriza um condutor inicialmente neutro. Seus elétrons se redistribuem, mas a quantidade total de carga permanece a mesma. Essa separação é chamada de \textbf{polarização}.
+
+Para eletrizar por indução uma esfera metálica inicialmente neutra, podemos usar um bastão negativo sem encostá-lo nela:
+
+\begin{itemize}
+    \item Aproximamos o bastão. Os elétrons da esfera são repelidos para o lado mais distante.
+    \item Mantendo o bastão próximo, ligamos a esfera à Terra por um fio condutor. Parte dos elétrons sai da esfera para a Terra. Essa ligação é o \textbf{aterramento}.
+    \item Retiramos primeiro o fio, ainda com o bastão próximo. A esfera fica com falta de elétrons, portanto com carga positiva.
+    \item Afastamos o bastão. A carga positiva se distribui pela superfície da esfera, que continua eletrizada.
+\end{itemize}
+
+A ordem de retirada importa. Se afastarmos o bastão antes de desligar o fio, elétrons podem voltar pela ligação com a Terra e neutralizar a esfera. No processo completo, elétrons circulam entre a esfera e a Terra, sem contato entre a esfera e o bastão.
+
+No ENEM, esse tema costuma aparecer em situações de cotidiano, como pente atraindo fios de cabelo, balão grudando na parede, filtro eletrostático ou risco de faíscas em ambientes com combustíveis. A ideia física central é sempre a mesma: cargas elétricas podem se separar, se redistribuir e interagir.
+
+\section{Força elétrica e campo elétrico}
+
+A força elétrica é a interação entre cargas. Ela pode ser atrativa ou repulsiva. Quanto maiores as cargas, maior tende a ser a força. Quanto maior a distância entre elas, menor tende a ser a força. Assim como na gravitação, a força elétrica entre duas cargas pequenas diminui com o quadrado da distância: se a distância dobra, a força fica quatro vezes menor. Essa relação é conhecida como lei de Coulomb.
+
+O \textbf{campo elétrico} é uma forma de representar a influência de uma carga no espaço ao seu redor. Se outra carga for colocada naquela região, ela poderá sofrer força elétrica.
+
+Uma analogia útil é pensar no campo gravitacional da Terra. Não precisamos encostar no planeta para sentir o peso. Do mesmo modo, uma carga pode influenciar outra sem contato direto.
+
+Representamos o campo elétrico por linhas de campo. Essas linhas não são fios reais; são um recurso de desenho para indicar a direção em que uma \textbf{carga de prova} positiva tenderia a ser empurrada. Carga de prova é uma carga pequena, imaginada apenas para testar o campo, sem alterá-lo. A intensidade do campo elétrico mede a força que atua em cada unidade de carga de prova, sendo expressa em newtons por coulomb ($\mathrm{N/C}$). Perto de uma carga positiva isolada, as linhas saem da carga. Perto de uma carga negativa isolada, as linhas entram na carga.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Dois painéis de linhas de campo elétrico ao redor de cargas isoladas. À esquerda, uma carga positiva central tem oito linhas radiais saindo dela; uma pequena carga de prova positiva colocada sobre uma linha recebe força apontando para fora. À direita, uma carga negativa central tem oito linhas radiais entrando nela; uma carga de prova positiva sobre uma linha recebe força apontando para dentro.}]
+    % Painel esquerdo: carga positiva (+)
+    \begin{scope}[shift={(0,0)}]
+        \node[font=\sffamily\small\bfseries] at (0,2.55) {Carga positiva};
+        \foreach \ang in {0,45,90,135,180,225,270,315} {
+            \draw[line width=0.85pt,draw=figBlue] (\ang:0.55) -- (\ang:2.05);
+            \draw[->,line width=0.9pt,draw=figBlue] (\ang:1.18) -- (\ang:1.42);
+        }
+        \filldraw[fill=figLight!60,draw=figInk,line width=1.1pt] (0,0) circle (0.50);
+        \node[font=\sffamily\large\bfseries,text=figInk] at (0,0) {$+$};
+        \filldraw[fill=white,draw=figRed,line width=0.95pt] (315:1.62) circle (0.16);
+        \node[font=\sffamily\scriptsize\bfseries,text=figRed] at (315:1.62) {$+$};
+        \draw[->,line width=1.35pt,draw=figRed] (315:1.80) -- (315:2.42);
+        \node[text=figRed,anchor=west] at (1.70,-1.88) {$F$ em $+q$};
+    \end{scope}
+
+    % Painel direito: carga negativa (-)
+    \begin{scope}[shift={(6.4,0)}]
+        \node[font=\sffamily\small\bfseries] at (0,2.55) {Carga negativa};
+        \foreach \ang in {0,45,90,135,180,225,270,315} {
+            \draw[line width=0.85pt,draw=figBlue] (\ang:2.05) -- (\ang:0.55);
+            \draw[->,line width=0.9pt,draw=figBlue] (\ang:1.42) -- (\ang:1.18);
+        }
+        \filldraw[fill=white,draw=figInk,line width=1.1pt] (0,0) circle (0.50);
+        \node[font=\sffamily\large\bfseries,text=figInk] at (0,0) {$-$};
+        % Carga de prova positiva (+q) além da seta de campo, evitando sobreposição das pontas
+        \filldraw[fill=white,draw=figRed,line width=0.95pt] (315:2.22) circle (0.16);
+        \node[font=\sffamily\scriptsize\bfseries,text=figRed] at (315:2.22) {$+$};
+        \draw[->,line width=1.35pt,draw=figRed] (315:2.04) -- (315:1.48);
+        \node[text=figRed,anchor=west] at (1.76,-1.68) {$F$ em $+q$};
+    \end{scope}
+\end{tikzpicture}%
+}{Linhas de campo elétrico de cargas isoladas: elas indicam o sentido da força $F$ sobre uma pequena carga de prova positiva ($+q$).}
+
+Quando duas cargas estão próximas, os campos se combinam. Em uma região do espaço, o efeito final depende da contribuição de todas as cargas presentes. Por isso, desenhos de linhas de campo ajudam a interpretar para onde uma carga pequena seria acelerada.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|p{0.20\textwidth}|p{0.32\textwidth}|p{0.34\textwidth}|}
+\hline
+\textbf{Grandeza} & \textbf{O que descreve} & \textbf{Unidade comum} \\ \hline
+Carga elétrica & quantidade de carga do corpo & coulomb ($\mathrm{C}$) \\ \hline
+Força elétrica & interação entre cargas & newton ($\mathrm{N}$) \\ \hline
+Campo elétrico & força por unidade de carga de prova & $\mathrm{N}/\mathrm{C}$ \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c18:b01}
+\begin{enumerate}
+    \item O que acontece entre duas cargas de mesmo sinal?
+    \item O que acontece entre duas cargas de sinais opostos?
+    \item Explique por que um corpo neutro pode ficar eletrizado ao ganhar elétrons.
+    \item O que significa dizer que uma carga cria um campo elétrico ao seu redor?
+\end{enumerate}
+\noindent\hyperref[gab:c18:b01]{Conferir o gabarito destas atividades.}
+
+
+\subsection*{Questões no estilo do ENEM}
+
+Estas questões seguem o formato do ENEM: um texto de contexto, às vezes com tabela, e cinco alternativas. Leia o texto inteiro antes das alternativas e anote as grandezas e as unidades que aparecem. As alternativas erradas foram escritas a partir de erros comuns, e o gabarito comenta esses erros.
+
+\phantomsection\label{atv:c18:b02}
+\begin{enumerate}
+    \item Caminhões-tanque que transportam combustível costumam ter uma fita ou corrente de material condutor que encosta no asfalto. Durante a viagem, o atrito com o ar pode eletrizar a carroceria, e uma faísca perto do combustível seria perigosa. A função dessa fita é
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) impedir que a carroceria receba prótons do ar. \\
+            b) permitir que o excesso de carga passe para a Terra, evitando o acúmulo que poderia gerar faíscas. \\
+            c) isolar o tanque do chão, para que nenhuma carga escape. \\
+            d) criar um campo magnético que afasta os raios. \\
+            e) aumentar o atrito com o asfalto e reduzir a velocidade do caminhão.
+        \end{tabular}
+    \end{center}
+    \item Um professor faz, nesta ordem, os passos abaixo com uma esfera metálica inicialmente neutra, sem que o bastão encoste nela:\\
+    (1) aproxima da esfera um bastão com carga \textbf{positiva};\\
+    (2) liga a esfera à Terra com um fio condutor;\\
+    (3) retira o fio, mantendo o bastão próximo;\\
+    (4) afasta o bastão.\\
+    Ao final, a esfera está
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) neutra, porque o bastão não encostou nela. \\
+            b) positiva, porque recebeu prótons do bastão. \\
+            c) positiva, porque perdeu elétrons para a Terra. \\
+            d) negativa, porque recebeu elétrons do bastão. \\
+            e) negativa, porque recebeu elétrons da Terra.
+        \end{tabular}
+    \end{center}
+    \item Em um experimento, duas pequenas esferas eletrizadas se repelem com força de $36\,\mathrm{mN}$ (milinewton) quando estão a $10\,\mathrm{cm}$ uma da outra. As cargas não mudam, e as esferas são afastadas até ficarem a $30\,\mathrm{cm}$. Segundo a lei de Coulomb, a força entre elas passa a ser
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $108\,\mathrm{mN}$; & b) $36\,\mathrm{mN}$; & c) $12\,\mathrm{mN}$; & d) $4\,\mathrm{mN}$; & e) $324\,\mathrm{mN}$.
+        \end{tabular}
+    \end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c18:b02]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item cargas iguais se repelem; cargas opostas se atraem;
+    \item polarização separa cargas sem alterar a carga total; a eletrização por indução exige completar o processo de transferência de elétrons;
+    \item campo elétrico indica como uma carga influencia o espaço ao redor;
+    \item unidade de carga: coulomb ($\mathrm{C}$); de força: newton ($\mathrm{N}$).
+\end{itemize}
+
+\chapter{Potencial elétrico, capacitores e blindagem}
+\label{cap:c19}
+
+\section{Potencial elétrico e tensão}
+
+O \textbf{potencial elétrico} está ligado à energia elétrica por unidade de carga. Em situações de circuito, usamos muito a ideia de \textbf{diferença de potencial}, também chamada de tensão elétrica ou voltagem.
+
+A tensão indica quanta energia cada unidade de carga pode receber ou entregar ao atravessar um dispositivo. Sua unidade é o volt ($\mathrm{V}$): uma tensão de $1\,\mathrm{V}$ significa $1\,\mathrm{J}$ de energia para cada $1\,\mathrm{C}$ de carga. Em uma bateria de carro de $12\,\mathrm{V}$, cada coulomb que percorre o circuito de um polo ao outro entrega $12\,\mathrm{J}$ aos aparelhos ligados a ela.
+
+Pilhas, baterias e tomadas fornecem diferença de potencial. Uma pilha comum pode ter $1{,}5\,\mathrm{V}$. Uma tomada residencial no Brasil pode ter $127\,\mathrm{V}$ ou $220\,\mathrm{V}$, dependendo da região e da instalação. Na tomada, a tensão muda de sentido muitas vezes por segundo, como veremos no capítulo~\ref{cap:c22}. O número $220\,\mathrm{V}$ indica a tensão fixa que produziria o mesmo aquecimento em um aparelho que só aquece, como o chuveiro ou o ferro de passar.
+
+Uma comparação simples é imaginar uma fonte de tensão como aquilo que mantém uma ``diferença de nível elétrico'' entre dois pontos. Essa diferença não é altura real, mas ajuda a entender por que cargas podem se mover em um circuito fechado. Sem diferença de potencial, não há empurrão elétrico sustentado para manter corrente.
+
+Também é importante separar tensão de corrente. A tensão está ligada à energia disponível por unidade de carga. A corrente indica a quantidade de carga que passa por unidade de tempo. Uma bateria pode ter certa tensão, mas a corrente depende do circuito ligado a ela.
+
+\subsection*{Exemplo}
+
+Uma lâmpada ligada a uma bateria recebe energia elétrica porque cargas atravessam o filamento ou o circuito interno do dispositivo. A bateria fornece diferença de potencial; a lâmpada transforma parte da energia elétrica em luz e calor.
+
+Se uma bateria de $9\,\mathrm{V}$ faz circular uma carga $q = 4\,\mathrm{C}$ por um circuito, como cada coulomb recebe $9\,\mathrm{J}$, a energia elétrica transferida é:
+
+\begin{equation}
+    E = q \cdot U = 4 \cdot 9 = 36\,\mathrm{J}
+\end{equation}
+
+\section{Capacitores}
+
+Um \textbf{capacitor} é um dispositivo capaz de armazenar cargas elétricas e energia elétrica. Ele aparece em circuitos eletrônicos, flashes de câmeras, fontes de alimentação e equipamentos que precisam estabilizar tensão.
+
+Em uma descrição simples, um capacitor possui duas placas condutoras separadas por um material isolante. Quando ligado a uma fonte, uma placa acumula carga positiva e a outra acumula carga negativa.
+
+O capacitor não cria energia. Ele armazena energia recebida de uma fonte e pode liberá-la depois.
+
+Capacitores são úteis quando um circuito precisa guardar energia por pouco tempo, suavizar variações de tensão ou liberar energia rapidamente. O flash de uma câmera é um bom exemplo: a energia é acumulada e depois descarregada em um intervalo curto.
+
+Em linguagem qualitativa, a capacidade de armazenamento aumenta quando as placas conseguem acumular mais carga para uma mesma tensão. Em cursos mais avançados, essa capacidade é chamada de capacitância. Aqui, basta reconhecer a função do capacitor e interpretar sua presença em circuitos simples.
+
+\section{Blindagem eletrostática}
+
+A \textbf{blindagem eletrostática} ocorre quando um condutor protege sua região interna contra campos elétricos externos. As cargas livres do condutor se reorganizam de modo que o campo elétrico no interior fique nulo quando as cargas param de se mover, situação chamada de equilíbrio eletrostático.
+
+Esse princípio aparece na ideia de \textbf{gaiola de Faraday}: uma caixa ou rede metálica que protege o que está dentro. Um carro, por exemplo, pode oferecer proteção em uma tempestade com raios porque sua estrutura metálica tende a conduzir cargas pela parte externa.
+
+O ponto essencial é que a proteção não vem do pneu de borracha como explicação principal. A estrutura condutora distribui as cargas pela parte externa e reduz o campo elétrico na região interna. Por isso, em uma tempestade, permanecer dentro de um veículo fechado costuma ser mais seguro do que ficar ao ar livre.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Esquema de blindagem eletrostática em uma casca metálica oca colocada em um campo elétrico externo orientado da esquerda para a direita. As linhas de campo externas chegam à face externa esquerda, onde se acumulam cargas negativas induzidas, e saem da face externa direita, onde se acumulam cargas positivas induzidas. As linhas acima e abaixo contornam a casca. No interior oco da carcaça condutora não há linhas de campo, indicando campo elétrico nulo e região protegida.}]
+    % Linhas de campo externo superior e inferior passando por fora da casca
+    \foreach \s in {1,-1} {
+        \draw[line width=0.85pt,draw=figBlue] (-4.6,\s*2.42) .. controls (-2.0,\s*2.42) and (-1.3,\s*2.28) .. (0,\s*2.28) .. controls (1.3,\s*2.28) and (2.0,\s*2.42) .. (4.6,\s*2.42);
+        \draw[->,line width=0.9pt,draw=figBlue] (-3.3,\s*2.42) -- (-2.95,\s*2.42);
+        \draw[->,line width=0.9pt,draw=figBlue] (2.95,\s*2.42) -- (3.3,\s*2.42);
+    }
+
+    % Casca metálica (raio externo 1,90 cm): linhas horizontais longe da casca e radiais (perpendiculares) junto à superfície
+    \foreach \y/\ang in {1.72/41, 0.85/18.4, 0/0, -0.85/-18.4, -1.72/-41} {
+        \pgfmathsetmacro{\xL}{-1.90*cos(\ang)}
+        \pgfmathsetmacro{\yL}{1.90*sin(\ang)}
+        \pgfmathsetmacro{\xcL}{-2.55*cos(\ang)}
+        \pgfmathsetmacro{\ycL}{2.55*sin(\ang)}
+        \draw[line width=0.85pt,draw=figBlue] (-4.6,\y) .. controls (-3.25,\y) and (\xcL,\ycL) .. (\xL,\yL);
+        \draw[->,line width=0.9pt,draw=figBlue] (-3.45,\y) -- (-3.10,\y);
+        \pgfmathsetmacro{\xR}{1.90*cos(\ang)}
+        \pgfmathsetmacro{\yR}{1.90*sin(\ang)}
+        \pgfmathsetmacro{\xcR}{2.55*cos(\ang)}
+        \pgfmathsetmacro{\ycR}{2.55*sin(\ang)}
+        \draw[line width=0.85pt,draw=figBlue] (\xR,\yR) .. controls (\xcR,\ycR) and (3.25,\y) .. (4.6,\y);
+        \draw[->,line width=0.9pt,draw=figBlue] (3.10,\y) -- (3.45,\y);
+    }
+
+    % Casca metálica condutora oca (anel sombreado)
+    \filldraw[fill=figLight!55,draw=figInk,line width=1.05pt] (0,0) circle (1.90);
+    \filldraw[fill=white,draw=figInk,line width=0.95pt] (0,0) circle (1.45);
+
+    % Cargas induzidas na superfície externa da casca (- à esquerda, + à direita)
+    \foreach \ang in {139,161.6,180,198.4,221} {
+        \node[font=\sffamily\small\bfseries,text=figBlue] at (\ang:1.68) {$-$};
+    }
+    \foreach \ang in {-41,-18.4,0,18.4,41} {
+        \node[font=\sffamily\small\bfseries,text=figRed] at (\ang:1.68) {$+$};
+    }
+
+    % Rótulos claros com folga dentro da cavidade
+    \node[align=center,font=\sffamily\footnotesize\bfseries,text=figInk] at (0,0.40) {interior\\protegido};
+    \node[align=center,font=\sffamily\footnotesize,text=figGray] at (0,-0.46) {campo elétrico\\nulo ($E = 0$)};
+    \node[anchor=south,text=figBlue,font=\sffamily\footnotesize] at (-3.55,2.42) {campo elétrico externo};
+    \node[anchor=north,text=figInk,font=\sffamily\footnotesize] at (0,-2.65) {carcaça metálica condutora (gaiola de Faraday)};
+\end{tikzpicture}%
+}{Blindagem eletrostática: em equilíbrio, as cargas livres redistribuem-se na superfície externa do condutor e cancelam o campo elétrico na região interna ($E = 0$).}
+
+Blindagem eletrostática também aparece em cabos, equipamentos eletrônicos e laboratórios, pois campos elétricos externos podem interferir em medidas sensíveis. Outro dispositivo ligado à proteção contra descargas atmosféricas é o \textbf{para-raios}: uma haste metálica pontiaguda no alto das construções (onde as cargas tendem a se concentrar, no chamado \emph{poder das pontas}) ligada ao solo por um cabo condutor grosso, oferecendo um caminho seguro de baixa resistência para a descarga chegar à Terra.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c19:b01}
+\begin{enumerate}
+    \item O que uma pilha fornece a um circuito?
+    \item Para que serve um capacitor em termos gerais?
+    \item Explique a ideia de blindagem eletrostática com suas palavras.
+    \item Uma pilha de $1{,}5\,\mathrm{V}$ transfere uma carga de $10\,\mathrm{C}$ para uma lanterna. Quanta energia elétrica é entregue pela pilha?
+    \item Por que a carcaça metálica de um carro fechado protege os ocupantes durante uma tempestade com raios mais do que os pneus de borracha?
+\end{enumerate}
+\noindent\hyperref[gab:c19:b01]{Conferir o gabarito destas atividades.}
+
+
+\subsection*{Questões no estilo do ENEM}
+
+Estas questões seguem o formato do ENEM: um texto de contexto, às vezes com tabela, e cinco alternativas. Leia o texto inteiro antes das alternativas e anote as grandezas e as unidades que aparecem. As alternativas erradas foram escritas a partir de erros comuns, e o gabarito comenta esses erros.
+
+\phantomsection\label{atv:c19:b02}
+\begin{enumerate}
+    \item Em uma tempestade com raios, é mais seguro ficar dentro de um carro fechado, sem encostar nas partes metálicas, do que ao ar livre. A proteção oferecida pelo carro se deve principalmente
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) à estrutura metálica, que conduz as cargas pela parte externa e reduz o campo elétrico no interior. \\
+            b) aos pneus de borracha, que isolam completamente o carro do chão. \\
+            c) aos vidros, que bloqueiam a passagem de cargas elétricas. \\
+            d) ao ar dentro do carro, que é mais seco que o ar de fora. \\
+            e) ao motor desligado, que deixa de atrair raios.
+        \end{tabular}
+    \end{center}
+    \item Na partida de um carro, a bateria de $12\,\mathrm{V}$ faz circular uma carga de $5\,\mathrm{C}$ pelo motor de arranque em um pequeno intervalo de tempo. Lembre que $1\,\mathrm{V}$ corresponde a $1\,\mathrm{J}$ de energia para cada $1\,\mathrm{C}$ de carga. A energia entregue pela bateria a essa carga é
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $2{,}4\,\mathrm{J}$; & b) $7\,\mathrm{J}$; & c) $12\,\mathrm{J}$; & d) $17\,\mathrm{J}$; & e) $60\,\mathrm{J}$.
+        \end{tabular}
+    \end{center}
+    \item O flash de uma câmera fotográfica é alimentado por pilhas, que não conseguem fornecer energia tão depressa quanto o clarão exige. Por isso, o circuito do flash tem um capacitor. A função desse capacitor é
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) criar a energia luminosa do flash sem gastar a energia das pilhas. \\
+            b) transformar energia mecânica em energia elétrica para acender a lâmpada. \\
+            c) acumular carga e energia das pilhas durante alguns segundos e liberá-las em um intervalo muito curto. \\
+            d) impedir a passagem de cargas elétricas para economizar as pilhas. \\
+            e) proteger a câmera de campos elétricos externos, como uma gaiola de Faraday.
+        \end{tabular}
+    \end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c19:b02]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item tensão (diferença de potencial) indica energia por unidade de carga;
+    \item pilhas e tomadas fornecem tensão para manter corrente em circuitos;
+    \item capacitores armazenam carga e energia elétrica temporariamente;
+    \item blindagem eletrostática protege o interior de condutores contra campos externos.
+\end{itemize}
+
+\chapter{Corrente elétrica, resistência e lei de Ohm}
+\label{cap:c20}
+
+\section{Corrente elétrica}
+
+A \textbf{corrente elétrica} é o movimento ordenado de cargas elétricas. Em fios metálicos, esse movimento é principalmente de elétrons.
+
+A intensidade da corrente indica quanta carga atravessa uma seção do condutor por unidade de tempo:
+
+\begin{equation}
+    i = \frac{\Delta Q}{\Delta t}
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $i$ é a intensidade da corrente elétrica, em ampere ($\mathrm{A}$);
+    \item $\Delta Q$ é a quantidade de carga que atravessa a seção do fio, em coulomb ($\mathrm{C}$). Aqui, $Q$ representa carga elétrica, e não quantidade de movimento ou calor;
+    \item $\Delta t$ é o intervalo de tempo, em segundos ($\mathrm{s}$).
+\end{itemize}
+
+Uma corrente de $1\,\mathrm{A}$ significa que passa $1\,\mathrm{C}$ de carga por segundo: $1\,\mathrm{A} = 1\,\mathrm{C/s}$.
+
+Para que haja corrente sustentada em um circuito, é preciso haver um caminho fechado e uma fonte de tensão, como uma pilha ou bateria.
+
+Existe uma diferença entre o sentido real do movimento dos elétrons em metais e o sentido convencional da corrente. Por convenção histórica, a corrente é representada como se cargas positivas se movessem do polo positivo para o polo negativo. Nos fios metálicos, os elétrons se deslocam em sentido oposto. Para resolver exercícios básicos, geralmente usamos o sentido convencional indicado nos esquemas.
+
+Corrente elétrica também exige cuidado com unidades. Se uma carga de $6\,\mathrm{C}$ atravessa uma seção do fio em $2\,\mathrm{s}$, a corrente é:
+
+\begin{equation}
+    i = \frac{6}{2} = 3\,\mathrm{A}
+\end{equation}
+
+Isso significa que passam, em média, $3\,\mathrm{C}$ de carga por segundo.
+
+\section{Resistência elétrica}
+
+A \textbf{resistência elétrica} mede a oposição de um material à passagem da corrente. Materiais condutores, como cobre e alumínio, oferecem baixa resistência. Materiais isolantes, como borracha e plástico, oferecem alta resistência.
+
+A resistência depende do material, do comprimento do fio, da área de seção transversal (a área do corte do fio, que indica sua grossura) e da temperatura.
+
+Um fio mais comprido tende a oferecer maior resistência, porque as cargas percorrem um caminho maior. Um fio mais grosso tende a oferecer menor resistência, porque há mais espaço para a passagem das cargas. A temperatura também pode alterar a resistência, especialmente em metais.
+
+Essa ideia explica por que instalações elétricas precisam de fios adequados. Se um fio muito fino for usado para corrente alta, pode aquecer demais. O aquecimento excessivo representa perda de energia e risco de acidente.
+
+Um \textbf{resistor} é um componente feito para oferecer resistência à corrente e, em geral, transformar energia elétrica em calor. A ``resistência'' de um chuveiro elétrico e o elemento que aquece um ferro de passar são exemplos.
+
+A resistência é medida em \textbf{ohm}, representado por $\Omega$ (ômega). Um resistor de $1\,\Omega$ conduz $1\,\mathrm{A}$ quando recebe tensão de $1\,\mathrm{V}$. Essa comparação será expressa pela lei de Ohm.
+
+\subsection{Segunda lei de Ohm: resistividade}
+
+A relação entre a resistência de um fio, o material de que ele é feito, seu comprimento e sua grossura pode ser resumida em uma fórmula chamada \textbf{Segunda Lei de Ohm}:
+
+\begin{equation}
+    R = \rho \frac{L}{A}
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $R$ é a resistência elétrica do fio, em ohms ($\Omega$);
+    \item $\rho$ (letra grega ``rô'') é a \textbf{resistividade} do material, em ohm vezes metro ($\Omega\cdot\mathrm{m}$); aqui $\rho$ não representa densidade, mas o quanto o material dificulta a passagem da corrente (o cobre tem $\rho$ muito baixo; ligas usadas em aquecedores, como níquel-cromo, têm $\rho$ bem maior);
+    \item $L$ é o comprimento do fio, em metros ($\mathrm{m}$);
+    \item $A$ é a área da seção transversal (a área do corte do fio), em metros quadrados ($\mathrm{m^2}$).
+\end{itemize}
+
+Essa expressão confirma por proporção o que vimos antes: se dobrarmos o comprimento $L$ de um fio do mesmo material e da mesma grossura, a resistência $R$ dobra; se dobrarmos a área $A$ (um fio mais grosso), a resistência cai à metade. Por exemplo, um fio de comprimento $L = 10\,\mathrm{m}$, área $A = 1 \cdot 10^{-6}\,\mathrm{m^2}$ e resistividade $\rho = 2 \cdot 10^{-6}\,\Omega\cdot\mathrm{m}$ tem resistência:
+
+\begin{equation}
+    R = 2 \cdot 10^{-6} \cdot \frac{10}{1 \cdot 10^{-6}} = 20\,\Omega
+\end{equation}
+
+\section{Lei de Ohm}
+
+Em muitos condutores, a tensão, a resistência e a corrente se relacionam por:
+
+\begin{equation}
+    U = Ri
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $U$ é a tensão elétrica, em volts ($\mathrm{V}$);
+    \item $R$ é a resistência, em ohms ($\Omega$);
+    \item $i$ é a corrente, em amperes ($\mathrm{A}$).
+\end{itemize}
+
+Em palavras: para a mesma tensão, quanto maior a resistência, menor a corrente. Os condutores em que $R$ fica constante quando a tensão muda, desde que a temperatura continue a mesma, são chamados de \textbf{ôhmicos}.
+
+Em um gráfico de tensão $U$ por corrente $i$, um resistor \textbf{ôhmico} produz uma \textbf{reta que passa pela origem}: dobrar a tensão dobra a corrente, e a razão $U/i$ mantém sempre o mesmo valor $R$. Em um componente \textbf{não ôhmico} (como o filamento de uma lâmpada incandescente, cuja temperatura sobe muito ao acender), a resistência muda e o gráfico $U \times i$ deixa de ser uma reta, formando uma curva.
+
+\diagrama{\begin{tikzpicture}[x=1.8cm,y=0.22cm,alt={Gráfico de tensão em volts no eixo vertical por corrente em amperes no eixo horizontal. Uma reta azul passa pela origem até 2 amperes e 12 volts, indicando resistor ôhmico de 6 ohms. Uma curva vermelha sobe mais rapidamente que a reta, indicando componente não ôhmico cuja resistência aumenta com a corrente.}]
+    \draw[diag axis] (0,0) -- (2.5,0) node[right] {$i\,(\mathrm{A})$};
+    \draw[diag axis] (0,0) -- (0,15.5) node[above] {$U\,(\mathrm{V})$};
+    \foreach \x in {1,2} {\draw (\x,0.35) -- (\x,-0.35); \node[below] at (\x,-0.4) {\x};}
+    \foreach \y in {6,12} {\draw (0.04,\y) -- (-0.04,\y); \node[left] at (-0.05,\y) {\y};}
+    \draw[diag guide] (2,0) -- (2,12) -- (0,12);
+    \draw[diag curve,draw=figBlue] (0,0) -- (2.2,13.2) node[right] {ôhmico};
+    \draw[diag curve,draw=figRed,dashed,domain=0:2.1,samples=60] plot (\x,{3*\x + 1.8*\x*\x});
+    \node[text=figRed,anchor=south east] at (2.05,14.5) {não ôhmico};
+    \node[below left] at (0,0) {$0$};
+\end{tikzpicture}}
+\begin{center}\textit{Resistor ôhmico: reta passando pela origem ($R=U/i$ constante). Componente não ôhmico: curva.}\end{center}
+
+\subsection*{Exemplo}
+
+Um resistor de $10\,\Omega$ é percorrido por corrente de $2\,\mathrm{A}$.
+
+\begin{equation}
+    U = 10 \cdot 2 = 20\,\mathrm{V}
+\end{equation}
+
+\subsection*{Exemplo}
+
+Um chuveiro tem resistência de $11\,\Omega$ e é ligado em $220\,\mathrm{V}$. Qual é a corrente? Isolamos $i$ dividindo os dois lados por $R$:
+
+\begin{equation}
+    i = \frac{U}{R} = \frac{220}{11} = 20\,\mathrm{A}
+\end{equation}
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c20:b01}
+\begin{enumerate}
+    \item O que é corrente elétrica?
+    \item Por que um fio de cobre conduz melhor que uma borracha?
+    \item Calcule a tensão em um resistor de $5\,\Omega$ percorrido por corrente de $3\,\mathrm{A}$.
+    \item Uma carga de $20\,\mathrm{C}$ atravessa a seção de um fio em $5\,\mathrm{s}$. Qual é a corrente elétrica?
+    \item Um carregador fornece corrente média de $2\,\mathrm{A}$ a um celular. Quanta carga passa pelo cabo em $1\,\mathrm{min}$? Converta o tempo para segundos e isole $\Delta Q$.
+    \item Um fio metálico tem resistência de $8\,\Omega$. Usando $R = \rho L/A$, qual será a resistência de outro fio do mesmo material com o dobro do comprimento e a mesma área de seção transversal? E se mantiver o comprimento original, mas tiver o dobro da área?
+    \item Observe o gráfico $U \times i$ apresentado neste capítulo. Qual traçado representa o resistor ôhmico, qual é a resistência dele usando o ponto $(2\,\mathrm{A},\,12\,\mathrm{V})$ e por que o outro traçado representa um componente não ôhmico?
+\end{enumerate}
+\noindent\hyperref[gab:c20:b01]{Conferir o gabarito destas atividades.}
+
+
+\subsection*{Questões no estilo do ENEM}
+
+Estas questões seguem o formato do ENEM: um texto de contexto, às vezes com tabela, e cinco alternativas. Leia o texto inteiro antes das alternativas e anote as grandezas e as unidades que aparecem. As alternativas erradas foram escritas a partir de erros comuns, e o gabarito comenta esses erros.
+
+\phantomsection\label{atv:c20:b02}
+\begin{enumerate}
+    \item Um estudante aplica tensões diferentes a um mesmo resistor, mantido à mesma temperatura, e mede a corrente em cada caso.
+    \begin{center}
+    \cabecalhotabela
+    \begin{tabular}{|c|c|}
+    \hline
+    \textbf{Tensão $U$ (V)} & \textbf{Corrente $i$ (A)} \\ \hline
+    $3$ & $0{,}5$ \\ \hline
+    $6$ & $1{,}0$ \\ \hline
+    $9$ & $1{,}5$ \\ \hline
+    $12$ & $2{,}0$ \\ \hline
+    \end{tabular}
+    \end{center}
+    Pelos dados, esse resistor
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) é ôhmico e tem resistência de $6\,\Omega$. \\
+            b) é ôhmico e tem resistência de cerca de $0{,}17\,\Omega$. \\
+            c) não é ôhmico, porque a corrente muda quando a tensão muda. \\
+            d) é ôhmico e tem resistência de $24\,\Omega$. \\
+            e) não é ôhmico, porque a resistência aumenta de $3\,\Omega$ para $12\,\Omega$.
+        \end{tabular}
+    \end{center}
+    \item Na instalação de um chuveiro elétrico, o eletricista usa fios bem mais grossos do que os usados nas lâmpadas da casa. Essa escolha se justifica porque
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) fios grossos têm maior resistência e, por isso, limitam a corrente do chuveiro. \\
+            b) fios grossos aumentam a tensão que chega ao chuveiro. \\
+            c) fios grossos transformam energia térmica em energia elétrica. \\
+            d) fios grossos têm menor resistência e aquecem menos com a corrente alta que o chuveiro exige. \\
+            e) fios finos consomem mais energia, mesmo quando o chuveiro está desligado.
+        \end{tabular}
+    \end{center}
+    \item A bateria de um celular tem capacidade de $4000\,\mathrm{mAh}$. Essa unidade mede carga elétrica: $1\,\mathrm{mAh}$ é a carga transportada por uma corrente de $1\,\mathrm{mA}$ (um miliampere, isto é, $0{,}001\,\mathrm{A}$) durante $1\,\mathrm{h}$. O carregador fornece $2\,\mathrm{A}$. Desprezando perdas e supondo a corrente constante, o tempo para carregar a bateria totalmente vazia é
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $0{,}5\,\mathrm{h}$; & b) $2\,\mathrm{h}$; & c) $8\,\mathrm{h}$; & d) $2000\,\mathrm{h}$; & e) $8000\,\mathrm{h}$.
+        \end{tabular}
+    \end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c20:b02]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item corrente é movimento ordenado de cargas; unidade: ampere ($\mathrm{A}$);
+    \item resistência mede oposição à passagem da corrente e segue a Segunda Lei de Ohm: $R = \rho L/A$ (onde $\rho$ é a resistividade do material);
+    \item Primeira Lei de Ohm: $U = Ri$; em resistores ôhmicos, $R$ é constante e o gráfico $U \times i$ é uma reta que passa pela origem;
+    \item fios mais longos ou mais finos tendem a ter maior resistência.
+\end{itemize}
+
+\chapter{Circuitos elétricos, potência e consumo de energia}
+\label{cap:c21}
+
+\section{Circuito elétrico}
+
+Um \textbf{circuito elétrico} é um caminho por onde a corrente pode circular. Para funcionar, ele precisa de uma fonte, condutores e dispositivos que transformem energia elétrica em outras formas, como luz, calor, som ou movimento.
+
+Quando o circuito está aberto, a corrente é interrompida. Quando está fechado, há caminho contínuo para as cargas.
+
+Em um circuito simples, a fonte fornece energia elétrica, os fios conduzem a corrente e o receptor transforma energia elétrica em outra forma. Uma lâmpada transforma energia elétrica em luz e calor. Um motor transforma energia elétrica em movimento e calor. Um alto-falante transforma energia elétrica em som e calor.
+
+Chaves e interruptores controlam o caminho da corrente. Ao abrir o circuito, eles interrompem o percurso. Ao fechar, permitem que a corrente circule novamente.
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=1cm,alt={Circuito fechado: pilha e lâmpada conectadas por fios. A corrente convencional indicada sai do polo positivo da pilha e atravessa a lâmpada.}]
+    \draw (0,0)--(0,1.3) (0,1.7)--(0,3)--(3,3)--(3,2.4) (3,1.6)--(3,0)--(0,0);
+    \draw[line width=1.2pt] (-0.35,1.7)--(0.35,1.7);
+    \draw[line width=1.2pt] (-0.2,1.3)--(0.2,1.3);
+    \node[right] at (0.35,1.82) {$+$};
+    \node[right] at (0.25,1.18) {$-$};
+    \node[left] at (-0.4,1.5) {pilha};
+    \draw (3,2) circle (0.4);\draw (2.72,1.72)--(3.28,2.28) (2.72,2.28)--(3.28,1.72);
+    \node[right] at (3.5,2) {lâmpada};
+    \draw[diag flow,draw=figBlue] (1,3)--(2,3) node[midway,above] {$i$};
+    \node[below] at (1.5,0) {circuito fechado};
+\end{tikzpicture}}
+
+A seta $i$ indica a corrente convencional, do polo positivo da pilha para o negativo pelo circuito externo. Em fios metálicos, os elétrons se deslocam no sentido oposto. O desenho mostra um caminho fechado; uma abertura em qualquer fio interromperia a corrente nesse circuito simples.
+
+\section{Associação de resistores}
+
+Resistores podem ser ligados em série ou em paralelo.
+
+Na associação em série, a corrente passa por um resistor depois do outro. Se um dispositivo interrompe o caminho, todo o circuito pode parar.
+
+Na associação em paralelo, há mais de um caminho para a corrente. É por isso que, em uma instalação residencial, desligar uma lâmpada não deve apagar todas as outras.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|p{0.20\textwidth}|p{0.32\textwidth}|p{0.34\textwidth}|}
+\hline
+\textbf{Associação} & \textbf{Corrente} & \textbf{Uso ou consequência} \\ \hline
+Série & mesmo caminho para todos os resistores & um elemento aberto interrompe o conjunto \\ \hline
+Paralelo & caminhos diferentes para a corrente & dispositivos podem funcionar de modo independente \\ \hline
+\end{tabular}
+\end{center}
+
+Em residências, a ligação em paralelo é importante porque permite que aparelhos sejam ligados e desligados separadamente. Também permite que cada aparelho receba aproximadamente a tensão da rede, desde que a instalação esteja correta.
+
+\subsection{Como calcular a resistência do conjunto}
+
+Podemos substituir uma associação por um único resistor que, ligado à mesma tensão, recebe a mesma corrente total. Sua resistência é a \textbf{resistência equivalente}, representada por $R_{\mathrm{eq}}$. Chamamos de $R_1$ e $R_2$ as resistências dos dois elementos.
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=1cm,alt={Dois resistores R1 e R2 em série entre A e B, percorridos pela mesma corrente em um único caminho.}]
+    \draw (0,2)--(1,2) (2.2,2)--(3,2) (4.2,2)--(5.3,2);
+    \draw[fill=figLight!20] (1,1.7) rectangle (2.2,2.3);
+    \draw[fill=figLight!20] (3,1.7) rectangle (4.2,2.3);
+    \node[above] at (1.6,2.3) {$R_1$};\node[above] at (3.6,2.3) {$R_2$};
+    \node[left] at (0,2) {A};\node[right] at (5.3,2) {B};
+    \draw[diag flow] (0.1,1.3)--(1,1.3) node[right] {mesma corrente};
+    \node[below] at (2.65,0.9) {série};
+\end{tikzpicture}}
+
+Em série, a corrente percorre os dois resistores e a tensão total é a soma das tensões de cada um. Por isso, somamos as resistências:
+
+\begin{equation}
+    R_{\mathrm{eq}}=R_1+R_2
+\end{equation}
+
+Dois resistores de $6\,\Omega$ em série equivalem a $12\,\Omega$.
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=1cm,alt={Dois resistores R1 e R2 em paralelo entre os mesmos pontos A e B, formando dois caminhos distintos para a corrente.}]
+    \draw (0,1)--(1,1)--(1,2.3)--(2,2.3) (1,1)--(1,-0.3)--(2,-0.3);
+    \draw[fill=figLight!20] (2,2) rectangle (3.2,2.6);
+    \draw[fill=figLight!20] (2,-0.6) rectangle (3.2,0);
+    \draw (3.2,2.3)--(4.3,2.3)--(4.3,1)--(5.3,1) (3.2,-0.3)--(4.3,-0.3)--(4.3,1);
+    \node[above] at (2.6,2.6) {$R_1$};\node[below] at (2.6,-0.6) {$R_2$};
+    \node[left] at (0,1) {A};\node[right] at (5.3,1) {B};
+    \node[below] at (2.65,-1.2) {paralelo: dois caminhos entre A e B};
+\end{tikzpicture}}
+
+Em paralelo, os dois resistores ficam entre os mesmos pontos A e B. Eles recebem a mesma tensão, e a corrente total se divide entre os caminhos. Nesse caso:
+
+\begin{equation}
+    \frac{1}{R_{\mathrm{eq}}}=\frac{1}{R_1}+\frac{1}{R_2}
+\end{equation}
+
+Com dois resistores de $6\,\Omega$, temos $1/R_{\mathrm{eq}}=1/6+1/6=2/6=1/3$. Logo, $R_{\mathrm{eq}}=3\,\Omega$. A resistência equivalente fica menor que a de cada ramo porque há mais caminhos para a corrente.
+
+Quando os resistores são diferentes, os denominadores não coincidem, e é preciso igualá-los antes de somar, como na subseção~\ref{sec:fracoes} dos Fundamentos. Considere $R_1 = 3\,\Omega$ e $R_2 = 6\,\Omega$ em paralelo:
+
+\begin{enumerate}
+    \item Escrevemos a soma: $\frac{1}{R_{\mathrm{eq}}} = \frac{1}{3} + \frac{1}{6}$.
+    \item Usamos o denominador $6$, que é múltiplo de $3$ e de $6$: $\frac{1}{3} = \frac{2}{6}$.
+    \item Somamos: $\frac{2}{6} + \frac{1}{6} = \frac{3}{6} = \frac{1}{2}$.
+    \item Invertemos, porque a soma dá $1/R_{\mathrm{eq}}$, e não $R_{\mathrm{eq}}$: $R_{\mathrm{eq}} = 2\,\Omega$.
+\end{enumerate}
+
+O resultado, $2\,\Omega$, é menor que o menor resistor do conjunto, $3\,\Omega$. Isso sempre acontece em paralelo e serve para conferir a conta.
+
+\section{Potência elétrica e consumo}
+
+A potência elétrica indica quanta energia elétrica um aparelho transforma a cada segundo. Ela pode ser calculada por:
+
+\begin{equation}
+    P = Ui
+\end{equation}
+
+Nessa expressão, $P$ é a potência, em watts; $U$ é a tensão, em volts; e $i$ é a corrente, em amperes. Por exemplo, o chuveiro do exemplo anterior, ligado em $220\,\mathrm{V}$ e percorrido por $20\,\mathrm{A}$, tem potência $P = 220 \cdot 20 = 4400\,\mathrm{W}$.
+
+Em resistores, podemos combinar $P = Ui$ com a lei de Ohm. Substituindo $U = Ri$, obtemos $P = Ri^2$. Substituindo $i = U/R$, obtemos $P = U^2/R$:
+
+\begin{equation}
+    P = Ri^2 \qquad \text{e} \qquad P = \frac{U^2}{R}
+\end{equation}
+
+Essa transformação de energia elétrica em energia térmica quando a corrente atravessa um resistor chama-se \textbf{efeito Joule}. Em chuveiros, ferros de passar e torradeiras, o efeito Joule é o objetivo principal; em fios de instalação, motores e cabos de transmissão, é uma perda indesejada de energia (cuja potência dissipada cresce com o quadrado da corrente, $P = Ri^2$).
+
+A forma $P = U^2/R$ explica a chave ``verão/inverno'' do chuveiro. A tensão da tomada é fixa. Na posição inverno, a corrente passa por um trecho menor do fio da resistência, ou seja, por uma resistência menor. Com $R$ menor e $U$ fixo, a potência é maior e a água sai mais quente. Na posição verão, a resistência é maior e a potência, menor.
+
+O consumo de energia elétrica depende da potência do aparelho e do tempo de uso:
+
+\begin{equation}
+    E = P\Delta t
+\end{equation}
+
+Nas contas de energia, é comum usar quilowatt-hora ($\mathrm{kWh}$). Um aparelho de $1\,\mathrm{kW}$ funcionando por $1\,\mathrm{h}$ consome $1\,\mathrm{kWh}$. Em joules, isso equivale a $1000\,\mathrm{W} \cdot 3600\,\mathrm{s} = 3{,}6 \cdot 10^{6}\,\mathrm{J}$. Para estimar o valor da conta, multiplicamos o consumo em $\mathrm{kWh}$ pelo preço de cada $\mathrm{kWh}$ cobrado pela distribuidora.
+
+\subsection*{Exemplo}
+
+Um chuveiro de $5500\,\mathrm{W}$ fica ligado por $0{,}2\,\mathrm{h}$ (ou seja, $12$ minutos) em um banho. Primeiro convertemos a potência: $5500\,\mathrm{W} = 5{,}5\,\mathrm{kW}$. Então:
+
+\begin{equation}
+    E = 5{,}5\,\mathrm{kW} \cdot 0{,}2\,\mathrm{h} = 1{,}1\,\mathrm{kWh}
+\end{equation}
+
+Se o $\mathrm{kWh}$ custar $\mathrm{R}\$\,0{,}80$, esse banho custa cerca de $1{,}1 \cdot 0{,}80 \approx \mathrm{R}\$\,0{,}88$. Em $30$ dias, com um banho por dia, são cerca de $\mathrm{R}\$\,26{,}40$.
+
+\subsection*{Lendo a conta de luz da sua casa}
+
+O preço de $\mathrm{R}\$\,0{,}80$ foi escolhido só para facilitar a conta. O preço real depende da tarifa aprovada pela Agência Nacional de Energia Elétrica (ANEEL), dos tributos, das bandeiras tarifárias e de outras cobranças. Na Baixada Cuiabana, a distribuidora é a Energisa Mato Grosso. A conta de luz informa o consumo do mês em $\mathrm{kWh}$, o valor a pagar e a tensão nominal da ligação, em volts. O valor final inclui impostos e outras cobranças, além da energia.
+
+Uma forma simples de estimar quanto custa cada $\mathrm{kWh}$ na sua casa é dividir o valor total da conta pelo consumo do mês. Esse resultado é um custo médio por unidade consumida, já com impostos e outras cobranças. Como parte das cobranças não depende diretamente do consumo, essa média não permite calcular com exatidão quanto a conta cairá ao desligar um aparelho.
+
+Na nossa região, o ar-condicionado pesa muito na conta. Ele pode ter potência menor que a do chuveiro, mas fica ligado por muito mais tempo. Para estimar o consumo, suponha um aparelho que mantenha potência elétrica de $1000\,\mathrm{W}$ durante $8\,\mathrm{h}$ por noite. Em $30$ dias:
+
+\begin{equation}
+    E = 1\,\mathrm{kW} \cdot 8\,\mathrm{h} \cdot 30 = 240\,\mathrm{kWh}
+\end{equation}
+
+Em um ar-condicionado real, a potência pode variar durante o uso, conforme o controle do compressor e as condições do ambiente. O cálculo acima supõe potência constante.
+
+O banho do exemplo anterior, todos os dias, soma $1{,}1 \cdot 30 = 33\,\mathrm{kWh}$ no mês. Para comparar aparelhos, multiplique a potência pelo tempo de uso: um aparelho de potência menor pode consumir mais energia se ficar ligado por muito mais tempo. A potência vem na etiqueta ou no manual do aparelho. Geladeiras trazem na etiqueta de eficiência do Inmetro o consumo estimado por mês, já em $\mathrm{kWh}$.
+
+\subsection*{Leitura de uma tabela de consumo}
+
+A tabela traz potências constantes durante os tempos informados. Para cada aparelho, converta watt em quilowatt e multiplique pelo tempo em horas.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|r|r|}
+\hline
+\textbf{Aparelho} & \textbf{Potência} & \textbf{Tempo diário} \\ \hline
+Lâmpada LED & $10\,\mathrm{W}$ & $5\,\mathrm{h}$ \\ \hline
+Ventilador & $50\,\mathrm{W}$ & $4\,\mathrm{h}$ \\ \hline
+Chuveiro & $5000\,\mathrm{W}$ & $0{,}2\,\mathrm{h}$ \\ \hline
+\end{tabular}
+\end{center}
+
+\section{Curto-circuito, fusíveis e disjuntores}
+
+Em uma instalação elétrica, a segurança depende de limitar a corrente que passa pelos fios.
+
+Um \textbf{curto-circuito} acontece quando a corrente encontra um caminho de resistência quase nula entre dois pontos de tensões diferentes — por exemplo, quando dois fios desencapados se encostam. Como $i = U/R$, uma resistência muito pequena provoca um salto brusco na corrente elétrica. Pelo efeito Joule ($P = Ri^2$), os fios aquecem rapidamente, podendo derreter o isolamento e causar incêndios.
+
+Para evitar danos em caso de curto-circuito ou de sobrecarga (muitos aparelhos potentes ligados na mesma tomada), as instalações usam dispositivos de proteção ligados \textbf{em série} com o circuito:
+
+\begin{itemize}
+    \item \textbf{Fusível:} contém um filamento fino que derrete (funde) quando a corrente ultrapassa o limite seguro, abrindo o circuito. Depois de atuar, precisa ser substituído por outro com a mesma especificação.
+    \item \textbf{Disjuntor:} chave automática que desarma quando a corrente supera o valor nominal (por exemplo, $15\,\mathrm{A}$ ou $20\,\mathrm{A}$), interrompendo o circuito. Depois que a causa do problema é corrigida, o disjuntor pode ser religado.
+\end{itemize}
+
+Por exemplo, em um circuito residencial de $127\,\mathrm{V}$ protegido por um disjuntor de $20\,\mathrm{A}$, a potência correspondente à \textbf{corrente nominal} para cargas resistivas é $P = U i = 127 \cdot 20 = 2540\,\mathrm{W}$. Se os aparelhos ligados simultaneamente ultrapassarem a corrente nominal, o disjuntor desarma em um tempo que depende da intensidade e da duração da sobrecorrente, evitando o superaquecimento dos fios.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c21:b01}
+\begin{enumerate}
+    \item Qual é a diferença entre circuito aberto e circuito fechado?
+    \item Por que instalações residenciais usam muitas ligações em paralelo?
+    \item Calcule o consumo de uma lâmpada de $0{,}01\,\mathrm{kW}$ ligada por $5\,\mathrm{h}$.
+    \item Dois resistores de $4\,\Omega$ e $8\,\Omega$ estão em série. Calcule a resistência equivalente.
+    \item Dois resistores de $6\,\Omega$ estão em paralelo. Qual é a resistência equivalente? Por que ela é menor que $6\,\Omega$?
+    \item Calcule o consumo diário de cada aparelho da tabela. Qual consome mais energia?
+    \item Pela tabela, compare economizar uma hora diária de ventilador com reduzir em $0{,}05\,\mathrm{h}$ o uso do chuveiro. Qual mudança economiza mais energia?
+    \item Um chuveiro ligado em $220\,\mathrm{V}$ tem resistência de $10\,\Omega$ na posição verão e de $8\,\Omega$ na posição inverno. Use $P = U^2/R$ para calcular a potência em cada posição. Qual posição aquece mais a água?
+    \item Dois resistores de $6\,\Omega$ e $12\,\Omega$ estão em paralelo. Calcule a resistência equivalente e confira se ela é menor que o menor dos dois resistores.
+    \item Uma televisão ligada em $127\,\mathrm{V}$ é percorrida por corrente de $0{,}5\,\mathrm{A}$. Use $P = Ui$ para calcular sua potência.
+    \item Um ferro de passar de $1100\,\mathrm{W}$ funciona em $220\,\mathrm{V}$. Qual é a corrente que o percorre?
+    \item Pegue uma conta de luz da sua casa ou de alguém da família. Anote o consumo do mês, em $\mathrm{kWh}$, e o valor total a pagar. Divida o valor pelo consumo para estimar o preço médio de cada $\mathrm{kWh}$. Depois, use esse preço para recalcular o custo mensal do banho do exemplo, que consome $33\,\mathrm{kWh}$ por mês.
+    \item Considere potências constantes durante o uso. Um ar-condicionado de $1000\,\mathrm{W}$ fica ligado $8\,\mathrm{h}$ por noite, e um ventilador de $100\,\mathrm{W}$ fica ligado o mesmo tempo. Calcule o consumo de cada um em $30$ dias. Qual é a redução de consumo, em $\mathrm{kWh}$ por mês, ao usar o ventilador no lugar do ar-condicionado?
+    \item O que é um curto-circuito e por que ele oferece risco de incêndio?
+    \item Qual é a diferença prática entre um fusível e um disjuntor, e por que ambos devem ser ligados em série com o circuito que protegem?
+\end{enumerate}
+\noindent\hyperref[gab:c21:b01]{Conferir o gabarito destas atividades.}
+
+
+\subsection*{Questões no estilo do ENEM}
+
+Estas questões seguem o formato do ENEM: um texto de contexto, às vezes com tabela, e cinco alternativas. Leia o texto inteiro antes das alternativas e anote as grandezas e as unidades que aparecem. As alternativas erradas foram escritas a partir de erros comuns, e o gabarito comenta esses erros.
+
+\phantomsection\label{atv:c21:b02}
+\begin{enumerate}
+    \item Uma família anotou a potência e o tempo médio de uso diário de alguns aparelhos.
+    \begin{center}
+    \cabecalhotabela
+    \begin{tabular}{|l|r|r|}
+    \hline
+    \textbf{Aparelho} & \textbf{Potência} & \textbf{Uso diário} \\ \hline
+    Chuveiro elétrico & $5400\,\mathrm{W}$ & $40\,\mathrm{min}$ \\ \hline
+    Ventilador & $100\,\mathrm{W}$ & $8\,\mathrm{h}$ \\ \hline
+    Televisão & $100\,\mathrm{W}$ & $5\,\mathrm{h}$ \\ \hline
+    \end{tabular}
+    \end{center}
+    A família decide reduzir em $10\,\mathrm{min}$ por dia o tempo total de banho. Em $30$ dias, a economia de energia será de
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $0{,}9\,\mathrm{kWh}$; & b) $6\,\mathrm{kWh}$; & c) $27\,\mathrm{kWh}$; & d) $1620\,\mathrm{kWh}$; & e) $27\,000\,\mathrm{kWh}$.
+        \end{tabular}
+    \end{center}
+    \item As tomadas de uma cozinha são ligadas em paralelo, em $127\,\mathrm{V}$, e protegidas por um disjuntor de $15\,\mathrm{A}$. O disjuntor é um dispositivo de segurança que desliga o circuito quando a corrente total passa desse valor. Em paralelo, a corrente total é a soma das correntes de cada aparelho.
+    \begin{center}
+    \cabecalhotabela
+    \begin{tabular}{|l|r|}
+    \hline
+    \textbf{Aparelho} & \textbf{Potência em $127\,\mathrm{V}$} \\ \hline
+    Micro-ondas & $1270\,\mathrm{W}$ \\ \hline
+    Fritadeira elétrica & $1016\,\mathrm{W}$ \\ \hline
+    Cafeteira & $762\,\mathrm{W}$ \\ \hline
+    Liquidificador & $381\,\mathrm{W}$ \\ \hline
+    \end{tabular}
+    \end{center}
+    Qual combinação pode funcionar ao mesmo tempo sem desligar o disjuntor?
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) Micro-ondas e fritadeira. \\
+            b) Micro-ondas e cafeteira. \\
+            c) Fritadeira, cafeteira e liquidificador. \\
+            d) Micro-ondas e liquidificador. \\
+            e) Micro-ondas, cafeteira e liquidificador.
+        \end{tabular}
+    \end{center}
+    \item Duas lojas vendem chuveiros com a mesma potência, $5500\,\mathrm{W}$. Um modelo é feito para $127\,\mathrm{V}$ e o outro, para $220\,\mathrm{V}$. Use $P = Ui$. As correntes que percorrem cada modelo em funcionamento são, aproximadamente,
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) $25\,\mathrm{A}$ no de $127\,\mathrm{V}$ e $43\,\mathrm{A}$ no de $220\,\mathrm{V}$. \\
+            b) $43\,\mathrm{A}$ nos dois, porque a potência é a mesma. \\
+            c) $0{,}023\,\mathrm{A}$ no de $127\,\mathrm{V}$ e $0{,}040\,\mathrm{A}$ no de $220\,\mathrm{V}$. \\
+            d) $25\,\mathrm{A}$ nos dois, porque a potência é a mesma. \\
+            e) $43\,\mathrm{A}$ no de $127\,\mathrm{V}$ e $25\,\mathrm{A}$ no de $220\,\mathrm{V}$.
+        \end{tabular}
+    \end{center}
+    \item Um pisca-pisca antigo tem $50$ lâmpadas iguais ligadas em série e é conectado a uma tomada de $127\,\mathrm{V}$. Quando uma lâmpada queima, todas as outras se apagam. A tensão aproximada em cada lâmpada e o motivo de todas se apagarem são
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) $127\,\mathrm{V}$; a tomada se desliga sozinha quando uma lâmpada queima. \\
+            b) $2{,}5\,\mathrm{V}$; a lâmpada queimada interrompe o único caminho da corrente. \\
+            c) $2{,}5\,\mathrm{V}$; toda a corrente passa a atravessar só a lâmpada queimada. \\
+            d) $6350\,\mathrm{V}$; a tensão fica alta demais depois que uma lâmpada queima. \\
+            e) $127\,\mathrm{V}$; as lâmpadas estão ligadas em paralelo.
+        \end{tabular}
+    \end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c21:b02]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item circuito fechado permite corrente; circuito aberto a interrompe;
+    \item série: um caminho; paralelo: caminhos independentes;
+    \item potência elétrica: $P = Ui$; em resistores, também $P = Ri^2 = U^2/R$ (efeito Joule); consumo: $E = P\Delta t$;
+    \item curto-circuito é um caminho de resistência muito baixa que eleva bruscamente a corrente; fusíveis e disjuntores ficam em série para proteger o circuito;
+    \item contas de energia usam $\mathrm{kWh}$; $1\,\mathrm{kWh} = 3{,}6 \cdot 10^6\,\mathrm{J}$.
+\end{itemize}
+
+\chapter{Corrente contínua, corrente alternada e medidores elétricos}
+\label{cap:c22}
+
+\section{Corrente contínua e corrente alternada}
+
+Na \textbf{corrente contínua} (CC), a corrente percorre o circuito sempre no mesmo sentido. Pilhas e baterias fornecem corrente contínua aos circuitos.
+
+Na \textbf{corrente alternada} (CA), o sentido da corrente muda periodicamente: as cargas vão e voltam, muitas vezes por segundo. A energia elétrica distribuída pelas tomadas é alternada. No Brasil, a corrente da rede completa $60$ ciclos de ida e volta por segundo, isto é, tem frequência de $60\,\mathrm{Hz}$. Esse tipo de corrente facilita a transmissão de energia em grandes distâncias quando associado a transformadores.
+
+Em corrente contínua, é comum pensar em pilhas, baterias, lanternas, controles remotos e circuitos eletrônicos alimentados por fontes de corrente contínua. Em corrente alternada, pensamos na rede elétrica que chega às casas, escolas e comércios. A tomada fornece energia em alternância rápida; os aparelhos são projetados para funcionar com essa característica ou usam fontes que convertem a energia para corrente contínua.
+
+Celulares e notebooks mostram bem essa diferença. A tomada fornece corrente alternada, mas o carregador transforma essa energia em uma forma adequada para carregar a bateria, que armazena energia química e fornece corrente contínua ao aparelho.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Tipo} & \textbf{Fonte comum} & \textbf{Característica} \\ \hline
+Contínua & pilhas e baterias & sentido constante \\ \hline
+Alternada & tomadas & sentido varia periodicamente \\ \hline
+\end{tabular}
+\end{center}
+
+\section{Medidores elétricos}
+
+Medidores são instrumentos usados para acompanhar grandezas elétricas.
+
+\begin{itemize}
+    \item O \textbf{amperímetro} mede corrente elétrica.
+    \item O \textbf{voltímetro} mede tensão elétrica.
+    \item O \textbf{ohmímetro} mede resistência elétrica.
+    \item O \textbf{multímetro} reúne várias funções.
+\end{itemize}
+
+Usar instrumentos elétricos exige atenção. Medidas feitas de modo incorreto podem danificar o aparelho ou causar risco ao usuário.
+
+O amperímetro deve ser ligado em série, de modo que a corrente que se quer medir passe por ele. O voltímetro mede a diferença de potencial entre dois pontos e, por isso, é ligado em paralelo com o trecho analisado. Essa diferença de ligação é uma das fontes mais comuns de erro em aulas práticas.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Circuito fechado com pilha à esquerda, amperímetro A ligado em série no fio superior, lâmpada no ramo central direito e voltímetro ideal V ligado em paralelo entre os dois terminais da lâmpada. Neste esquema ideal, não passa corrente pelo voltímetro, de modo que toda a corrente i medida pelo amperímetro atravessa a lâmpada, enquanto o voltímetro mede a tensão entre os dois terminais da lâmpada.}]
+    % Circuito principal: pilha em x=0, amperímetro no fio superior em (2.3, 3.2), lâmpada em (4.4, 1.6)
+    \draw[line width=0.95pt] (0,0) -- (0,1.4) (0,1.8) -- (0,3.2) -- (1.92,3.2) (2.68,3.2) -- (4.4,3.2) -- (4.4,2.0) (4.4,1.2) -- (4.4,0) -- (0,0);
+
+    % Pilha (mesmo estilo do Cap. 21)
+    \draw[line width=1.3pt] (-0.38,1.8) -- (0.38,1.8);
+    \draw[line width=1.3pt] (-0.22,1.4) -- (0.22,1.4);
+    \node[right] at (0.38,1.92) {$+$};
+    \node[right] at (0.26,1.26) {$-$};
+    \node[left] at (-0.42,1.6) {pilha};
+
+    % Seta de corrente convencional i
+    \draw[diag flow,draw=figBlue] (0.55,3.2) -- (1.45,3.2) node[midway,above] {$i$};
+
+    % Amperímetro A em série
+    \filldraw[fill=figBlue!14,draw=figBlue,line width=1.05pt] (2.3,3.2) circle (0.38);
+    \node[font=\sffamily\normalsize\bfseries,text=figBlue] at (2.3,3.2) {A};
+    \node[anchor=south,align=center,text=figBlue,font=\sffamily\footnotesize] at (2.3,3.66) {amperímetro\\(em série)};
+
+    % Lâmpada no ramo central direito
+    \filldraw[fill=white,draw=figInk,line width=0.95pt] (4.4,1.6) circle (0.40);
+    \draw[line width=0.85pt] (4.12,1.32) -- (4.68,1.88) (4.12,1.88) -- (4.68,1.32);
+    \node[anchor=east] at (3.92,1.6) {lâmpada};
+
+    % Nós de conexão em paralelo acima e abaixo da lâmpada
+    \fill[figInk] (4.4,2.65) circle (0.075);
+    \fill[figInk] (4.4,0.55) circle (0.075);
+    % Ramo em paralelo com Voltímetro V (tracejado suave + cor para distinção também em P&B)
+    \draw[line width=0.95pt,draw=figRed,densely dashed] (4.4,2.65) -- (6.3,2.65) -- (6.3,1.98) (6.3,1.22) -- (6.3,0.55) -- (4.4,0.55);
+    \filldraw[fill=white,draw=figRed,line width=1.05pt] (6.3,1.6) circle (0.38);
+    \node[font=\sffamily\normalsize\bfseries,text=figRed] at (6.3,1.6) {V};
+    \node[anchor=west,align=left,text=figRed,font=\sffamily\footnotesize] at (6.78,1.6) {voltímetro\\(em paralelo)};
+\end{tikzpicture}%
+}{Ligação correta dos medidores: o amperímetro (A) entra em série e o voltímetro (V) liga-se em paralelo aos terminais da lâmpada. Neste esquema com voltímetro ideal, não passa corrente pelo ramo de V, de modo que toda a corrente $i$ medida por A atravessa a lâmpada.}
+
+Antes de medir, é preciso escolher a grandeza correta, a escala adequada e conferir se a ponta de prova está conectada ao terminal certo do instrumento.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c22:b01}
+\begin{enumerate}
+    \item Cite uma fonte de corrente contínua.
+    \item Cite uma fonte comum de corrente alternada.
+    \item Qual instrumento mede tensão elétrica?
+    \item Por que é importante escolher corretamente a função de um multímetro?
+\end{enumerate}
+\noindent\hyperref[gab:c22:b01]{Conferir o gabarito destas atividades.}
+
+
+\subsection*{Questões no estilo do ENEM}
+
+Estas questões seguem o formato do ENEM: um texto de contexto, às vezes com tabela, e cinco alternativas. Leia o texto inteiro antes das alternativas e anote as grandezas e as unidades que aparecem. As alternativas erradas foram escritas a partir de erros comuns, e o gabarito comenta esses erros.
+
+\phantomsection\label{atv:c22:b02}
+\begin{enumerate}
+    \item Em uma aula prática, um estudante quer medir a corrente que passa por uma lâmpada e a tensão entre os terminais dela, usando um amperímetro e um voltímetro. Para isso, ele deve ligar
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) os dois medidores em série com a lâmpada. \\
+            b) os dois medidores em paralelo com a lâmpada. \\
+            c) o amperímetro em paralelo e o voltímetro em série com a lâmpada. \\
+            d) apenas um voltímetro, porque corrente e tensão são a mesma grandeza. \\
+            e) o amperímetro em série e o voltímetro em paralelo com a lâmpada.
+        \end{tabular}
+    \end{center}
+    \item Na rede elétrica brasileira, a corrente alternada completa $60$ ciclos de ida e volta a cada segundo ($f = 60\,\mathrm{Hz}$). Lembrando que o período se relaciona com a frequência por $T = 1/f$, o tempo de um ciclo completo é
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $60\,\mathrm{s}$; & b) $\approx0{,}017\,\mathrm{s}$; & c) $0{,}6\,\mathrm{s}$; & d) $6\,\mathrm{s}$; & e) $3600\,\mathrm{s}$.
+        \end{tabular}
+    \end{center}
+    \item A etiqueta de um carregador de celular traz: ``Entrada: $100$ a $240\,\mathrm{V}$, corrente alternada, $60\,\mathrm{Hz}$. Saída: $5\,\mathrm{V}$, corrente contínua, $2\,\mathrm{A}$''. Sobre esse carregador, é correto afirmar que ele
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) recebe corrente alternada da tomada e entrega corrente contínua ao celular, com potência de saída de $10\,\mathrm{W}$. \\
+            b) recebe corrente contínua da tomada e entrega corrente alternada ao celular, com potência de saída de $10\,\mathrm{W}$. \\
+            c) recebe e entrega corrente alternada, com potência de saída de $2{,}5\,\mathrm{W}$. \\
+            d) recebe corrente alternada e entrega corrente contínua, com potência de saída de $2{,}5\,\mathrm{W}$. \\
+            e) recebe e entrega corrente contínua, com potência de saída de $480\,\mathrm{W}$.
+        \end{tabular}
+    \end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c22:b02]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item corrente contínua (CC) mantém sentido constante; pilhas e baterias são fontes comuns;
+    \item corrente alternada (CA) inverte o sentido periodicamente; a rede elétrica das tomadas é CA, com $60\,\mathrm{Hz}$ no Brasil;
+    \item carregadores convertem CA da tomada em CC para alimentar baterias;
+    \item amperímetro mede corrente e é ligado em série; voltímetro mede tensão e é ligado em paralelo; ohmímetro mede resistência;
+    \item ligação incorreta de medidores pode danificar o aparelho ou gerar leitura errada.
+\end{itemize}
+
+\chapter{Campo magnético, ímãs e magnetismo terrestre}
+\label{cap:c23}
+
+\section{Ímãs e campo magnético}
+
+Ímãs possuem polos magnéticos chamados norte e sul. Polos iguais se repelem, e polos diferentes se atraem. Os polos de um ímã são inseparáveis: se quebrarmos um ímã ao meio, cada pedaço forma um novo ímã com polo norte e polo sul. Materiais como ferro, níquel e cobalto são fortemente atraídos por ímãs e são chamados de \textbf{materiais ferromagnéticos}.
+
+O \textbf{campo magnético} representa a região em que uma força magnética pode atuar. Ele pode ser visualizado com limalha de ferro ao redor de um ímã, formando linhas que indicam a organização do campo.
+
+A Terra também possui campo magnético. É por isso que uma bússola tende a se orientar aproximadamente na direção norte-sul. A agulha da bússola é um pequeno ímã. Seu polo norte aponta para o norte geográfico porque ali, perto do polo norte da Terra, existe um polo sul magnético, que atrai o polo norte da agulha.
+
+As linhas de campo magnético, em desenhos escolares, saem do polo norte do ímã e entram no polo sul na região externa. A limalha de ferro se organiza porque cada pequeno pedaço passa a se comportar como um pequeno ímã induzido pelo campo.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Ímã em barra horizontal com polo norte à esquerda e polo sul à direita, mostrando apenas as linhas de campo magnético na região externa. As linhas saem espalhadas pela face do polo norte e entram na face do polo sul, incluindo a linha axial. Acima do centro do ímã, uma pequena bússola alinha-se paralelamente à linha de campo, com a ponta norte da agulha apontando para a direita, no sentido do polo sul do ímã.}]
+    % Linhas de campo externas (saindo de N à esquerda x=-2, entrando em S à direita x=2)
+    % Linha axial externa
+    \draw[line width=0.85pt,draw=figBlue] (-2.0,0) -- (-4.6,0);
+    \draw[->,line width=0.9pt,draw=figBlue] (-3.15,0) -- (-3.45,0);
+    \draw[line width=0.85pt,draw=figBlue] (4.6,0) -- (2.0,0);
+    \draw[->,line width=0.9pt,draw=figBlue] (3.45,0) -- (3.15,0);
+
+    % Linhas abertas saindo/entrando perto das faces externas
+    \foreach \s in {1,-1} {
+        \draw[line width=0.85pt,draw=figBlue] (-2.0,\s*0.26) .. controls (-3.1,\s*0.38) and (-3.8,\s*0.75) .. (-4.3,\s*1.25);
+        \draw[->,line width=0.9pt,draw=figBlue] (-3.25,\s*0.50) -- (-3.48,\s*0.64);
+        \draw[line width=0.85pt,draw=figBlue] (4.3,\s*1.25) .. controls (3.8,\s*0.75) and (3.1,\s*0.38) .. (2.0,\s*0.26);
+        \draw[->,line width=0.9pt,draw=figBlue] (3.48,\s*0.64) -- (3.25,\s*0.50);
+    }
+
+    % Curvas externas ligando N a S (sem cruzamento, saindo espalhadas da região do polo)
+    \foreach \s in {1,-1} {
+        \draw[line width=0.85pt,draw=figBlue] (-1.55,\s*0.50) .. controls (-1.45,\s*1.35) and (1.45,\s*1.35) .. (1.55,\s*0.50);
+        \draw[->,line width=0.9pt,draw=figBlue] (-0.12,\s*1.14) -- (0.18,\s*1.14);
+    }
+    \foreach \s in {1,-1} {
+        \draw[line width=0.85pt,draw=figBlue] (-1.85,\s*0.50) .. controls (-2.35,\s*2.25) and (2.35,\s*2.25) .. (1.85,\s*0.50);
+        \draw[->,line width=0.9pt,draw=figBlue] (-0.12,\s*1.81) -- (0.18,\s*1.81);
+    }
+    \foreach \s in {1,-1} {
+        \draw[line width=0.85pt,draw=figBlue] (-2.0,\s*0.44) .. controls (-3.55,\s*2.95) and (3.55,\s*2.95) .. (2.0,\s*0.44);
+        \draw[->,line width=0.9pt,draw=figBlue] (-0.12,\s*2.32) -- (0.18,\s*2.32);
+    }
+
+    % Ímã em barra: N (esquerda, preenchido em cinza médio legível em P&B) e S (direita, branco)
+    \filldraw[fill=figLight!60,draw=figInk,line width=1.1pt] (-2.0,-0.5) rectangle (0,0.5);
+    \filldraw[fill=white,draw=figInk,line width=1.1pt] (0,-0.5) rectangle (2.0,0.5);
+    \node[font=\sffamily\large\bfseries,text=figInk] at (-1.0,0) {N};
+    \node[font=\sffamily\large\bfseries,text=figInk] at (1.0,0) {S};
+
+    % Bússola acima do ponto médio do ímã (x=0, y=2.95), paralela ao eixo
+    \filldraw[fill=white,draw=figInk,line width=0.9pt] (0,2.95) circle (0.42);
+    \filldraw[fill=figRed,draw=figInk,line width=0.6pt] (0,3.05) -- (0.34,2.95) -- (0,2.85) -- cycle;
+    \filldraw[fill=white,draw=figInk,line width=0.6pt] (0,3.05) -- (-0.34,2.95) -- (0,2.85) -- cycle;
+    \fill[figInk] (0,2.95) circle (0.04);
+    \node[anchor=west,font=\sffamily\footnotesize\bfseries,text=figRed] at (0.48,2.95) {N (bússola)};
+\end{tikzpicture}%
+}{Linhas de campo magnético na região externa de um ímã em barra: saem do polo norte (N) e entram no polo sul (S). Acima do centro, a ponta norte (N) da agulha da bússola aponta no sentido da linha de campo.}
+
+O campo magnético terrestre não aponta exatamente para o norte geográfico em todos os lugares. Essa diferença é chamada de declinação magnética. Para o ENEM, o mais importante é entender que a bússola responde ao campo magnético da Terra, não a uma ``preferência'' natural da agulha.
+
+\section{Eletricidade e magnetismo}
+
+Eletricidade e magnetismo estão relacionados. Correntes elétricas produzem campos magnéticos. Essa ideia está presente em eletroímãs, motores elétricos, geradores, alto-falantes e transformadores.
+
+Um eletroímã pode ser feito com uma \textbf{bobina}, um fio condutor enrolado em muitas voltas, percorrida por corrente elétrica. Quando a corrente passa, surge campo magnético. Quando a corrente é desligada, o efeito diminui ou desaparece, dependendo do material usado.
+
+Essa relação permite transformar energia elétrica em movimento e movimento em energia elétrica. Em um motor elétrico, correntes e campos magnéticos produzem forças que giram peças.
+
+\section{Indução eletromagnética e transformadores}
+
+O caminho inverso — gerar tensão e corrente elétrica a partir do magnetismo — é chamado de \textbf{indução eletromagnética} (descrita pela Lei de Faraday). O ponto essencial é que um campo magnético fixo atravessando uma bobina parada \textbf{não} gera tensão nem corrente. Para surgir \textbf{tensão induzida} (e, se o circuito estiver fechado, \textbf{corrente induzida}), é preciso que varie o \textbf{fluxo magnético} que atravessa a bobina — isto é, a quantidade de linhas de campo magnético que passa pelo interior da espira.
+
+Essa variação de fluxo magnético pode acontecer de três modos comuns: aproximando ou afastando um ímã da bobina (mudando a intensidade do campo na bobina), girando a bobina dentro de um campo magnético mesmo que o campo seja constante (mudando a orientação da espira, como nos geradores de usinas hidrelétricas e eólicas) ou variando a corrente elétrica em outra bobina vizinha. Quando ímã e bobina ficam parados um em relação ao outro e o campo não muda, o fluxo permanece constante e a corrente induzida desaparece.
+
+Os \textbf{transformadores} funcionam por indução eletromagnética. Um transformador reúne duas bobinas enroladas em um núcleo de ferro. Quando uma \textbf{corrente variável} (como a corrente alternada da rede elétrica) percorre a primeira bobina, o campo e o fluxo magnético no núcleo variam continuamente, induzindo tensão na segunda bobina. Uma corrente contínua constante mantém o fluxo fixo e não induz tensão contínua na saída; por isso, na distribuição de energia, transformadores operam com corrente alternada.
+
+Essa propriedade explica por que a energia elétrica das usinas viaja por longas distâncias em \textbf{alta tensão}: para transmitir a mesma potência ($P = Ui$), elevar a tensão $U$ permite reduzir a corrente $i$ nos cabos. Como as perdas de energia por aquecimento nos fios obedecem ao efeito Joule ($P_{\text{perda}} = R i^2$), diminuir a corrente reduz drasticamente o desperdício ao longo de centenas de quilômetros. Perto das cidades e das casas, outros transformadores reduzem a tensão para tensões adequadas aos aparelhos residenciais, como $127\,\mathrm{V}$ ou $220\,\mathrm{V}$.
+
+\subsection*{Exemplo}
+
+Um alto-falante de celular ilustra a relação entre eletricidade e magnetismo. Um sinal elétrico alternado percorre uma bobina fina presa à membrana. O campo magnético de um ímã permanente interage com a corrente e faz a membrana vibrar. Essas vibrações geram ondas sonoras. Sem campo magnético e sem corrente elétrica variável, o som não seria produzido.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c23:b01}
+\begin{enumerate}
+    \item O que acontece entre polos magnéticos iguais?
+    \item Para que serve uma bússola?
+    \item O que surge ao redor de um fio ou de uma bobina quando passa corrente elétrica por eles?
+    \item Cite um aparelho cotidiano que use eletricidade e magnetismo.
+    \item O que é indução eletromagnética e o que precisa variar para surgir tensão (e corrente, em circuito fechado) em uma bobina?
+    \item Por que a energia elétrica gerada em usinas é transmitida em alta tensão por longas distâncias, e por que transformadores não funcionam de modo contínuo com corrente contínua constante?
+\end{enumerate}
+\noindent\hyperref[gab:c23:b01]{Conferir o gabarito destas atividades.}
+
+
+\subsection*{Questões no estilo do ENEM}
+
+Estas questões seguem o formato do ENEM: um texto de contexto, às vezes com tabela, e cinco alternativas. Leia o texto inteiro antes das alternativas e anote as grandezas e as unidades que aparecem. As alternativas erradas foram escritas a partir de erros comuns, e o gabarito comenta esses erros.
+
+\phantomsection\label{atv:c23:b02}
+\begin{enumerate}
+    \item Uma bússola é usada em uma trilha. O polo norte da agulha aponta, aproximadamente, para o norte geográfico. Isso acontece porque
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) ali existe um polo norte magnético, que atrai o polo norte da agulha. \\
+            b) a agulha é feita de um material que aponta para o norte mesmo sem campo magnético. \\
+            c) perto do polo norte geográfico existe um polo sul magnético, que atrai o polo norte da agulha. \\
+            d) o campo elétrico da Terra empurra as cargas da agulha para o norte. \\
+            e) a rotação da Terra arrasta a agulha até a direção norte-sul.
+        \end{tabular}
+    \end{center}
+    \item Em uma usina hidrelétrica, a água que desce do reservatório gira uma turbina presa ao eixo de um gerador. No gerador, ímãs e bobinas de fio de cobre giram uns em relação aos outros. A corrente elétrica é produzida porque
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) o atrito da água eletriza as pás da turbina, que repassam cargas aos fios. \\
+            b) a água do rio já contém corrente elétrica, que é apenas coletada pela turbina. \\
+            c) a pressão da água no fundo do reservatório cria cargas positivas na turbina. \\
+            d) o movimento relativo entre as bobinas e o campo magnético dos ímãs produz corrente nas bobinas. \\
+            e) o campo magnético da Terra fica mais intenso perto de grandes massas de água.
+        \end{tabular}
+    \end{center}
+    \item Em ferros-velhos, guindastes levantam sucata de ferro com um grande disco preso a um cabo. Dentro do disco há uma bobina, um fio enrolado em muitas voltas em torno de um núcleo de ferro. Quando o operador liga a corrente na bobina, a sucata gruda no disco; quando desliga, ela cai. Isso acontece porque
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+            a) o disco é um ímã permanente, que perde o magnetismo quando o cabo balança. \\
+            b) a corrente eletriza a sucata por atrito, e cargas opostas se atraem. \\
+            c) a sucata fica aterrada e recebe elétrons do disco. \\
+            d) o disco aumenta a gravidade local enquanto a corrente circula. \\
+            e) a corrente na bobina produz um campo magnético que atrai o ferro; sem corrente, esse efeito diminui ou desaparece.
+        \end{tabular}
+    \end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c23:b02]{Conferir o gabarito destas atividades.}
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item ímãs têm polos norte e sul inseparáveis; polos iguais se repelem e opostos se atraem; materiais ferromagnéticos (ferro, níquel, cobalto) são fortemente atraídos;
+    \item campo magnético indica região de ação de forças magnéticas; a Terra possui campo magnético e orienta bússolas;
+    \item correntes elétricas produzem campo magnético (eletroímãs e motores);
+    \item na indução eletromagnética, a variação do fluxo magnético através de uma bobina induz tensão (e corrente em circuito fechado), princípio de geradores e transformadores;
+    \item transformadores operam com corrente variável (como a corrente alternada da rede) e permitem transmitir energia em alta tensão com menor corrente e menores perdas por efeito Joule ($Ri^2$).
+\end{itemize}
+
+\section*{Resumo da parte}
+
+Fenômenos elétricos envolvem cargas, campos, tensão, corrente, resistência e circuitos. Fenômenos magnéticos envolvem ímãs, campos magnéticos e correntes elétricas. A relação entre eletricidade e magnetismo sustenta grande parte da tecnologia atual: motores, geração de energia, comunicação, sensores e aparelhos domésticos.

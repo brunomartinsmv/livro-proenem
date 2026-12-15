@@ -1,0 +1,49 @@
+\DocumentMetadata{
+    lang=pt-BR,
+    pdfversion=2.0,
+    tagging=on,
+    tagging-setup={math/setup={mathml-SE,mathml-AF}}
+}
+\documentclass[12pt,oneside,a4paper]{book}
+\usepackage[brazil]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{unicode-math}
+\usepackage{microtype,indentfirst,graphicx,xcolor}
+\usepackage[a4paper,left=3cm,right=2cm,top=3cm,bottom=2cm]{geometry}
+\usepackage{array,tabularx,booktabs,siunitx}
+\usepackage{hyperref,bookmark}
+\usepackage{latex-lab-testphase-tikz}
+% Mantém as tabelas na sequência do texto, em vez de agrupá-las ao fim.
+% TeX Live 2026: latex-lab-testphase-float 2026-09-09 v0.81p.
+% A variável é interna; rever esta linha quando houver opção pública equivalente.
+\ExplSyntaxOn
+\bool_gset_false:N \g__tag_float_sect_bool
+\ExplSyntaxOff
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\input{figuras/estilo}
+\input{acessibilidade}
+\hypersetup{
+    hidelinks,
+    pdftitle={Física Básica: versão com marcação estrutural},
+    pdfauthor={Bruno Martins Mendes Vieira; Gustavo Costa Queiroz; Hilton Elpídio Pereira Cardoso},
+    pdfsubject={Apostila de Física preparatória para o ENEM},
+    pdfkeywords={Física, ENEM, PRO-ENEM, apostila, ensino médio}
+}
+\setcounter{tocdepth}{1}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+    {-3.5ex \@plus -1ex \@minus -.2ex}%
+    {2.3ex \@plus .2ex}%
+    {\normalfont\Large\bfseries\raggedright}}
+\makeatother
+\pagestyle{plain}
+\allowdisplaybreaks
+\title{Física Básica}
+\author{Bruno Martins Mendes Vieira\\Gustavo Costa Queiroz\\Hilton Elpídio Pereira Cardoso}
+\date{2026}
+\InputIfFileExists{versao.tex}{}{}
+\providecommand{\versaolivro}{em desenvolvimento}
+\begin{document}
+\input{conteudo}
+\end{document}

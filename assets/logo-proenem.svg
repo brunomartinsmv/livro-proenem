@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Logo PRÓ-ENEM UFMT">
+  <defs>
+    <!-- Fundo azul-marinho profundo com brilho radial suave -->
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#0E2442" />
+      <stop offset="55%" stop-color="#071832" />
+      <stop offset="100%" stop-color="#041126" />
+    </radialGradient>
+
+    <!-- Gradientes da letra P (azul oceano vibrante) -->
+    <linearGradient id="pStemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#03A5E8" />
+      <stop offset="50%" stop-color="#0D8BE2" />
+      <stop offset="100%" stop-color="#196EEB" />
+    </linearGradient>
+
+    <linearGradient id="pBowlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04A9EC" />
+      <stop offset="52%" stop-color="#157EE6" />
+      <stop offset="100%" stop-color="#2262EB" />
+    </linearGradient>
+
+    <!-- Sombra suave da dobra superior esquerda do P -->
+    <linearGradient id="pTopFoldShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#03295E" stop-opacity="0.62" />
+      <stop offset="45%" stop-color="#063F86" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0D8BE2" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Sombra do E passando sobre a barra inferior do P -->
+    <linearGradient id="eOverPShadow" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#021B42" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#021B42" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Gradientes da letra E (verde-água / menta vibrante) -->
+    <linearGradient id="eStemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#64F0C2" />
+      <stop offset="55%" stop-color="#48DFB8" />
+      <stop offset="100%" stop-color="#2EC9B0" />
+    </linearGradient>
+
+    <linearGradient id="eTopBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5EECC0" />
+      <stop offset="100%" stop-color="#68F2C4" />
+    </linearGradient>
+
+    <linearGradient id="eMidBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#46DBB6" />
+      <stop offset="100%" stop-color="#5CEDC0" />
+    </linearGradient>
+
+    <linearGradient id="eBotBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#26B9A6" />
+      <stop offset="45%" stop-color="#37D4B7" />
+      <stop offset="100%" stop-color="#4AE2BC" />
+    </linearGradient>
+
+    <!-- Sombra suave da dobra inferior esquerda do E -->
+    <linearGradient id="eBotFoldShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B5D58" stop-opacity="0.58" />
+      <stop offset="55%" stop-color="#0B5D58" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B5D58" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Sombra curva do P passando sobre a barra superior do E -->
+    <linearGradient id="pOverEShadowLeft" x1="100%" y1="30%" x2="0%" y2="70%">
+      <stop offset="0%" stop-color="#074B4C" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#074B4C" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pOverEShadowRight" x1="0%" y1="30%" x2="100%" y2="70%">
+      <stop offset="0%" stop-color="#074B4C" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#074B4C" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Recorte da barra superior do E para sombras no cruzamento -->
+    <clipPath id="eTopBarClip">
+      <rect x="454" y="313" width="239" height="63" />
+    </clipPath>
+
+    <!-- Recorte da barra inferior do P para sombra do E -->
+    <clipPath id="pLowerBarClip">
+      <path d="M 394,382 L 497,382 A 59,59 0 0 0 556,323 L 620,323 A 123,123 0 0 1 497,446 L 394,446 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1024" height="1024" fill="url(#bgGlow)" />
+
+  <!-- ========================================================= -->
+  <!-- MONOGRAMA P + E ENTRELAÇADO (centralizado em x=512)       -->
+  <!-- ========================================================= -->
+  <g id="monogram">
+    <!-- 1. Haste vertical do P (atrás da dobra superior) -->
+    <path d="M 330,232 C 330,210 344,200 364,200 L 394,200 L 394,538 L 330,538 Z" fill="url(#pStemGrad)" />
+
+    <!-- 2. Barra inferior do P (passa ATRÁS da haste vertical do E) -->
+    <path d="M 394,382 L 497,382 A 59,59 0 0 0 556,323 L 620,323 A 123,123 0 0 1 497,446 L 394,446 Z" fill="url(#pBowlGrad)" />
+
+    <!-- Sombra lançada pela haste do E sobre a barra inferior do P -->
+    <g clip-path="url(#pLowerBarClip)">
+      <rect x="424" y="382" width="32" height="64" fill="url(#eOverPShadow)" />
+    </g>
+
+    <!-- 3. Barra superior do E (passa ATRÁS da curva superior direita do P) -->
+    <rect x="454" y="313" width="239" height="63" fill="url(#eTopBarGrad)" />
+
+    <!-- Sombras curvas lançadas pelo arco do P sobre a barra superior do E -->
+    <g clip-path="url(#eTopBarClip)">
+      <!-- Sombra à esquerda da borda interna do P -->
+      <path d="M 556,305 A 59,59 0 0 1 515,380 L 490,380 A 82,82 0 0 0 534,305 Z" fill="url(#pOverEShadowLeft)" />
+      <!-- Sombra à direita da borda externa do P, seguindo exatamente o raio 123 -->
+      <path d="M 616,305 A 123,123 0 0 1 595,386 L 628,386 A 148,148 0 0 0 644,305 Z" fill="url(#pOverEShadowRight)" />
+    </g>
+
+    <!-- 4. Barra central do E -->
+    <rect x="518" y="441" width="156" height="62" fill="url(#eMidBarGrad)" />
+
+    <!-- 5. Barra inferior do E (com dobra atrás da haste vertical do E) -->
+    <path d="M 484,568 L 693,568 L 693,630 L 484,630 Z" fill="url(#eBotBarGrad)" />
+    <!-- Sombra da dobra na barra inferior do E -->
+    <rect x="518" y="568" width="54" height="62" fill="url(#eBotFoldShadow)" />
+
+    <!-- 6. Haste vertical do E (passa À FRENTE da barra inferior do P e arredonda na base) -->
+    <path d="M 454,313 L 518,313 L 518,596 C 518,616 528,630 548,630 L 484,630 C 464,630 454,616 454,596 Z" fill="url(#eStemGrad)" />
+
+    <!-- 7. Parte superior e curva direita do P (passa À FRENTE da barra superior do E) -->
+    <path d="M 330,200 L 497,200 A 123,123 0 0 1 620,323 A 123,123 0 0 1 518,444 L 518,378 A 59,59 0 0 0 556,323 A 59,59 0 0 0 497,264 L 364,264 C 344,264 330,276 330,296 Z" fill="url(#pBowlGrad)" />
+    <!-- Sombra suave da dobra superior esquerda do P sobre a haste -->
+    <path d="M 330,296 C 330,276 344,264 364,264 L 394,264 L 394,322 L 330,322 Z" fill="url(#pTopFoldShadow)" />
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- TIPOGRAFIA VETORIAL: PRÓ-ENEM (centralizada em x=512)     -->
+  <!-- ========================================================= -->
+  <g id="wordmark-pro-enem" fill="#F8FAFC" transform="translate(260, 676)">
+    <!-- P (x: 0..48) -->
+    <path fill-rule="evenodd" d="M 0,0 L 27,0 C 40,0 48,8 48,20 C 48,32 40,40 27,40 L 14,40 L 14,64 L 0,64 Z M 14,12.5 L 14,27.5 L 26,27.5 C 31.5,27.5 34.5,24.5 34.5,20 C 34.5,15.5 31.5,12.5 26,12.5 Z" />
+
+    <!-- R (x: 62..112) -->
+    <path fill-rule="evenodd" transform="translate(62, 0)" d="M 0,0 L 27,0 C 40,0 48,8 48,20 C 48,29.5 42.5,36.5 34,38.8 L 50,64 L 34.5,64 L 20.5,40 L 14,40 L 14,64 L 0,64 Z M 14,12.5 L 14,27.5 L 26,27.5 C 31.5,27.5 34.5,24.5 34.5,20 C 34.5,15.5 31.5,12.5 26,12.5 Z" />
+
+    <!-- Ó (x: 124..190) -->
+    <g transform="translate(124, 0)">
+      <path fill-rule="evenodd" d="M 33,-1 C 52,-1 66,13 66,32 C 66,51 52,65 33,65 C 14,65 0,51 0,32 C 0,13 14,-1 33,-1 Z M 33,12.5 C 21.5,12.5 14,20.5 14,32 C 14,43.5 21.5,51.5 33,51.5 C 44.5,51.5 52,43.5 52,32 C 52,20.5 44.5,12.5 33,12.5 Z" />
+      <!-- Acento agudo -->
+      <polygon points="28,-8 39,-8 52,-24 38,-24" />
+    </g>
+
+    <!-- Hífen - (x: 204..228) -->
+    <rect x="204" y="27" width="24" height="11.5" rx="1" />
+
+    <!-- E (x: 242..288) -->
+    <path transform="translate(242, 0)" d="M 0,0 L 46,0 L 46,12.5 L 14,12.5 L 14,25.5 L 42,25.5 L 42,38 L 14,38 L 14,51.5 L 46,51.5 L 46,64 L 0,64 Z" />
+
+    <!-- N (x: 304..358) -->
+    <polygon transform="translate(304, 0)" points="0,0 13.5,0 40.5,41 40.5,0 54,0 54,64 40.5,64 13.5,23 13.5,64 0,64" />
+
+    <!-- E (x: 374..420) -->
+    <path transform="translate(374, 0)" d="M 0,0 L 46,0 L 46,12.5 L 14,12.5 L 14,25.5 L 42,25.5 L 42,38 L 14,38 L 14,51.5 L 46,51.5 L 46,64 L 0,64 Z" />
+
+    <!-- M (x: 436..504) -->
+    <polygon transform="translate(436, 0)" points="0,0 14,0 34,33 54,0 68,0 68,64 54.5,64 54.5,24 37.5,50 30.5,50 13.5,24 13.5,64 0,64" />
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- SUBTÍTULO VETORIAL: UFMT (centralizado em x=512)          -->
+  <!-- ========================================================= -->
+  <g id="wordmark-ufmt" fill="#47DCBC" transform="translate(391.5, 774)">
+    <!-- U (x: 0..38) -->
+    <path d="M 0,0 L 8.5,0 L 8.5,27 C 8.5,33.5 12.8,37.8 19,37.8 C 25.2,37.8 29.5,33.5 29.5,27 L 29.5,0 L 38,0 L 38,27.5 C 38,38.5 30.2,46.5 19,46.5 C 7.8,46.5 0,38.5 0,27.5 Z" />
+
+    <!-- F (x: 70..101) -->
+    <path transform="translate(70, 0)" d="M 0,0 L 31,0 L 31,8.2 L 8.5,8.2 L 8.5,19.2 L 27.5,19.2 L 27.5,27.2 L 8.5,27.2 L 8.5,46 L 0,46 Z" />
+
+    <!-- M (x: 131..177) -->
+    <polygon transform="translate(131, 0)" points="0,0 9,0 23,25 37,0 46,0 46,46 37.5,46 37.5,16.5 25.5,37 20.5,37 8.5,16.5 8.5,46 0,46" />
+
+    <!-- T (x: 207..241) -->
+    <path transform="translate(207, 0)" d="M 0,0 L 34,0 L 34,8.2 L 21.25,8.2 L 21.25,46 L 12.75,46 L 12.75,8.2 L 0,8.2 Z" />
+  </g>
+</svg>

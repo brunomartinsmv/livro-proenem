@@ -1,0 +1,89 @@
+% Permite compilar tanto da raiz do repo quanto de src/.
+\makeatletter
+\def\input@path{{classes/}{src/classes/}{src/}}
+\makeatother
+\documentclass[12pt,openright,	oneside,a4paper,brazil]{abntex2UFMT}
+\usepackage{lmodern}			% Usa a fonte Latin Modern
+\usepackage[T1]{fontenc}		% Selecao de codigos de fonte.
+\usepackage[utf8]{inputenc}		% Codificacao do documento (conversão automática dos acentos)
+\usepackage{indentfirst}		% Indenta o primeiro parágrafo de cada seção.
+\usepackage{color}				% Controle das cores
+\usepackage{graphicx}			% Inclusão de gráficos
+\usepackage{microtype} 			% para melhorias de justificação
+\usepackage[
+  a4paper,
+  left=3cm,
+  right=2cm,
+  top=3cm,
+  bottom=2cm,
+  headheight=14.5pt
+]{geometry}  % margens ABNT: superior/esquerda 3 cm; inferior/direita 2 cm
+\usepackage[brazilian,hyperpageref]{backref}	 % Paginas com as citações na bibl
+\usepackage[alf,abnt-emphasize = bf]{abntex2cite}	% Citações padrão ABNT %colocar 'num' no lugar de 'alf' para ter referencias numericas
+\usepackage{fancyhdr,amsmath,amssymb,amsthm,dcolumn,wrapfig,blindtext}
+\usepackage{calc,siunitx,booktabs,pifont,bigstrut,multirow,array}
+\usepackage{tabularx,svg,graphicx,epstopdf,ragged2e,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\input{figuras/estilo}
+\input{acessibilidade}
+
+% Links do PDF sem bordas coloridas e metadados do documento.
+\hypersetup{
+    hidelinks,
+    pdftitle={Física Básica: apostila de apoio ao PRO-ENEM},
+    pdfauthor={Bruno Martins Mendes Vieira; Gustavo Costa Queiroz; Hilton Elpídio Pereira Cardoso},
+    pdfsubject={Apostila de Física preparatória para o ENEM},
+    pdfkeywords={Física, ENEM, PRO-ENEM, apostila, ensino médio}
+}
+
+% Ajustes visuais em padrão ABNT: corpo 12 pt e títulos sem escala ampliada.
+\renewcommand{\ABNTEXchapterfontsize}{\bfseries\normalsize}
+\renewcommand{\ABNTEXpartfontsize}{\bfseries\normalsize}
+\renewcommand{\ABNTEXsectionfontsize}{\bfseries\normalsize}
+\renewcommand{\ABNTEXsubsectionfontsize}{\itshape\normalsize}
+\chapterstyle{abnt}
+
+% Sumário mais compacto, mantendo hierarquia por fonte e peso.
+\settocdepth{section}
+\setcounter{tocdepth}{1}
+\setpnumwidth{2em}
+\setlength{\cftbeforepartskip}{0.35em}
+\setlength{\cftbeforechapterskip}{0.15em}
+\renewcommand{\cftpartfont}{\bfseries\normalsize}
+\renewcommand{\cftpartpagefont}{\bfseries\normalsize}
+\renewcommand{\cftchapterfont}{\bfseries\normalsize}
+\renewcommand{\cftchapterpagefont}{\bfseries\normalsize}
+\renewcommand{\cftsectionfont}{\normalsize}
+\renewcommand{\cftsectionpagefont}{\normalsize}
+\renewcommand{\cftsubsectionfont}{\small}
+\renewcommand{\cftsubsectionpagefont}{\small}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyheadoffset{0cm}
+\renewcommand{\headrulewidth}{0pt}  %tira a linha do cabeçalho
+\renewcommand{\footrulewidth}{0pt}  %tira a linha do rodapé
+\fancyhead[R]{\thepage}
+\fancypagestyle{plain}{
+  \fancyhf{}
+   \fancyhead[R]{\thepage}
+}   %isso tudo faz a numeração páginas ficarem na parte superior esquerda do documento
+
+
+
+
+%\numberwithin{table}{section}
+%\numberwithin{equation}{subsection} %isso faz as equações aparecerem com a referência do respectivo capítulo
+\allowdisplaybreaks %serve para permitir quebras de páginas enquanto estiver em um laço de alinhamento escrevendo u
+
+\title{Física Básica}
+\author{Bruno Martins Mendes Vieira\\Gustavo Costa Queiroz\\Hilton Elpídio Pereira Cardoso}
+\date{2026}
+
+\InputIfFileExists{versao.tex}{}{}
+\providecommand{\versaolivro}{em desenvolvimento}
+
+\begin{document}
+
+
+\input{conteudo}
+\end{document}

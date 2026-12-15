@@ -1,0 +1,39 @@
+# Arquivos do sistema e ambiente local
+.DS_Store
+.env
+.env.*
+*.bak
+*.bak.*
+
+# Ambiente Python
+__pycache__/
+.venv/
+
+# Saidas de compilacao LaTeX
+build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# PDFs gerados localmente
+*.pdf
+
+# Registros de trabalho mantidos fora do repositório
+/conversas-t3/
+/reports/relatorio_bolsa_2026-09-25_a_2026-10-25/

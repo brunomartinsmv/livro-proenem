@@ -1,0 +1,1031 @@
+\part{Ferramentas Básicas da Física}
+
+\chapter{Grandezas físicas, unidades e notação científica}
+\label{cap:c01}
+
+\section{Por que precisamos medir?}
+
+A Física estuda fenômenos da natureza: movimentos, forças, calor, luz, eletricidade, som e muitos outros. Para estudar esses fenômenos, não basta dizer que algo é ``grande'', ``rápido'', ``quente'' ou ``pesado''. Precisamos medir.
+
+Medir significa comparar uma grandeza com uma unidade escolhida como padrão. Quando dizemos que uma mesa tem $2$ metros de comprimento, estamos comparando o comprimento da mesa com o metro. Quando dizemos que uma aula dura $50$ minutos, estamos comparando a duração da aula com o minuto.
+
+Por isso, toda medida física precisa de duas partes:
+
+\begin{itemize}
+    \item um \textbf{número}, para indicar quantas vezes a unidade foi usada;
+    \item uma \textbf{unidade}, para indicar qual padrão de comparação foi escolhido.
+\end{itemize}
+
+Escrever apenas ``a distância é 10'' não é suficiente. Pode ser $10$ metros, $10$ quilômetros ou $10$ centímetros. Cada unidade muda completamente o significado da informação.
+
+\section{Sistema Internacional de Unidades}
+
+O \textbf{Sistema Internacional de Unidades}, também chamado de SI, foi criado para padronizar as medidas usadas na ciência, na indústria, na escola e no cotidiano. Essa padronização evita confusão.
+
+Imagine que uma pessoa informe a distância de uma viagem em quilômetros, outra em metros e outra em milhas. Todas podem estar falando do mesmo fenômeno, mas a comparação fica difícil se as unidades não forem organizadas.
+
+No ENEM e em muitos exercícios de Física, é comum usar as unidades do SI. Por isso, antes de substituir valores em fórmulas, é importante verificar se as unidades estão coerentes.
+
+\subsection{Unidades mais usadas}
+
+As unidades abaixo aparecem com frequência ao longo da apostila:
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Grandeza} & \textbf{Unidade no SI} & \textbf{Símbolo} \\ \hline
+Comprimento       & metro                         & $\mathrm{m}$              \\ \hline
+Tempo             & segundo                       & $\mathrm{s}$              \\ \hline
+Massa             & quilograma                    & $\mathrm{kg}$             \\ \hline
+Velocidade        & metro por segundo             & $\mathrm{m}/\mathrm{s}$            \\ \hline
+Aceleração        & metro por segundo ao quadrado & $\mathrm{m}/\mathrm{s}^2$          \\ \hline
+Força             & newton                        & $\mathrm{N}$              \\ \hline
+Energia           & joule                         & $\mathrm{J}$              \\ \hline
+Potência          & watt                          & $\mathrm{W}$              \\ \hline
+\end{tabular}
+\end{center}
+
+\subsection{Conversões simples}
+
+Muitos erros em Física aparecem quando misturamos unidades sem perceber. Por exemplo, se a velocidade está em $\mathrm{m}/\mathrm{s}$ (metros por segundo), o tempo deve estar em segundos e a distância deve estar em metros.
+
+Algumas conversões aparecem com muita frequência:
+
+\begin{itemize}
+    \item $1\,\mathrm{km} = 1000\,\mathrm{m}$;
+    \item $1\,\mathrm{m} = 100\,\mathrm{cm}$;
+    \item $1\,\mathrm{h} = 60\,\mathrm{min}$;
+    \item $1\,\mathrm{min} = 60\,\mathrm{s}$;
+    \item $1\,\mathrm{h} = 3600\,\mathrm{s}$.
+\end{itemize}
+
+Para transformar quilômetros em metros, multiplicamos por 1000:
+
+\begin{equation}
+    3\,\mathrm{km} = 3 \cdot 1000\,\mathrm{m} = 3000\,\mathrm{m}
+\end{equation}
+
+Para transformar horas em segundos, multiplicamos por 3600:
+
+\begin{equation}
+    2\,\mathrm{h} = 2 \cdot 3600\,\mathrm{s} = 7200\,\mathrm{s}
+\end{equation}
+
+\subsection*{Cuidado com o tempo escrito com vírgula}
+
+O relógio conta em grupos de $60$: uma hora tem $60$ minutos e um minuto tem $60$ segundos. Já a vírgula de um número decimal conta em grupos de $10$. Por isso, $1{,}5\,\mathrm{h}$ \textbf{não} é $1$ hora e $5$ minutos, nem $1$ hora e $50$ minutos. O $0{,}5$ significa metade de uma hora:
+
+\begin{equation}
+    1{,}5\,\mathrm{h} = 1{,}5 \cdot 60\,\mathrm{min} = 90\,\mathrm{min} = 1\,\mathrm{h}\ 30\,\mathrm{min}
+\end{equation}
+
+Do mesmo modo, $3{,}5\,\mathrm{min} = 3{,}5 \cdot 60\,\mathrm{s} = 210\,\mathrm{s}$, ou seja, $3$ minutos e $30$ segundos. Quando o tempo aparecer com vírgula, multiplique o número inteiro pelo fator de conversão; não leia os algarismos depois da vírgula como minutos ou segundos.
+
+\subsection{A conversão entre km/h e m/s}
+
+Uma conversão muito comum é entre $\mathrm{km}/\mathrm{h}$ e $\mathrm{m}/\mathrm{s}$.
+
+Como:
+
+\begin{equation}
+    1\,\mathrm{km} = 1000\,\mathrm{m}
+\end{equation}
+
+e:
+
+\begin{equation}
+    1\,\mathrm{h} = 3600\,\mathrm{s}
+\end{equation}
+
+então:
+
+\begin{equation}
+    1\,\mathrm{km}/\mathrm{h} = \frac{1000\,\mathrm{m}}{3600\,\mathrm{s}} = \frac{1}{3{,}6}\,\mathrm{m}/\mathrm{s}
+\end{equation}
+
+Assim:
+
+\begin{itemize}
+    \item para transformar de $\mathrm{km}/\mathrm{h}$ para $\mathrm{m}/\mathrm{s}$, o valor diminui, então dividimos por $3{,}6$;
+    \item para transformar de $\mathrm{m}/\mathrm{s}$ para $\mathrm{km}/\mathrm{h}$, o valor aumenta, então multiplicamos por $3{,}6$.
+\end{itemize}
+
+Por exemplo:
+
+\begin{equation}
+    72\,\mathrm{km}/\mathrm{h} = \frac{72}{3{,}6}\,\mathrm{m}/\mathrm{s} = 20\,\mathrm{m}/\mathrm{s}
+\end{equation}
+
+Também:
+
+\begin{equation}
+    15\,\mathrm{m}/\mathrm{s} = 15 \cdot 3{,}6\,\mathrm{km}/\mathrm{h} = 54\,\mathrm{km}/\mathrm{h}
+\end{equation}
+
+\section{Prefixos do SI}
+
+Além das unidades, usamos prefixos para escrever medidas muito grandes ou muito pequenas de modo mais simples. Em vez de escrever $1000\,\mathrm{m}$, podemos escrever $1\,\mathrm{km}$. Em vez de escrever $0{,}01\,\mathrm{m}$, podemos escrever $1\,\mathrm{cm}$.
+
+Os prefixos funcionam como atalhos: cada um representa um multiplicador. Na tabela, $10^{9}$ significa um $1$ seguido de nove zeros, e $10^{-3}$ significa $1$ dividido por $1000$. A seção de notação científica, mais adiante, explica essas potências passo a passo.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|l|}
+\hline
+\textbf{Prefixo} & \textbf{Símbolo} & \textbf{Multiplicador} & \textbf{Onde aparece no seu dia a dia?} \\ \hline
+giga & $\mathrm{G}$ & $10^{9}$ (bilhão) & Franquia de celular de $15\,\mathrm{GB}$ \\ \hline
+mega & $\mathrm{M}$ & $10^{6}$ (milhão) & Internet de $300\,\mathrm{Mbps}$ \\ \hline
+quilo & $\mathrm{k}$ & $10^{3}$ (milhar) & Viagem de $120\,\mathrm{km}$ \\ \hline
+centi & $\mathrm{c}$ & $10^{-2}$ (centésimo) & Régua escolar de $30\,\mathrm{cm}$ \\ \hline
+mili & $\mathrm{m}$ & $10^{-3}$ (milésimo) & Remédio de $500\,\mathrm{mg}$ \\ \hline
+micro & $\mu$ & $10^{-6}$ (milionésimo) & Células e bactérias ($\mu\mathrm{m}$) \\ \hline
+\end{tabular}
+\end{center}
+
+Cuidado com maiúsculas e minúsculas: $\mathrm{M}$ (mega) vale um milhão, mas $\mathrm{m}$ (mili) vale um milésimo. A mesma letra $\mathrm{m}$ também é o símbolo do metro; o lugar em que ela aparece mostra qual é o caso. Em $\mathrm{mm}$, a primeira letra é o prefixo mili e a segunda é o metro.
+
+\textbf{Como aplicar isso na prática?}
+
+De forma simplificada, toda vez que você encontrar uma letra de prefixo em uma unidade de medida, basta substituí-la pelo seu multiplicador, ou seja, pela potência de 10 correspondente. Veja:
+\begin{itemize}
+    \item A distância é $10\,\mathrm{km}$ (quilômetros): Substituindo o prefixo ``quilo'' por $10^3$, que vale $1000$, temos $10 \cdot 10^3\,\mathrm{m} = 10 \cdot 1000\,\mathrm{m} = 10\,000\,\mathrm{m}$.
+    \item O tempo de resposta (``ping'') do seu jogo online é de $50\,\mathrm{ms}$ (milissegundos): Substituindo o prefixo ``mili'' por $10^{-3}$, temos $50 \cdot 10^{-3}\,\mathrm{s}$. Multiplicar por $10^{-3}$ é o mesmo que dividir por $1000$: $50 \div 1000 = 0{,}05$. Logo, $50\,\mathrm{ms} = 0{,}05\,\mathrm{s}$.
+    \item A espessura de um fio de cabelo é de $70\,\mu\mathrm{m}$ (micrômetros): Substituindo o prefixo ``micro'' por $10^{-6}$, temos $70 \cdot 10^{-6}\,\mathrm{m}$, ou seja, $70$ dividido por um milhão: $0{,}00007\,\mathrm{m}$.
+\end{itemize}
+
+Por enquanto, basta trocar o prefixo pelo número e fazer a conta comum. Na seção de notação científica, veremos um atalho para escrever resultados como $10\,000\,\mathrm{m}$ na forma $10^4\,\mathrm{m}$.
+
+%Assim, $1\,\mathrm{km}$ significa $1$ quilômetro, ou seja, $1000\,\mathrm{m}$. Já $1\,\mathrm{mm}$ significa $1$ milímetro, ou seja, $0{,}001\,\mathrm{m}$.
+
+%Essa ideia aparece em várias situações: a distância entre cidades costuma ser dada em quilômetros, a espessura de objetos pequenos pode aparecer em milímetros e intervalos de tempo muito curtos podem aparecer em milissegundos.
+
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c01:b01}
+\begin{enumerate}
+    \item Transforme $5\,\mathrm{km}$ em metros.
+    \item Transforme $8\,\mathrm{mm}$ em metros.
+    \item Transforme $12\,\mathrm{m}/\mathrm{s}$ em $\mathrm{km}/\mathrm{h}$.
+    \item Uma gravação de uma atividade dura $2{,}40\,\mathrm{min}$. Qual é essa duração em segundos?
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $144\,\mathrm{s}$; & b) $24\,\mathrm{s}$; & c) $124\,\mathrm{s}$; & d) $160\,\mathrm{s}$; & e) $240\,\mathrm{s}$.
+        \end{tabular}
+    \end{center}
+    \item (PUC-Rio, vestibular 2002, questão 13, adaptado) Você está viajando a uma velocidade de $1\,\mathrm{km}/\mathrm{min}$. Sua velocidade em $\mathrm{km}/\mathrm{h}$ é:
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $3600\,\mathrm{km}/\mathrm{h}$; & b) $\tfrac{1}{60}\,\mathrm{km}/\mathrm{h}$; & c) $3{,}6\,\mathrm{km}/\mathrm{h}$; & d) $60\,\mathrm{km}/\mathrm{h}$; & e) $\tfrac{1}{3600}\,\mathrm{km}/\mathrm{h}$.
+        \end{tabular}
+    \end{center}
+    %\item Explique por que não devemos misturar metros, quilômetros, segundos e horas sem fazer conversões.
+    \item Como seria a sua vida sem o uso de unidades e medidas? Pense em situações do cotidiano, como cozinhar, viajar, comprar roupas ou medir a temperatura.
+\end{enumerate}
+\noindent\hyperref[gab:c01:b01]{Conferir o gabarito destas atividades.}
+
+
+\section{Grandezas físicas}
+
+Chamamos de \textbf{grandeza física} tudo aquilo que pode ser medido ou calculado em um fenômeno.
+
+São exemplos de grandezas físicas:
+
+\begin{center}
+\tabelaapresentacao
+\begin{tabular}{@{}p{0.45\linewidth}@{}p{0.45\linewidth}@{}}
+\textbullet\ comprimento; & \textbullet\ aceleração;\\
+\textbullet\ massa; & \textbullet\ força;\\
+\textbullet\ tempo; & \textbullet\ temperatura;\\
+\textbullet\ velocidade; & \textbullet\ energia.
+\end{tabular}
+\end{center}
+
+%Algumas grandezas são medidas diretamente, como o comprimento de uma sala usando uma trena. Outras são calculadas a partir de medidas, como a velocidade média de um ônibus, que depende do deslocamento e do tempo gasto.
+
+Algumas dessas grandezas são escolhidas como \textbf{fundamentais}: elas formam a base do sistema de unidades, e suas unidades não são definidas a partir de outras. As demais são chamadas de \textbf{derivadas}, porque são definidas pela combinação das fundamentais. Por exemplo, a altura de uma pessoa é um comprimento, medido em metros, que é uma unidade fundamental. Já a velocidade média de um ônibus urbano combina dois resultados: o deslocamento e o tempo gasto. Por isso, sua unidade é formada por outras duas: metro dividido por segundo.
+
+\subsection{Grandezas fundamentais e derivadas}
+
+%No SI, algumas grandezas são consideradas \textbf{fundamentais}. Elas servem como base para várias outras. Neste início da apostila, as mais importantes são:
+
+Neste primeiro momento, as grandezas fundamentais mais importantes são:
+
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Grandeza} & \textbf{Unidade} & \textbf{Símbolo} \\ \hline
+Comprimento & metro & $\mathrm{m}$ \\ \hline
+Massa & quilograma & $\mathrm{kg}$ \\ \hline
+Tempo & segundo & $\mathrm{s}$ \\ \hline
+Temperatura & kelvin & $\mathrm{K}$ \\ \hline
+\end{tabular}
+\end{center}
+
+No decorrer da apostila, outras grandezas fundamentais vão aparecer, mas, por enquanto, ficamos só com as quatro apresentadas acima.
+
+%As \textbf{grandezas derivadas} são formadas a partir de grandezas fundamentais. A velocidade, por exemplo, relaciona comprimento e tempo:
+
+As \textbf{grandezas derivadas} são formadas a partir das grandezas fundamentais. Tomando a velocidade média como exemplo: para calculá-la, medimos o deslocamento (comprimento) e o tempo gasto, e combinamos essas grandezas na fórmula:
+
+\begin{equation}
+    v = \frac{\Delta s}{\Delta t}
+\end{equation}
+
+Onde:
+
+\begin{itemize}
+    \item $v$ é a velocidade média;
+    \item $\Delta s$ é o deslocamento, que tem unidade de comprimento (metros);
+    \item $\Delta t$ é o tempo gasto, que tem unidade de tempo (segundos).
+\end{itemize}
+
+O símbolo $\Delta$ é a letra grega delta maiúscula. Em Física, ele indica \textbf{variação}: valor final menos valor inicial. Assim, $\Delta t$ se lê ``delta t'' e significa quanto o tempo variou. Se um cronômetro marcava $10\,\mathrm{s}$ no início e $25\,\mathrm{s}$ no fim, $\Delta t = 25 - 10 = 15\,\mathrm{s}$.
+
+Se o deslocamento é medido em metros e o tempo em segundos, a unidade da velocidade é:
+
+\begin{equation}
+    \frac{\mathrm{m}}{\mathrm{s}}
+\end{equation}
+
+Por isso, dizemos que metro por segundo é uma unidade derivada.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c01:b02}
+\begin{enumerate}
+    \item Explique por que a frase ``a distância é 20'' está incompleta.
+    \item Dê três exemplos de grandezas físicas presentes em uma partida de futebol.
+    \item Classifique as grandezas comprimento, massa, tempo e velocidade em fundamentais ou derivadas.
+    \item Um carro percorre $120\,\mathrm{m}$ em $10\,\mathrm{s}$. Qual é a unidade usada para expressar sua velocidade média no Sistema Internacional?
+\end{enumerate}
+\noindent\hyperref[gab:c01:b02]{Conferir o gabarito destas atividades.}
+
+
+\section{Notação científica}
+
+\subsection*{Ideia central}
+
+A notação científica organiza números muito grandes ou muito pequenos na forma $a \cdot 10^n$, com $1 \leq a < 10$. Ela facilita leitura, comparação e cálculo em Física.
+
+Em Física, muitas vezes lidamos com números muito grandes ou muito pequenos. A distância média entre a Terra e o Sol é cerca de $150000000000\,\mathrm{m}$. Já o diâmetro de algumas partículas pode ser muito menor que $0{,}000001\,\mathrm{m}$.
+
+Escrever números assim pode ser trabalhoso e aumentar a chance de erro. Para resolver isso, usamos a \textbf{notação científica}.
+
+Na notação científica, escrevemos um número como:
+
+\begin{equation}
+    a \cdot 10^n
+\end{equation}
+
+em que $a$ é um número maior ou igual a 1 e menor que 10, e $n$ é um número inteiro. O ponto no meio da linha ($\cdot$) indica multiplicação, assim como o sinal $\times$. Os dois aparecem em livros e provas.
+
+O número $n$, escrito no alto, é o \textbf{expoente}. Com expoente positivo, ele diz quantas vezes multiplicamos o $10$ por ele mesmo:
+
+\begin{equation}
+    10^1 = 10, \qquad 10^2 = 10 \cdot 10 = 100, \qquad 10^3 = 10 \cdot 10 \cdot 10 = 1000
+\end{equation}
+
+Repare que o expoente coincide com a quantidade de zeros depois do $1$. Por convenção, $10^0 = 1$. Com expoente negativo, dividimos: $10^{-1} = 1/10 = 0{,}1$ e $10^{-2} = 1/100 = 0{,}01$.
+
+\subsection{Números grandes}
+
+Para números grandes, usamos potências de 10 com expoente positivo.
+
+Por exemplo:
+
+\begin{equation}
+    3000 = 3 \cdot 10^3
+\end{equation}
+
+Isso acontece porque:
+
+\begin{equation}
+    10^3 = 1000
+\end{equation}
+
+Logo:
+
+\begin{equation}
+    3 \cdot 10^3 = 3 \cdot 1000 = 3000
+\end{equation}
+
+Outro exemplo:
+
+\begin{equation}
+    150000000000 = 1{,}5 \cdot 10^{11}
+\end{equation}
+
+\subsection{Números pequenos}
+
+Para números pequenos, usamos potências de 10 com expoente negativo.
+
+Por exemplo:
+
+\begin{equation}
+    0{,}004 = 4 \cdot 10^{-3}
+\end{equation}
+
+Isso acontece porque:
+
+\begin{equation}
+    10^{-3} = \frac{1}{1000} = 0{,}001
+\end{equation}
+
+Logo:
+
+\begin{equation}
+    4 \cdot 10^{-3} = 4 \cdot 0{,}001 = 0{,}004
+\end{equation}
+
+\subsection{Como deslocar a vírgula}
+
+Uma forma prática de pensar, partindo de um número comum (sem potência de 10), é acompanhar o deslocamento da vírgula:
+
+\begin{itemize}
+    \item se a vírgula anda para a esquerda, o expoente fica positivo;
+    \item se a vírgula anda para a direita, o expoente fica negativo;
+    \item o valor do expoente é o número de casas que a vírgula andou.
+\end{itemize}
+
+Se o número já vier multiplicado por uma potência de 10 e precisarmos ajustar a vírgula, andar para a esquerda aumenta o expoente e andar para a direita diminui o expoente (por exemplo, $0{,}2 \cdot 10^7 = 2 \cdot 10^6$).
+
+Veja os exemplos:
+
+\begin{align}
+    25000 &= 2{,}5 \cdot 10^4 \\
+    0{,}00072 &= 7{,}2 \cdot 10^{-4}
+\end{align}
+
+Em $25000$, a vírgula está escondida no fim do número ($25000{,}0$). Para chegar a $2{,}5$, ela anda $4$ casas para a esquerda; por isso, o expoente é $+4$. Em $0{,}00072$, a vírgula anda $4$ casas para a direita até ficar depois do $7$; por isso, o expoente é $-4$.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Dois exemplos de deslocamento da vírgula para escrever números em notação científica. Em cima, no número 25000, a vírgula parte do fim e salta 4 casas para a esquerda até ficar entre 2 e 5, resultando em 2,5 vezes 10 elevado a 4. Embaixo, no número 0,00072, a vírgula salta 4 casas para a direita até ficar entre 7 e 2, resultando em 7,2 vezes 10 elevado a menos 4.}]
+    % Painel (a): 25000 -> 2,5 x 10^4 (4 saltos para a esquerda)
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,3.35) {(a) Número grande: vírgula anda para a esquerda (expoente positivo)};
+    \foreach \x/\d in {1.0/2, 1.7/5, 2.4/0, 3.1/0, 3.8/0} {
+        \node[font=\sffamily\large\bfseries] at (\x,2.25) {\d};
+    }
+    % Posições entre algarismos: 1.35, 2.05, 2.75, 3.45, 4.15 (vírgula final escondida)
+    \node[font=\sffamily\large\bfseries,text=figGray] at (4.15,2.08) {,};
+    \node[font=\sffamily\large\bfseries,text=figBlue] at (1.35,2.08) {,};
+    % 4 arcos da direita (4.15) para a esquerda (1.35)
+    \foreach \xfrom/\xto in {4.15/3.45, 3.45/2.75, 2.75/2.05, 2.05/1.35} {
+        \draw[->,line width=0.85pt,draw=figBlue] (\xfrom,2.52) .. controls (\xfrom-0.12,2.95) and (\xto+0.12,2.95) .. (\xto,2.52);
+    }
+    \node[text=figBlue,font=\sffamily\footnotesize] at (2.75,1.55) {4 casas para a esquerda};
+    \node[anchor=west,font=\sffamily\normalsize] at (4.95,2.25) {$\longrightarrow \quad 2{,}5 \cdot 10^{+4}$};
+
+    % Painel (b): 0,00072 -> 7,2 x 10^-4 (4 saltos para a direita)
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,0.65) {(b) Número pequeno: vírgula anda para a direita (expoente negativo)};
+    \foreach \x/\d in {1.0/0, 1.7/0, 2.4/0, 3.1/0, 3.8/7, 4.5/2} {
+        \node[font=\sffamily\large\bfseries] at (\x,-0.45) {\d};
+    }
+    % Vírgula inicial em 1.35; final em 4.15 (entre 7 e 2)
+    \node[font=\sffamily\large\bfseries,text=figGray] at (1.35,-0.62) {,};
+    \node[font=\sffamily\large\bfseries,text=figRed] at (4.15,-0.62) {,};
+    % 4 arcos da esquerda (1.35) para a direita (4.15)
+    \foreach \xfrom/\xto in {1.35/2.05, 2.05/2.75, 2.75/3.45, 3.45/4.15} {
+        \draw[->,line width=0.85pt,draw=figRed] (\xfrom,-0.18) .. controls (\xfrom+0.12,0.25) and (\xto-0.12,0.25) .. (\xto,-0.18);
+    }
+    \node[text=figRed,font=\sffamily\footnotesize] at (2.75,-1.15) {4 casas para a direita};
+    \node[anchor=west,font=\sffamily\normalsize] at (5.15,-0.45) {$\longrightarrow \quad 7{,}2 \cdot 10^{-4}$};
+\end{tikzpicture}%
+}{Deslocamento da vírgula em notação científica: o número de casas percorridas define o valor do expoente, e o sentido define o sinal.}
+
+\subsection{Multiplicação e divisão com potências de 10}
+
+Muitas contas de Física multiplicam ou dividem números escritos em notação científica. Duas regras resolvem a maior parte delas:
+
+\begin{itemize}
+    \item na \textbf{multiplicação}, multiplicamos os números da frente e \textbf{somamos} os expoentes: $10^{a} \cdot 10^{b} = 10^{a+b}$;
+    \item na \textbf{divisão}, dividimos os números da frente e \textbf{subtraímos} os expoentes: $10^{a} / 10^{b} = 10^{a-b}$.
+\end{itemize}
+
+Essas regras vêm da contagem de zeros. Por exemplo, $10^{2} \cdot 10^{3} = 100 \cdot 1000 = 100\,000 = 10^{5}$: são $2+3=5$ zeros. Agora podemos voltar à distância de $10\,\mathrm{km}$ da seção de prefixos: como $10 = 10^1$, temos $10 \cdot 10^3 = 10^{1+3} = 10^4$. Veja mais dois exemplos:
+
+\begin{align}
+    (3 \cdot 10^{4}) \cdot (2 \cdot 10^{3}) &= (3 \cdot 2) \cdot 10^{4+3} = 6 \cdot 10^{7} \\
+    \frac{8 \cdot 10^{9}}{4 \cdot 10^{3}} &= \frac{8}{4} \cdot 10^{9-3} = 2 \cdot 10^{6}
+\end{align}
+
+A notação científica é útil porque deixa os cálculos mais organizados, principalmente em temas como Astronomia, eletricidade, ondas e radiação.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c01:b03}
+\begin{enumerate}
+    \item Escreva $6000$ em notação científica.
+    \item Escreva $4500000$ em notação científica.
+    \item Escreva $0{,}008$ em notação científica.
+    \item Escreva $0{,}000031$ em notação científica.
+    \item Explique por que a notação científica é útil em Física.
+    \item A matriz elétrica brasileira depende fortemente da energia gerada por usinas hidrelétricas. A usina de Itaipu, uma das maiores do mundo, possui uma potência instalada de $14\,000\ \text{megawatts (MW)}$. Por outro lado, um chuveiro elétrico residencial de alta potência consome cerca de $7\ \text{quilowatts (kW)}$ quando ligado na posição ``inverno''. Os prefixos ``mega'' e ``quilo'' indicam multiplicadores baseados em potências de dez que padronizam as ordens de grandeza dessas medidas no Sistema Internacional. A razão entre a potência total instalada de Itaipu e a potência de consumo desse chuveiro elétrico em notação científica é:
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $2 \cdot 10^{3}$; & b) $2 \cdot 10^{6}$; & c) $2 \cdot 10^{9}$; & d) $2 \cdot 10^{12}$; & e) $2 \cdot 10^{15}$.
+        \end{tabular}
+    \end{center}
+\end{enumerate}
+\noindent\hyperref[gab:c01:b03]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+Neste capítulo, vimos que a Física precisa de medidas para descrever os fenômenos com clareza. Uma medida sempre combina número e unidade. Também estudamos algumas unidades do Sistema Internacional, conversões importantes e o uso da notação científica para organizar números muito grandes ou muito pequenos.
+
+Em revisão:
+
+\begin{itemize}
+    \item o SI padroniza as unidades usadas nas medidas;
+    \item antes de usar uma fórmula, devemos observar se as unidades combinam;
+    \item $1\,\mathrm{km}$ equivale a $1000\,\mathrm{m}$ e $1\,\mathrm{h}$ equivale a $3600\,\mathrm{s}$;
+    \item para passar de $\mathrm{km}/\mathrm{h}$ para $\mathrm{m}/\mathrm{s}$, dividimos por $3{,}6$;
+    \item prefixos como quilo, centi e mili ajudam a escrever medidas de forma mais compacta;
+    \item grandeza física é algo que pode ser medido ou calculado;
+    \item grandezas fundamentais servem de base para grandezas derivadas;
+    \item a velocidade é uma grandeza derivada, pois relaciona deslocamento e tempo;
+    \item a notação científica escreve números na forma $a \cdot 10^n$;
+    \item em números grandes, o expoente é positivo; em números pequenos, é negativo.
+\end{itemize}
+
+Essas ferramentas serão usadas em praticamente todos os próximos capítulos. Antes de resolver um exercício, vale sempre perguntar: quais grandezas aparecem? Quais unidades estão sendo usadas? Preciso converter alguma coisa?
+
+\chapter{Ordem de grandeza, medidas e interpretação de fenômenos}
+\label{cap:c02}
+
+\section{Por que estimar antes de calcular?}
+
+Nem todo problema de Física começa com uma conta exata. Muitas vezes, o primeiro passo é perceber se o resultado esperado é pequeno, grande ou absurdo. Essa percepção ajuda a evitar erros de unidade, vírgula ou interpretação.
+
+Imagine que um exercício pergunte a velocidade média de um ônibus urbano. Se a conta der $3000\,\mathrm{km}/\mathrm{h}$, algo está errado. Um ônibus não se move mais rápido que um avião comercial. Antes de aceitar o número, precisamos comparar o resultado com a realidade.
+
+Esse tipo de verificação é chamado de \textbf{estimativa}. No ENEM, estimar é muito útil porque muitas questões cobram interpretação de fenômenos, comparação de escalas e leitura de informações em textos, tabelas e gráficos.
+
+\subsection{Medidas aproximadas}
+
+Uma medida física nunca é apenas um número solto. Ela depende do instrumento usado, da escala escolhida e do cuidado de quem mede.
+
+Se uma régua tem marcações de centímetro em centímetro, não faz sentido afirmar que medimos uma mesa com precisão de milésimos de milímetro. O instrumento não permite essa precisão.
+
+Por isso, em problemas introdutórios, é comum trabalhar com valores aproximados:
+
+\begin{itemize}
+    \item usar $g=10\,\mathrm{m}/\mathrm{s}^2$ para a gravidade;
+    \item arredondar $\pi$ para $3{,}14$ ou, em estimativas rápidas, para $3$;
+    \item aproximar a velocidade do som no ar por $340\,\mathrm{m}/\mathrm{s}$.
+\end{itemize}
+
+O importante é saber quando a aproximação é aceitável. Para uma questão do ENEM, usar $g=10\,\mathrm{m}/\mathrm{s}^2$ costuma ser adequado quando o enunciado não exige outro valor.
+
+\section{Ordem de grandeza}
+
+A \textbf{ordem de grandeza} indica a potência de 10 que melhor representa a escala de um valor. Aqui, comparamos as escalas pela convenção usada em exercícios escolares: escrevemos o número como $a\cdot 10^n$, com $1\leq a<10$, e comparamos $a$ com $\sqrt{10}\approx 3{,}16$.
+
+\begin{itemize}
+    \item Se $a<\sqrt{10}\approx 3{,}16$, usamos $10^n$.
+    \item Se $a\ge\sqrt{10}\approx 3{,}16$, usamos $10^{n+1}$.
+\end{itemize}
+
+O limite $\sqrt{10}$ fica no meio entre $1$ e $10$ em uma escala de multiplicações: multiplicar $1$ por $\sqrt{10}$ e depois por $\sqrt{10}$ leva a $10$. Se um exercício usar outro critério de aproximação, ele deve informar isso.
+
+Por exemplo, $2\cdot10^3\,\mathrm{m}$ tem ordem de grandeza $10^3\,\mathrm{m}$, pois $2<3{,}16$. Já $4\cdot10^{-3}\,\mathrm{m}$ tem ordem $10^{-2}\,\mathrm{m}$, pois $4\ge 3{,}16$ e somamos $1$ ao expoente ($-3+1=-2$). A ordem de grandeza pode, portanto, ser diferente da potência que aparece na notação científica.
+
+Por exemplo, uma pessoa adulta pode ter massa próxima de $70\,\mathrm{kg}$. Em notação científica:
+
+\begin{equation}
+    70 = 7 \cdot 10^1
+\end{equation}
+
+Como $7>3{,}16$, a ordem de grandeza dessa massa é $10^{2}\,\mathrm{kg}$. Os quocientes confirmam a escolha: $100/70 \approx 1{,}4$ e $70/10 = 7$. O quociente mais perto de 1 aponta a potência mais próxima, que aqui é $10^{2}$.
+
+\diagramalegenda{%
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Escala multiplicativa entre 1 vez 10 elevado a n e 10 vezes 10 elevado a n, que equivale a 10 elevado a n mais 1. No ponto médio geométrico está o corte em raiz de 10, aproximadamente 3,16, com dois arcos superiores indicando multiplicação por raiz de 10 em cada metade. Na metade esquerda, para a menor que raiz de 10, adota-se 10 elevado a n, com o exemplo a igual a 2 marcado. Na metade direita, para a maior ou igual a raiz de 10, adota-se 10 elevado a n mais 1, com o exemplo a igual a 7 marcado.}]
+    % Barra em escala logarítmica: x(a) = 10 * log10(a), então 1->0, 2->3.01, sqrt(10)->5.00, 7->8.45, 10->10.00
+    \fill[figBlue!12] (0,0) rectangle (5.0,0.75);
+    \fill[figLight!60] (5.0,0) rectangle (10.0,0.75);
+    \draw[line width=1.0pt,draw=figInk] (0,0) rectangle (10.0,0.75);
+    \draw[line width=1.2pt,densely dashed,draw=figInk] (5.0,-0.25) -- (5.0,1.05);
+
+    % Rótulos das duas regiões dentro das faixas (usando o valor exato raiz de 10)
+    \node[text=figBlue,font=\sffamily\small\bfseries] at (2.5,0.38) {$a < \sqrt{10} \;\Rightarrow\; 10^n$};
+    \node[text=figInk,font=\sffamily\small\bfseries] at (7.5,0.38) {$a \ge \sqrt{10} \;\Rightarrow\; 10^{n+1}$};
+
+    % Arcos multiplicativos superiores (x sqrt(10))
+    \draw[->,line width=0.9pt,draw=figGray] (0.08,1.15) .. controls (1.4,1.85) and (3.6,1.85) .. (4.92,1.15);
+    \node[text=figInk,anchor=south] at (2.5,1.72) {$\times\,\sqrt{10}$};
+    \draw[->,line width=0.9pt,draw=figGray] (5.08,1.15) .. controls (6.4,1.85) and (8.6,1.85) .. (9.92,1.15);
+    \node[text=figInk,anchor=south] at (7.5,1.72) {$\times\,\sqrt{10}$};
+
+    % Marcas principais: 1, sqrt(10)≈3,16, 10
+    \foreach \x in {0,5.0,10.0} {\draw[line width=0.9pt,draw=figInk] (\x,0) -- (\x,-0.20);}
+    \node[anchor=north,align=center] at (0,-0.25) {$1 \cdot 10^n$\\($a=1$)};
+    \node[anchor=north,align=center,font=\sffamily\small\bfseries] at (5.0,-0.25) {$\sqrt{10} \approx 3{,}16$\\(meio multiplicativo)};
+    \node[anchor=north,align=center] at (10.0,-0.25) {$10 \cdot 10^n = 10^{n+1}$\\($a=10$)};
+
+    % Exemplos marcados na escala exata: a=2 (x=3.01) e a=7 (x=8.45), abaixo dos rótulos principais
+    \fill[figBlue] (3.01,0) circle (0.08);
+    \draw[->,line width=0.75pt,draw=figBlue] (3.01,-1.52) -- (3.01,-0.12);
+    \node[text=figBlue,anchor=north,font=\sffamily\footnotesize] at (2.65,-1.55) {ex.: $2\cdot 10^3 \to 10^3$};
+
+    \fill[figRed] (8.45,0) circle (0.08);
+    \draw[->,line width=0.75pt,draw=figRed] (8.45,-1.52) -- (8.45,-0.12);
+    \node[text=figRed,anchor=north,font=\sffamily\footnotesize] at (8.15,-1.55) {ex.: $7\cdot 10^1 \to 10^2$};
+\end{tikzpicture}%
+}{Corte de ordem de grandeza em escala multiplicativa: $\sqrt{10}\approx 3{,}16$ fica exatamente no meio entre $1$ e $10$ porque multiplicar por $\sqrt{10}$ duas vezes leva de $1$ a $10$.}
+
+Já uma caneta pode ter massa de aproximadamente $10\,\mathrm{g}$, que equivale a:
+
+\begin{equation}
+    10\,\mathrm{g} = 0{,}01\,\mathrm{kg} = 10^{-2}\,\mathrm{kg}
+\end{equation}
+
+Assim, a massa de uma pessoa e a massa de uma caneta pertencem a escalas muito diferentes.
+
+\subsection{Comparando escalas}
+
+Comparar ordens de grandeza ajuda a perceber diferenças enormes sem precisar fazer contas longas.
+
+\begin{itemize}
+    \item $10^3$ é dez vezes maior que $10^2$;
+    \item $10^6$ é mil vezes maior que $10^3$;
+    \item $10^{-3}$ é mil vezes menor que $10^0$.
+\end{itemize}
+
+Quando dizemos que uma distância é da ordem de $10^3\,\mathrm{m}$, estamos falando de uma escala de quilômetros. Quando dizemos que uma espessura é da ordem de $10^{-3}\,\mathrm{m}$, estamos falando de uma escala de milímetros.
+
+\section{Algarismos significativos e bom senso}
+
+Os \textbf{algarismos significativos} indicam o nível de detalhe de uma medida. Em uma medida como $2{,}4\,\mathrm{m}$, temos dois algarismos significativos. Em $2{,}40\,\mathrm{m}$, temos três: o zero final indica que a medida foi registrada com mais precisão.
+
+Para o início desta apostila, a ideia principal é simples: não devemos apresentar uma resposta com precisão maior do que os dados permitem.
+
+Se um exercício informa uma distância de $50\,\mathrm{m}$ e um tempo de $8\,\mathrm{s}$, uma resposta como $6{,}25\,\mathrm{m}/\mathrm{s}$ pode ser matematicamente correta, mas talvez seja detalhada demais para o contexto. Em muitos casos, $6{,}3\,\mathrm{m}/\mathrm{s}$ já comunica melhor o resultado.
+
+\subsection{Quando arredondar}
+
+Em atividades introdutórias, podemos seguir uma regra prática:
+
+\begin{itemize}
+    \item manter uma ou duas casas decimais quando isso ajuda a leitura;
+    \item arredondar resultados muito longos;
+    \item não arredondar no meio de uma conta se isso puder mudar muito o resultado final.
+\end{itemize}
+
+O arredondamento não deve esconder o raciocínio. Ele serve para apresentar a resposta de forma compatível com o problema.
+
+\section{Interpretando fenômenos físicos}
+
+Uma questão de Física geralmente descreve uma situação: um carro freando, uma bola caindo, uma panela aquecendo, um circuito funcionando ou uma onda se propagando. Antes de escolher uma fórmula, precisamos entender o fenômeno.
+
+Uma boa leitura pode seguir quatro perguntas:
+
+\begin{itemize}
+    \item o que está sendo estudado?
+    \item quais grandezas aparecem no enunciado?
+    \item quais unidades foram usadas?
+    \item o resultado esperado deve ser maior, menor ou igual a algum valor conhecido?
+\end{itemize}
+
+Esse roteiro ajuda a evitar a troca entre grandezas parecidas, como distância e deslocamento, massa e peso, velocidade e aceleração.
+
+\subsection{Exemplo de leitura}
+
+Considere a frase: ``Um carro percorre $120\,\mathrm{km}$ em linha reta, no sentido positivo e sem voltar, em $2\,\mathrm{h}$''.
+
+Antes da conta, já podemos identificar:
+
+\begin{itemize}
+    \item o fenômeno é um movimento;
+    \item o carro segue sempre no mesmo sentido, então a distância percorrida e o deslocamento valem $120\,\mathrm{km}$;
+    \item o intervalo de tempo é $2\,\mathrm{h}$;
+    \item a grandeza calculada é a velocidade média, $v = \Delta s/\Delta t$.
+\end{itemize}
+
+A velocidade média será:
+
+\begin{equation}
+    v = \frac{120\,\mathrm{km}}{2\,\mathrm{h}} = 60\,\mathrm{km}/\mathrm{h}
+\end{equation}
+
+O resultado faz sentido para um carro em uma estrada ou avenida rápida. Se aparecesse $6000\,\mathrm{km}/\mathrm{h}$, seria necessário revisar a conta.
+
+\section{Leitura de tabelas}
+
+Tabelas organizam informações em linhas e colunas. Em Física, elas podem mostrar tempo, posição, temperatura, massa, energia ou qualquer outra grandeza.
+
+Veja um exemplo simples:
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|c|c|}
+\hline
+\textbf{Tempo ($\mathrm{s}$)} & \textbf{Posição ($\mathrm{m}$)} \\ \hline
+0 & 0 \\ \hline
+1 & 4 \\ \hline
+2 & 8 \\ \hline
+3 & 12 \\ \hline
+4 & 16 \\ \hline
+\end{tabular}
+\end{center}
+
+A tabela mostra que a posição aumenta $4\,\mathrm{m}$ a cada segundo. Isso indica um movimento com velocidade constante de $4\,\mathrm{m}/\mathrm{s}$.
+
+\subsection{O que observar em uma tabela}
+
+Ao ler uma tabela, observe:
+
+\begin{itemize}
+    \item quais grandezas aparecem no cabeçalho;
+    \item quais unidades acompanham cada grandeza;
+    \item se os valores aumentam, diminuem ou permanecem constantes;
+    \item se a variação acontece sempre no mesmo ritmo.
+\end{itemize}
+
+Esse cuidado prepara a leitura dos gráficos, que são outra forma de mostrar relações entre grandezas.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c02:b01}
+\begin{enumerate}
+    \item Explique por que um resultado de $5000\,\mathrm{km}/\mathrm{h}$ para a velocidade de uma bicicleta é absurdo.
+    \item Qual é a ordem de grandeza de $800\,\mathrm{m}$?
+    \item Qual é a ordem de grandeza de $0{,}004\,\mathrm{m}$?
+    \item Um estudante mede uma mesa com uma régua comum e anota $1{,}237846\,\mathrm{m}$. Por que essa resposta parece exagerada?
+    \item Uma tabela mostra que a posição de um corpo aumenta $3\,\mathrm{m}$ a cada segundo. O que isso sugere sobre o movimento?
+\end{enumerate}
+\noindent\hyperref[gab:c02:b01]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+Neste capítulo, vimos que nem toda análise física começa por uma fórmula. Estimar, comparar ordens de grandeza, verificar unidades e observar tabelas ajuda a entender o fenômeno antes da conta.
+
+Em revisão:
+
+\begin{itemize}
+    \item estimativas ajudam a perceber resultados absurdos;
+    \item ordem de grandeza indica a escala aproximada de um valor;
+    \item arredondamentos devem respeitar o nível de precisão do problema;
+    \item interpretar o fenômeno vem antes de escolher a fórmula;
+    \item tabelas mostram relações entre grandezas e suas unidades.
+\end{itemize}
+
+Essa preparação será usada na Cinemática, nas Leis de Newton, na Energia e nos demais temas da apostila. Sempre que um resultado parecer fora da realidade, volte ao enunciado, confira as unidades e revise a ordem de grandeza.
+
+\chapter{Gráficos, vetores e operações básicas}
+\label{cap:c03}
+
+\section{Por que gráficos aparecem tanto em Física?}
+
+Gráficos mostram como uma grandeza varia em relação a outra. Em Física, eles aparecem porque muitos fenômenos mudam com o tempo, com a distância, com a temperatura ou com alguma outra variável.
+
+Um gráfico pode mostrar, por exemplo:
+
+\begin{itemize}
+    \item a posição de um carro ao longo do tempo;
+    \item a velocidade de uma bicicleta durante uma frenagem;
+    \item a temperatura de uma água sendo aquecida;
+    \item a corrente elétrica em um circuito.
+\end{itemize}
+
+No ENEM, muitas questões podem ser resolvidas apenas pela leitura correta do gráfico, sem uma conta longa.
+
+\section{Eixos, unidades e escala}
+
+Antes de interpretar a forma de um gráfico, precisamos ler seus eixos. O eixo horizontal costuma representar a \textbf{variável independente}: a grandeza que escolhemos ou acompanhamos livremente, como o tempo marcado no relógio. O eixo vertical costuma representar a grandeza que está sendo observada e que depende da primeira, como posição, velocidade ou temperatura.
+
+Ao olhar um gráfico, observe:
+
+\begin{itemize}
+    \item qual grandeza está no eixo horizontal;
+    \item qual grandeza está no eixo vertical;
+    \item quais unidades aparecem em cada eixo;
+    \item qual é a escala usada nas marcações.
+\end{itemize}
+
+Ignorar a escala pode levar a erros. Dois gráficos podem ter curvas parecidas, mas representar variações muito diferentes se os eixos tiverem escalas diferentes.
+
+\subsection{Crescimento, queda e constância}
+
+Uma primeira leitura pode ser feita pela forma geral do gráfico:
+
+\begin{itemize}
+    \item linha subindo: a grandeza do eixo vertical aumenta;
+    \item linha descendo: a grandeza do eixo vertical diminui;
+    \item linha horizontal: a grandeza do eixo vertical permanece constante.
+\end{itemize}
+
+Em um gráfico de posição pelo tempo, uma linha horizontal indica que a posição não muda. Portanto, o corpo está em repouso em relação ao referencial escolhido.
+
+\section{Inclinação de um gráfico}
+
+A inclinação mostra o quanto uma grandeza varia quando a outra muda. Em muitos gráficos de Física, a inclinação tem significado físico.
+
+No gráfico de posição pelo tempo, a inclinação indica a velocidade:
+
+\begin{equation}
+    v = \frac{\Delta s}{\Delta t}
+\end{equation}
+
+Se a posição aumenta muito em pouco tempo, a inclinação é grande e a velocidade também é grande. Se a posição muda pouco em muito tempo, a inclinação é pequena.
+
+\subsection{Exemplo com posição e tempo}
+
+Considere uma posição que passa de $2\,\mathrm{m}$ para $14\,\mathrm{m}$ em $3\,\mathrm{s}$.
+
+O deslocamento é:
+
+\begin{equation}
+    \Delta s = 14 - 2 = 12\,\mathrm{m}
+\end{equation}
+
+O intervalo de tempo é:
+
+\begin{equation}
+    \Delta t = 3\,\mathrm{s}
+\end{equation}
+
+Logo:
+
+\begin{equation}
+    v = \frac{12}{3} = 4\,\mathrm{m}/\mathrm{s}
+\end{equation}
+
+Essa velocidade corresponde à inclinação da reta no gráfico posição por tempo.
+
+\section{Área em gráficos}
+
+Em alguns gráficos, a área entre a curva e o eixo horizontal também tem significado físico.
+
+No gráfico de velocidade pelo tempo, a soma das áreas com sinal representa o deslocamento. Trechos acima do eixo contribuem positivamente; trechos abaixo contribuem negativamente. Se a velocidade é constante, a área forma um retângulo:
+
+\begin{equation}
+    \Delta s = v \cdot \Delta t
+\end{equation}
+
+Por exemplo, se um corpo se move a $5\,\mathrm{m}/\mathrm{s}$ durante $4\,\mathrm{s}$, o deslocamento é:
+
+\begin{equation}
+    \Delta s = 5 \cdot 4 = 20\,\mathrm{m}
+\end{equation}
+
+Essa ideia será retomada no capítulo de Cinemática.
+
+\subsection{Quando o gráfico não é uma reta}
+
+Nem todo gráfico é uma reta. Uma curva indica que a variação não acontece sempre do mesmo modo.
+
+Em um gráfico de velocidade pelo tempo, uma reta inclinada indica aceleração constante. Uma curva indica que a aceleração muda ao longo do tempo. Para o nível introdutório, o mais importante é reconhecer a tendência: a velocidade aumenta, diminui ou se mantém.
+
+\section{Grandezas escalares e vetoriais}
+
+Algumas grandezas ficam completamente definidas por um número e uma unidade. Outras precisam também de direção e sentido.
+
+As grandezas que precisam apenas de valor numérico e unidade são chamadas de \textbf{escalares}. São exemplos:
+
+\begin{itemize}
+    \item massa;
+    \item tempo;
+    \item temperatura;
+    \item energia.
+\end{itemize}
+
+As grandezas que possuem módulo, direção e sentido são chamadas de \textbf{vetoriais}. São exemplos:
+
+\begin{itemize}
+    \item deslocamento;
+    \item velocidade;
+    \item aceleração;
+    \item força.
+\end{itemize}
+
+Dizer que uma força vale $10\,\mathrm{N}$ ainda não descreve tudo. Precisamos saber para onde essa força aponta: para cima, para baixo, para a direita, para a esquerda ou em alguma direção inclinada.
+
+\section{Módulo, direção e sentido}
+
+Um vetor pode ser representado por uma seta.
+
+\begin{itemize}
+    \item o \textbf{módulo} indica o tamanho da grandeza;
+    \item a \textbf{direção} indica a linha de atuação, como horizontal, vertical ou inclinada;
+    \item o \textbf{sentido} indica para qual lado da direção o vetor aponta.
+\end{itemize}
+
+Em uma avenida reta, podemos escolher a direita como sentido positivo e a esquerda como sentido negativo. Assim, um deslocamento de $20\,\mathrm{m}$ para a direita pode ser escrito como $+20\,\mathrm{m}$, enquanto um deslocamento de $20\,\mathrm{m}$ para a esquerda pode ser escrito como $-20\,\mathrm{m}$.
+
+\section{Distância percorrida e deslocamento}
+
+Distância percorrida e deslocamento não são a mesma coisa.
+
+A \textbf{distância percorrida} é o tamanho total do caminho feito. Ela nunca é negativa: só vale zero se o corpo não sair do lugar.
+
+O \textbf{deslocamento} compara a posição final com a posição inicial. Chamamos de $s_0$ (lê-se ``s zero'') a posição inicial e de $s$ a posição final:
+
+\begin{equation}
+    \Delta s = s - s_0
+\end{equation}
+
+O deslocamento pode ser positivo, negativo ou zero, conforme o sentido escolhido como positivo.
+
+Imagine uma pessoa que sai de casa, anda $300\,\mathrm{m}$ até uma praça e depois volta para casa. A distância percorrida foi $600\,\mathrm{m}$. O deslocamento foi zero, porque a posição final é a mesma posição inicial.
+
+Essa diferença é uma das primeiras ideias vetoriais da Cinemática.
+
+\section{Componentes de um vetor}
+
+Quando um movimento acontece em duas direções ao mesmo tempo, podemos separar o vetor em componentes. Em geral, usamos um eixo horizontal ($x$) e um eixo vertical ($y$).
+
+Por exemplo, uma pessoa que anda $3\,\mathrm{m}$ para leste e depois $4\,\mathrm{m}$ para norte tem um deslocamento resultante que pode ser representado por um triângulo retângulo.
+
+Os dois trechos formam os lados perpendiculares de um triângulo retângulo. O deslocamento liga o ponto inicial ao final e forma o lado oposto ao ângulo reto, chamado de \textbf{hipotenusa}. O teorema de Pitágoras diz que o quadrado desse lado é a soma dos quadrados dos outros dois. Aqui, $R$ é o comprimento do deslocamento resultante:
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=1cm,alt={Vetor deslocamento ligando o início ao fim de dois trechos perpendiculares: 3 metros para leste e 4 metros para norte. O triângulo retângulo tem hipotenusa de 5 metros.}]
+    \draw[diag flow] (0,0)--(3,0) node[midway,below] {$3\,\mathrm{m}$, leste};
+    \draw[diag flow] (3,0)--(3,4) node[midway,right] {$4\,\mathrm{m}$, norte};
+    \draw[diag flow,draw=figBlue] (0,0)--(3,4) node[midway,above left] {$R=5\,\mathrm{m}$};
+    \draw (2.7,0)--(2.7,0.3)--(3,0.3);
+    \node[left] at (0,0) {início};\node[above] at (3,4) {fim};
+\end{tikzpicture}}
+
+O módulo do deslocamento resultante é:
+
+\begin{equation}
+    R = \sqrt{3^2 + 4^2}
+\end{equation}
+
+\begin{equation}
+    R = \sqrt{9 + 16} = \sqrt{25} = 5\,\mathrm{m}
+\end{equation}
+
+Esse exemplo mostra por que vetores e geometria aparecem juntos. Muitas situações físicas podem ser divididas em partes horizontal e vertical.
+
+\subsection{Ponte para o movimento em duas dimensões}
+
+No movimento em duas dimensões, estudamos movimentos que têm componentes em mais de um eixo. Um lançamento oblíquo, como uma bola chutada para frente e para cima, pode ser pensado assim:
+
+\begin{itemize}
+    \item na horizontal, a bola avança;
+    \item na vertical, a bola sobe, sua velocidade vertical chega a zero e depois ela desce. No ponto mais alto, a bola continua avançando na horizontal;
+    \item a trajetória completa combina esses dois movimentos.
+\end{itemize}
+
+Neste início da apostila, a ideia principal é reconhecer que o movimento pode ser decomposto em eixos. Nesta edição, estudamos a decomposição qualitativa e os movimentos em linha reta. O cálculo completo do lançamento oblíquo fica fora do escopo.
+
+\section{Leitura de um gráfico com mudança de sentido}
+
+O gráfico abaixo mostra a velocidade de um corpo em linha reta. O eixo horizontal mede o tempo em segundos. O vertical mede a velocidade em metros por segundo. De $0$ a $3\,\mathrm{s}$, o corpo vai no sentido positivo com $2\,\mathrm{m/s}$. De $3$ a $5\,\mathrm{s}$, ele volta com $-1\,\mathrm{m/s}$. A mudança instantânea entre os trechos é uma simplificação do modelo.
+
+O que significa uma velocidade negativa? Como vimos na seção sobre módulo, direção e sentido, escolhemos um lado da reta como positivo. O sinal de menos não quer dizer ``menos que parado''. Ele diz que o corpo anda para o lado escolhido como negativo, isto é, que está voltando. O número sem o sinal, $1\,\mathrm{m/s}$, continua indicando quão depressa ele anda. No gráfico, valores negativos de velocidade ficam abaixo do eixo do tempo.
+
+\diagrama{\begin{tikzpicture}[x=1cm,y=0.9cm,alt={Gráfico de velocidade por tempo. De zero a 3 segundos a velocidade é 2 metros por segundo; de 3 a 5 segundos é menos 1 metro por segundo. Áreas com sinal: mais 6 e menos 2 metros.}]
+    \fill[figBlue!12] (0,0) rectangle (3,2);
+    \fill[figRed!12] (3,0) rectangle (5,-1);
+    \draw[diag axis] (0,0)--(6,0) node[right] {$t\ (\mathrm{s})$};
+    \draw[diag axis] (0,-1.8)--(0,3) node[above] {$v\ (\mathrm{m/s})$};
+    \draw[diag curve] (0,2)--(3,2);
+    \draw[diag curve,draw=figRed] (3,-1)--(5,-1);
+    \draw[diag guide] (3,-1)--(3,2) (5,-1)--(5,0);
+    \node[below left] at (0,0) {0};
+    \foreach \x in {1,2} {\node[below] at (\x,0) {\x};}
+    \node[above right] at (3,0) {3};
+    \foreach \x in {4,5} {\node[above] at (\x,0) {\x};}
+    \node[left] at (0,2) {$2$};\node[left] at (0,-1) {$-1$};
+    \node at (1.5,1) {área positiva};\node[below] at (4,-1.2) {área negativa};
+\end{tikzpicture}}
+
+Cada retângulo tem área igual à velocidade multiplicada pela duração do trecho. O primeiro contribui com $2\cdot3=6\,\mathrm{m}$; o segundo, com $(-1)\cdot2=-2\,\mathrm{m}$. O deslocamento total é $6-2=4\,\mathrm{m}$. A distância percorrida soma os comprimentos, sem sinal: $6+2=8\,\mathrm{m}$.
+
+\section{Operações básicas que aparecem em Física}
+
+Além das operações comuns, a Física usa algumas relações algébricas com frequência.
+
+\subsection{Razão}
+
+Uma razão compara duas grandezas por divisão. A velocidade média é um exemplo:
+
+\begin{equation}
+    v = \frac{\Delta s}{\Delta t}
+\end{equation}
+
+Ela compara deslocamento e tempo.
+
+\subsection{Proporção direta}
+
+Duas grandezas são \textbf{diretamente proporcionais} quando a razão entre elas permanece constante. Se uma dobra, a outra também dobra; se uma triplica, a outra também triplica. Não basta as duas aumentarem juntas.
+
+Volte à tabela de tempo e posição do capítulo anterior. Em $1\,\mathrm{s}$, o corpo andou $4\,\mathrm{m}$; em $2\,\mathrm{s}$, $8\,\mathrm{m}$; em $3\,\mathrm{s}$, $12\,\mathrm{m}$. A razão $\Delta s / \Delta t$ vale sempre $4\,\mathrm{m/s}$. Com velocidade constante, o deslocamento é diretamente proporcional ao tempo:
+
+\begin{equation}
+    \Delta s = v \cdot \Delta t
+\end{equation}
+
+Já na relação $y = x + 2$, quando $x$ passa de $1$ para $2$, $y$ passa de $3$ para $4$, e não para $6$. As duas grandezas aumentam juntas, mas não são proporcionais.
+
+\subsection{Proporção inversa}
+
+Duas grandezas positivas são \textbf{inversamente proporcionais} quando seu produto permanece constante. Se uma dobra, a outra cai à metade; se uma triplica, a outra cai a um terço. Não basta uma aumentar enquanto a outra diminui.
+
+Por exemplo, um carro faz um percurso fixo de $120\,\mathrm{km}$. Aqui usamos a palavra \textbf{rapidez} para o valor da velocidade, sem indicar o sentido. A $60\,\mathrm{km/h}$, o tempo gasto é $120/60 = 2\,\mathrm{h}$. Com o dobro da rapidez, $120\,\mathrm{km/h}$, o tempo cai à metade, $1\,\mathrm{h}$. O produto rapidez $\times$ tempo continua igual à distância.
+
+Já na relação $y=10-x$, quando $x$ passa de $2$ para $4$, $y$ passa de $8$ para $6$, não para $4$. A relação é decrescente, mas não é uma proporção inversa.
+
+Um movimento que se repete ajuda a entender outro exemplo. O \textbf{período}, representado por $T$, é o tempo de uma repetição completa. A \textbf{frequência}, representada por $f$, é o número de repetições por segundo, medido em hertz ($\mathrm{Hz}$). Uma repetição a cada $2\,\mathrm{s}$ corresponde a $0{,}5$ repetição por segundo.
+
+Na relação:
+
+\begin{equation}
+    f = \frac{1}{T}
+\end{equation}
+
+frequência e período são inversamente proporcionais. Se o período aumenta, a frequência diminui.
+
+\subsection{Isolar a grandeza desconhecida}
+\label{sec:isolar}
+
+Em muitos problemas, a grandeza que queremos descobrir não aparece sozinha na fórmula. Ela é a \textbf{incógnita}: o valor ainda desconhecido. \textbf{Isolar} a incógnita é reorganizar a igualdade até ela ficar sozinha de um lado.
+
+Uma igualdade funciona como uma balança em equilíbrio. Se fizermos a \textbf{mesma operação dos dois lados}, o equilíbrio continua. Podemos somar, subtrair, multiplicar ou dividir os dois lados pelo mesmo número, desde que não seja divisão por zero.
+
+Veja a igualdade abaixo, em que $x$ é a incógnita:
+
+\begin{equation}
+    0 = 400 - 10x
+\end{equation}
+
+\begin{enumerate}
+    \item O termo $-10x$ está subtraindo. Somamos $10x$ aos dois lados: $0 + 10x = 400 - 10x + 10x$, ou seja, $10x = 400$.
+    \item O $x$ está multiplicado por $10$. Dividimos os dois lados por $10$: $\frac{10x}{10} = \frac{400}{10}$, ou seja, $x = 40$.
+    \item Conferimos: $400 - 10 \cdot 40 = 400 - 400 = 0$. A igualdade vale.
+\end{enumerate}
+
+Muita gente resume esses passos dizendo que um termo ``passa para o outro lado com a operação inversa''. O atalho funciona porque, na verdade, fizemos a mesma operação dos dois lados.
+
+Outro exemplo usa a velocidade média. Um ônibus anda $100\,\mathrm{m}$ a $20\,\mathrm{m/s}$. Quanto tempo ele leva? Partimos de $v = \Delta s / \Delta t$ e substituímos os valores:
+
+\begin{equation}
+    20 = \frac{100}{\Delta t}
+\end{equation}
+
+O $\Delta t$ está dividindo. Multiplicamos os dois lados por $\Delta t$: $20\,\Delta t = 100$. Depois dividimos os dois lados por $20$: $\Delta t = 100/20 = 5\,\mathrm{s}$.
+
+\subsection{Somar frações e inverter o resultado}
+\label{sec:fracoes}
+
+Algumas fórmulas, como a da associação de resistores em paralelo no capítulo de circuitos, somam frações. Para somar frações, os números de baixo (os \textbf{denominadores}) precisam ser iguais. Somar os números de baixo diretamente é um erro comum: $\frac{1}{3}+\frac{1}{6}$ \textbf{não} é $\frac{1}{9}$.
+
+Para calcular $\frac{1}{3}+\frac{1}{6}$:
+
+\begin{enumerate}
+    \item Procure um número que seja múltiplo dos dois denominadores. Aqui, $6$ serve, pois $6 = 2 \cdot 3$.
+    \item Reescreva cada fração com esse denominador. Para $\frac{1}{3}$ virar sexto, multiplicamos em cima e embaixo por $2$: $\frac{1}{3} = \frac{2}{6}$.
+    \item Some só os números de cima: $\frac{2}{6}+\frac{1}{6} = \frac{3}{6}$.
+    \item Simplifique, se puder: $\frac{3}{6} = \frac{1}{2}$.
+\end{enumerate}
+
+Às vezes, a fórmula dá o \textbf{inverso} da grandeza que queremos, isto é, $1$ dividido por ela. Se $\frac{1}{R} = \frac{1}{2}$, então $R = 2$: basta virar a fração de cabeça para baixo dos dois lados. Se $\frac{1}{R} = \frac{3}{4}$, então $R = \frac{4}{3} \approx 1{,}33$. Esquecer de inverter no fim é outro erro comum.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c03:b01}
+\begin{enumerate}
+    \item Em um gráfico de posição pelo tempo, o que indica uma linha horizontal?
+    \item Um corpo passa da posição $5\,\mathrm{m}$ para a posição $17\,\mathrm{m}$ em $4\,\mathrm{s}$. Qual é sua velocidade média?
+    \item Em um gráfico de velocidade pelo tempo, o que representa a área sob a curva?
+    \item Classifique como escalar ou vetorial: massa, força, tempo, velocidade e temperatura.
+    \item Uma pessoa anda $4\,\mathrm{m}$ para leste e $3\,\mathrm{m}$ para norte. Qual é o módulo do deslocamento resultante?
+    \item Uma pessoa dá uma volta completa em uma praça e retorna ao ponto de partida. A distância percorrida é zero? E o deslocamento?
+    \item No gráfico com mudança de sentido deste capítulo, quais grandezas e unidades estão em cada eixo?
+    \item Use esse gráfico para calcular o deslocamento entre $1\,\mathrm{s}$ e $5\,\mathrm{s}$. Separe os dois trechos.
+    \item Nesse mesmo intervalo, qual é a distância percorrida? Por que ela difere do deslocamento?
+    \item Isole $x$ na igualdade $0 = 300 - 6x$. Mostre cada passo e confira o resultado.
+    \item Uma bicicleta anda a $5\,\mathrm{m/s}$. Use $v = \Delta s / \Delta t$ para descobrir quanto tempo ela leva para percorrer $150\,\mathrm{m}$.
+    \item Calcule $\frac{1}{4}+\frac{1}{12}$. Depois, descubra $R$ sabendo que $\frac{1}{R}$ é igual a essa soma.
+\end{enumerate}
+\noindent\hyperref[gab:c03:b01]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+Neste capítulo, estudamos ferramentas que serão usadas em toda a apostila. Gráficos ajudam a visualizar relações entre grandezas. Vetores ajudam a descrever grandezas com direção e sentido. Operações como razão, proporção direta e proporção inversa aparecem em várias equações físicas.
+
+Em revisão:
+
+\begin{itemize}
+    \item gráficos mostram relações entre grandezas;
+    \item os eixos, unidades e escalas devem ser lidos antes da curva;
+    \item em gráficos de posição pelo tempo, a inclinação indica velocidade;
+    \item em gráficos de velocidade pelo tempo, a soma das áreas com sinal indica deslocamento; somar seus módulos dá a distância percorrida;
+    \item escalares têm apenas valor e unidade;
+    \item vetores têm módulo, direção e sentido;
+    \item deslocamento e distância percorrida não são a mesma coisa;
+    \item vetores podem ser separados em componentes horizontal e vertical.
+\end{itemize}
+
+Essas ideias preparam o estudo da Cinemática. Antes de aplicar fórmulas de movimento, precisamos saber ler posições, tempos, inclinações, áreas e deslocamentos. Também precisamos diferenciar distância percorrida de deslocamento e reconhecer quando uma grandeza é escalar ou vetorial.

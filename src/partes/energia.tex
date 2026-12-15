@@ -1,0 +1,649 @@
+\part{Trabalho, Energia e Potência}
+
+\chapter{Trabalho e potência}
+\label{cap:c11}
+
+\section{Quando uma força realiza trabalho}
+
+No cotidiano, chamamos muitas atividades de trabalho: estudar, carregar uma sacola, lavar roupa ou resolver uma lista de exercícios. Em Física, a palavra \textbf{trabalho} tem um sentido mais específico.
+
+Dizemos que uma força realiza trabalho quando ela participa do deslocamento de um corpo. Para perceber isso, faça três perguntas:
+
+\begin{itemize}
+    \item existe uma força atuando no corpo?
+    \item o corpo se desloca?
+    \item a força tem alguma componente na direção do deslocamento?
+\end{itemize}
+
+Se a força ajuda o movimento, o trabalho é positivo. Se ela dificulta o movimento, como o atrito em muitos casos, o trabalho é negativo. Se a força é perpendicular ao deslocamento, ela não realiza trabalho nesse deslocamento.
+
+Para uma força constante, na mesma direção e no mesmo sentido do deslocamento, usamos:
+
+\begin{equation}
+    W = F \cdot d
+\end{equation}
+
+Se a força for constante e oposta ao deslocamento (como o atrito freando um objeto), o trabalho é negativo: $W = -F \cdot d$.
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $W$ é o trabalho;
+    \item $F$ é a intensidade da força;
+    \item $d$ é o deslocamento na direção da força.
+\end{itemize}
+
+No Sistema Internacional, o trabalho é medido em \textbf{joule} ($\mathrm{J}$). Um joule corresponde ao trabalho de uma força de $1\,\mathrm{N}$ atuando ao longo de $1\,\mathrm{m}$ na mesma direção do movimento.
+
+\subsection*{Exemplo}
+
+Uma pessoa empurra uma caixa com força de $40\,\mathrm{N}$ por $3\,\mathrm{m}$, na mesma direção do movimento. O trabalho realizado pela força é:
+
+\begin{equation}
+    W = 40 \cdot 3 = 120\,\mathrm{J}
+\end{equation}
+
+Isso significa que a força transferiu energia para a caixa durante o deslocamento.
+
+\section{Quando a força não aponta na mesma direção do movimento}
+
+Até aqui, vimos força e deslocamento na mesma direção. No dia a dia, isso nem sempre acontece. Quando você puxa uma mala pela alça, a força pode estar inclinada em relação ao chão.
+
+Nesses casos, precisamos da parte da força que aponta na direção do deslocamento. Ela é chamada de \textbf{componente}. Imagine a força inclinada como a diagonal de um triângulo retângulo. Sua projeção horizontal é um dos lados do triângulo. O \textbf{cosseno} do ângulo compara esse lado com a diagonal.
+
+Chamamos de $F$ a intensidade da força e de $\theta$ (teta) o ângulo entre força e deslocamento. A componente na direção do deslocamento é $F\cos\theta$. Para os cálculos desta seção, usamos $\cos0^\circ=1$, $\cos60^\circ=0{,}5$, $\cos90^\circ=0$ e $\cos180^\circ=-1$. Outros valores podem ser fornecidos no enunciado. Com força constante e deslocamento de comprimento $d$, o trabalho $W$ é:
+
+\begin{equation}
+    W = F d \cos\theta
+\end{equation}
+
+Em palavras: multiplicamos a força $F$, o deslocamento $d$ e o valor de $\cos\theta$, que indica quanto da força está na direção do movimento.
+
+Se a força for perpendicular ao deslocamento, $\theta = 90^\circ$ e $\cos\theta = 0$. O trabalho é nulo. É o caso de uma pessoa que carrega uma mochila andando em linha reta sobre um piso horizontal: a força que sustenta a mochila aponta para cima, mas o deslocamento é horizontal.
+
+\subsection*{Exemplo}
+
+Uma pessoa puxa uma mala com força de $50\,\mathrm{N}$ formando um ângulo de $60^\circ$ com o deslocamento horizontal de $4\,\mathrm{m}$. O trabalho realizado é:
+
+\begin{equation}
+    W = 50 \cdot 4 \cdot \cos 60^\circ = 50 \cdot 4 \cdot 0{,}5 = 100\,\mathrm{J}
+\end{equation}
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Força inclinada a 60 graus em relação ao deslocamento horizontal de uma caixa. A projeção horizontal da força é F vezes cosseno do ângulo.}]
+    \fill[figLight!25] (0,-0.15) rectangle (7,0);
+    \draw (0,0) -- (7,0);
+    \filldraw[fill=figLight!20] (2.6,0) rectangle (4.2,0.9);
+    \node at (3.4,0.35) {caixa};
+    \draw[diag guide] (3.9,0.9) -- (3.9,3.15);
+    \draw[diag guide] (2.6,0.9) -- (5,0.9);
+    \draw[diag flow, draw=figBlue] (2.6,0.9) -- ++(60:2.6)
+        node[midway, above left] {$F$};
+    \draw[diag flow] (2.6,0.9) -- (3.9,0.9);
+    \node[anchor=west] at (4.05,0.9) {$F\cos\theta$};
+    \draw (3.35,0.9) arc[start angle=0,end angle=60,radius=0.75];
+    \node at (3.45,1.37) {$\theta$};
+    \draw[diag flow] (2.6,-0.55) -- (5.6,-0.55) node[midway,below] {$d$};
+\end{tikzpicture}
+}
+\begin{center}\textit{Força oblíqua: só a componente $F\cos\theta$, na direção do deslocamento, realiza trabalho.}\end{center}
+
+\section{Trabalho como área em gráfico}
+
+Em questões do ENEM, o trabalho também pode aparecer em gráficos. Para um movimento ao longo de um eixo, usamos o gráfico da componente da força nesse eixo em função do deslocamento. O trabalho é a soma das áreas com sinal: positiva acima do eixo e negativa abaixo. No exemplo a seguir, força e deslocamento têm o mesmo sentido.
+
+No caso de força constante, essa área é um retângulo. Sua base é o deslocamento $d$ e sua altura é a força $F$; por isso, a área vale $F \cdot d$, exatamente o trabalho. Uma força de $10\,\mathrm{N}$ ao longo de $5\,\mathrm{m}$ forma um retângulo de área $10 \cdot 5 = 50\,\mathrm{J}$:
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=0.85cm,alt={Gráfico da componente da força por deslocamento, com força positiva constante. A área retangular é o trabalho positivo.}]
+    \fill[figBlue!12] (0,0) rectangle (4.8,3.2);
+    \draw[diag axis] (0,0) -- (6.2,0) node[right] {deslocamento};
+    \draw[diag axis] (0,0) -- (0,4.2) node[above] {força};
+    \draw[diag curve] (0,3.2) -- (4.8,3.2);
+    \draw[diag guide] (4.8,0) -- (4.8,3.2);
+    \node[diag note] at (2.4,1.6) {área = $50\,\mathrm{J}$};
+    \node[below] at (4.8,0) {$5\,\mathrm{m}$};
+    \node[left] at (0,3.2) {$10\,\mathrm{N}$};
+    \node[below left] at (0,0) {$0$};
+\end{tikzpicture}
+}
+
+\section{Potência}
+
+A \textbf{potência} indica a rapidez com que o trabalho é realizado ou a rapidez com que a energia é transformada.
+
+Duas máquinas podem realizar o mesmo trabalho, mas em tempos diferentes. A que faz isso em menos tempo tem maior potência.
+
+\begin{equation}
+    P = \frac{W}{\Delta t}
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $P$ é a potência;
+    \item $W$ é o trabalho realizado;
+    \item $\Delta t$ é o intervalo de tempo.
+\end{itemize}
+
+A unidade de potência no SI é o \textbf{watt} ($\mathrm{W}$). Um watt corresponde a um joule por segundo: $1\,\mathrm{W} = 1\,\mathrm{J/s}$. Uma lâmpada de $10\,\mathrm{W}$ transforma $10\,\mathrm{J}$ de energia elétrica a cada segundo. Atenção: a letra $W$ também representa trabalho nas fórmulas. Nesta apostila, o trabalho aparece em itálico ($W$), como as outras grandezas, e a unidade watt aparece em letra reta ($\mathrm{W}$), como as outras unidades. O contexto também ajuda a distinguir.
+
+\subsection*{Exemplo}
+
+Um motor realiza $600\,\mathrm{J}$ de trabalho em $5\,\mathrm{s}$. Sua potência média é:
+
+\begin{equation}
+    P = \frac{600}{5} = 120\,\mathrm{W}
+\end{equation}
+
+Se conhecemos a potência e o tempo, podemos fazer o caminho inverso e calcular a energia transferida: $E = P \cdot \Delta t$. Um aparelho de $100\,\mathrm{W}$ ligado por $60\,\mathrm{s}$ transforma $100 \cdot 60 = 6000\,\mathrm{J}$. Essa relação será usada no consumo de energia elétrica.
+
+No ENEM, potência aparece muito em aparelhos elétricos, motores, consumo de energia, desempenho de máquinas e comparação entre equipamentos.
+
+\subsection*{Potência de uma queda d'água}
+
+Uma usina hidrelétrica aproveita a água que cai de uma altura. Quanta potência essa queda pode fornecer? Pense em um intervalo de tempo $\Delta t$. Nesse tempo, uma massa de água $m$ cai de uma altura $h$. O peso dessa água vale $m \cdot g$, em que $g$ é a aceleração da gravidade, e aponta para baixo, no mesmo sentido da queda. Pelo que vimos no início do capítulo, o trabalho de uma força na mesma direção do deslocamento é força vezes distância.
+
+Então o peso realiza sobre a água o trabalho $W = m g h$. Essa energia é o máximo que a queda pode entregar às turbinas. No próximo capítulo, a energia ligada à altura vai se chamar energia potencial gravitacional, $E_p = mgh$. Quando a água desce uma altura $h$, o trabalho do peso é igual à energia potencial que ela perde.
+
+Como a potência é a energia transferida dividida pelo tempo, a potência da queda é $P = \frac{m g h}{\Delta t}$. Para trocar a massa por grandezas mais fáceis de medir, usamos a vazão e a densidade.
+
+A \textbf{vazão} $Q$ é o volume de água que passa por um ponto a cada segundo. Ela é medida em metros cúbicos por segundo ($\mathrm{m^3/s}$). Aqui, $Q$ é a vazão, e não a quantidade de movimento. A \textbf{densidade} $\rho$ (letra grega rô), que vimos na Hidrostática, é a massa de cada metro cúbico do material. Para a água, $\rho = 1000\,\mathrm{kg/m^3}$. Assim, a massa que cai a cada segundo é $\frac{m}{\Delta t} = \rho Q$. Por exemplo, com vazão de $2\,\mathrm{m^3/s}$, caem $2000\,\mathrm{kg}$ de água por segundo. Trocando $\frac{m}{\Delta t}$ por $\rho Q$, a potência fica:
+
+\begin{equation}
+    P = \rho \cdot Q \cdot g \cdot h
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $P$ é a potência, em watts ($\mathrm{W}$);
+    \item $\rho$ é a densidade da água, em quilogramas por metro cúbico ($\mathrm{kg/m^3}$);
+    \item $Q$ é a vazão, em metros cúbicos por segundo ($\mathrm{m^3/s}$);
+    \item $g$ é a aceleração da gravidade, em $\mathrm{m/s^2}$;
+    \item $h$ é a altura da queda, em metros ($\mathrm{m}$).
+\end{itemize}
+
+Para conferir as unidades: $\mathrm{kg/m^3} \cdot \mathrm{m^3/s} \cdot \mathrm{m/s^2} \cdot \mathrm{m} = \mathrm{kg\,m^2/s^3}$. Como $1\,\mathrm{N} = 1\,\mathrm{kg\,m/s^2}$ e $1\,\mathrm{J} = 1\,\mathrm{N} \cdot \mathrm{m}$, temos $1\,\mathrm{J} = 1\,\mathrm{kg\,m^2/s^2}$. Dividindo por segundo, $\mathrm{kg\,m^2/s^3}$ é o mesmo que $\mathrm{J/s}$, ou seja, watt.
+
+Suponha uma queda de $h = 10\,\mathrm{m}$ com vazão $Q = 2\,\mathrm{m^3/s}$. Usando $\rho = 1000\,\mathrm{kg/m^3}$ e $g = 10\,\mathrm{m/s^2}$:
+
+\begin{equation}
+    P = 1000 \cdot 2 \cdot 10 \cdot 10 = 200\,000\,\mathrm{W} = 200\,\mathrm{kW}
+\end{equation}
+
+Essa é a potência teórica da queda, isto é, o máximo que ela poderia fornecer. Na prática, parte dessa potência se perde no caminho até a eletricidade. Mais adiante, o estudo do rendimento mostra essas perdas.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c11:b01}
+\begin{enumerate}
+    \item Uma força de $20\,\mathrm{N}$ desloca um objeto por $4\,\mathrm{m}$ na mesma direção da força. Calcule o trabalho realizado.
+    \item Explique por que uma força perpendicular ao movimento não realiza trabalho nesse deslocamento.
+    \item Duas bombas elevam a mesma quantidade de água até a mesma altura. Uma demora menos tempo. Qual delas tem maior potência? Justifique.
+    \item Em um gráfico força $\times$ deslocamento, a área sob a curva representa qual grandeza física?
+    \item (ENEM 2016, adaptado) A usina de Itaipu possui queda de $118{,}4\,\mathrm{m}$ e vazão nominal de $690\,\mathrm{m}^3/\mathrm{s}$ por unidade geradora. Use $\rho = 1000\,\mathrm{kg}/\mathrm{m}^3$ (densidade da água) e $g = 10\,\mathrm{m}/\mathrm{s}^2$. A potência instalada é $700\,\mathrm{MW}$. Antes de calcular, organize os dados. Primeiro, calcule a potência teórica da queda com $P = \rho Q g h$, em que $Q$ é a vazão e $h$ é a queda. Depois, compare esse valor com a potência instalada. Qual é aproximadamente a potência não aproveitada por unidade?
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $0\,\mathrm{MW}$; & b) $1{,}18\,\mathrm{MW}$; & c) $117\,\mathrm{MW}$; & d) $817\,\mathrm{MW}$; & e) $13\,183\,\mathrm{MW}$.
+        \end{tabular}
+    \end{center}
+    \item Uma criança puxa um carrinho com força de $40\,\mathrm{N}$, por uma corda que forma $60^\circ$ com o chão. O carrinho anda $5\,\mathrm{m}$ na horizontal. Calcule o trabalho da força. Use $\cos60^\circ=0{,}5$.
+    \item Uma pessoa puxa uma mala com $100\,\mathrm{N}$ ao longo de $10\,\mathrm{m}$. Calcule o trabalho com a força formando $60^\circ$ com o deslocamento (use $\cos60^\circ=0{,}5$) e com a força paralela ao deslocamento. Em qual caso a mesma força transfere mais energia?
+    \item O motor de um elevador realiza $12\,000\,\mathrm{J}$ de trabalho em $10\,\mathrm{s}$. Qual é sua potência média?
+    \item Duas bombas realizam o mesmo trabalho, $6000\,\mathrm{J}$, para encher uma caixa d'água. A primeira leva $20\,\mathrm{s}$; a segunda, $30\,\mathrm{s}$. Calcule a potência de cada uma.
+\end{enumerate}
+\noindent\hyperref[gab:c11:b01]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item trabalho mede transferência de energia por força e deslocamento;
+    \item $W = Fd\cos\theta$ quando a força não é paralela ao movimento;
+    \item potência mede a rapidez da transferência: $P = W/\Delta t$;
+    \item a potência teórica de uma queda d'água é $P = \rho Q g h$; na usina, parte desse valor se perde até virar eletricidade;
+    \item em gráficos $F \times d$, a área sob a curva representa trabalho;
+    \item joule ($\mathrm{J}$) e watt ($\mathrm{W}$) são unidades de trabalho e potência no SI.
+\end{itemize}
+
+\chapter{Energia cinética e energia potencial}
+\label{cap:c12}
+
+\section{Energia associada ao movimento}
+
+\textbf{Energia} é uma grandeza ligada à capacidade de produzir transformações. Um corpo em movimento pode empurrar, deformar, aquecer ou colocar outro corpo em movimento. Por isso, dizemos que ele possui energia cinética.
+
+A \textbf{energia cinética} depende da massa e da velocidade:
+
+\begin{equation}
+    E_c = \frac{m v^2}{2}
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $E_c$ é a energia cinética, em joules ($\mathrm{J}$);
+    \item $m$ é a massa, em quilogramas ($\mathrm{kg}$);
+    \item $v$ é o valor da velocidade, em metros por segundo ($\mathrm{m/s}$).
+\end{itemize}
+
+Para o resultado sair em joules, a massa precisa estar em quilogramas e a velocidade em metros por segundo. Se o enunciado der a velocidade em $\mathrm{km/h}$, converta antes.
+
+Como a velocidade aparece ao quadrado, dobrar a velocidade não dobra a energia cinética. Ela fica quatro vezes maior. Essa ideia é importante para interpretar segurança no trânsito: pequenos aumentos de velocidade podem aumentar muito a energia envolvida em uma colisão.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=0.85cm,alt={Gráfico de energia cinética por velocidade com crescimento quadrático: dobrar a velocidade multiplica a energia por quatro.}]
+    \draw[diag axis] (0,0) -- (6.5,0) node[right] {velocidade};
+    \draw[diag axis] (0,0) -- (0,5.4) node[above] {energia cinética};
+    \draw[diag curve, domain=0:5.5,samples=80] plot (\x,{0.16*\x*\x});
+    \foreach \x/\lab/\ylab in {1/1/$E$,2/2/$4E$,4/4/$16E$} {
+        \draw[diag guide] (\x,0) -- (\x,{0.16*\x*\x}) -- (0,{0.16*\x*\x});
+        \filldraw[fill=white,draw=figBlue] (\x,{0.16*\x*\x}) circle (0.07);
+        \node[below] at (\x,0) {\lab};
+        \node[left] at (0,{0.16*\x*\x}) {\ylab};
+    }
+\end{tikzpicture}
+}
+\begin{center}\textit{Crescimento mais rápido: dobrar a velocidade quadruplica a energia cinética.}\end{center}
+
+\subsection*{Exemplo}
+
+Um carrinho de $2\,\mathrm{kg}$ move-se a $3\,\mathrm{m}/\mathrm{s}$.
+
+\begin{equation}
+    E_c = \frac{2 \cdot 3^2}{2} = 9\,\mathrm{J}
+\end{equation}
+
+\section{Energia associada à posição}
+
+A energia também pode estar relacionada à posição. Uma caixa no alto de uma prateleira, a água em uma represa e uma pessoa no topo de uma escada possuem energia potencial gravitacional, pois podem descer sob ação da gravidade.
+
+Para situações próximas à superfície da Terra:
+
+\begin{equation}
+    E_p = mgh
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $E_p$ é a energia potencial gravitacional, em joules;
+    \item $m$ é a massa, em quilogramas;
+    \item $g$ é a aceleração da gravidade, em $\mathrm{m/s^2}$;
+    \item $h$ é a altura em relação a uma referência, em metros.
+\end{itemize}
+
+A altura sempre é medida a partir de um nível escolhido como zero, chamado \textbf{nível de referência}. Uma mochila sobre uma mesa está a $0{,}8\,\mathrm{m}$ do chão, mas a $0\,\mathrm{m}$ do tampo da mesa. Se a referência for o chão, usamos $h = 0{,}8\,\mathrm{m}$; se for o tampo, $h = 0$ e $E_p = 0$. O valor de $E_p$ depende dessa escolha. Já a \textbf{variação} de $E_p$ entre duas posições não depende: se a mochila cair da mesa até o chão, ela desce $0{,}8\,\mathrm{m}$ em qualquer referência, e é essa variação que se transforma em outras formas de energia.
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=0.9cm,alt={Mochila acima do chão, com indicação da altura entre o nível de referência no chão e a posição da mochila.}]
+    \fill[figLight!25] (0,-0.18) rectangle (7,0);
+    \draw (0,0) -- (7,0) node[right] {chão};
+    \filldraw[fill=figLight!20] (1.4,2.8) rectangle (5.4,3.05);
+    \draw[line width=1.4pt] (1.7,0) -- (1.7,2.8) (5.1,0) -- (5.1,2.8);
+    \draw[rounded corners=4pt,fill=figWarm!15] (2.65,3.05) rectangle (4.15,4.05);
+    \draw (3.15,4.05) .. controls (3.15,4.5) and (3.65,4.5) .. (3.65,4.05);
+    \node at (3.4,3.55) {mochila};
+    \draw[diag guide] (5.4,3.05) -- (6.1,3.05);
+    \draw[<->,draw=figBlue,line width=1pt] (6,0) -- (6,3.05) node[midway,right] {$h$};
+\end{tikzpicture}
+}
+\begin{center}\textit{Quanto maior a altura, maior a energia potencial.}\end{center}
+
+\subsection*{Exemplo}
+
+Uma mochila de $5\,\mathrm{kg}$ está sobre uma mesa de $0{,}8\,\mathrm{m}$ de altura. Usando $g = 10\,\mathrm{m}/\mathrm{s}^2$:
+
+\begin{equation}
+    E_p = 5 \cdot 10 \cdot 0{,}8 = 40\,\mathrm{J}
+\end{equation}
+
+\section{Energia potencial elástica}
+
+Além da energia potencial gravitacional, existe a \textbf{energia potencial elástica}. Ela aparece quando esticamos ou comprimimos uma mola, um elástico ou outro material que volta à forma original.
+
+Para uma mola ideal, a energia armazenada é:
+
+\begin{equation}
+    E_p = \frac{1}{2} k x^2
+\end{equation}
+
+Nessa expressão:
+
+\begin{itemize}
+    \item $E_p$ é, aqui, a energia potencial elástica, em joules;
+    \item $k$ é a constante elástica da mola, em newtons por metro ($\mathrm{N/m}$): indica o quanto a mola ``resiste'' a ser deformada. Uma mola com $k = 200\,\mathrm{N/m}$ precisa de uma força de $200\,\mathrm{N}$ para cada metro de deformação, ou de $2\,\mathrm{N}$ para cada centímetro;
+    \item $x$ é a deformação, ou seja, o quanto a mola foi esticada ou comprimida em relação ao tamanho de repouso, em metros.
+\end{itemize}
+
+Se a deformação dobra, a energia armazenada fica quatro vezes maior, pois $x$ aparece ao quadrado. Essa ideia aparece em brinquedos com elástico, trampolins e suspensão de veículos.
+
+\subsection*{Exemplo}
+
+Uma mola com constante $k = 200\,\mathrm{N}/\mathrm{m}$ é comprimida $0{,}1\,\mathrm{m}$. A energia potencial elástica armazenada é:
+
+\begin{equation}
+    E_p = \frac{1}{2} \cdot 200 \cdot (0{,}1)^2 = \frac{1}{2} \cdot 200 \cdot 0{,}01 = 1\,\mathrm{J}
+\end{equation}
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c12:b01}
+\begin{enumerate}
+    \item Calcule a energia cinética de um corpo de $4\,\mathrm{kg}$ movendo-se a $2\,\mathrm{m}/\mathrm{s}$.
+    \item Um objeto de $3\,\mathrm{kg}$ está a $5\,\mathrm{m}$ de altura. Use $g=10\,\mathrm{m}/\mathrm{s}^2$ e calcule sua energia potencial gravitacional.
+    \item Explique por que a velocidade influencia muito a energia cinética de um veículo.
+    \item Dê um exemplo cotidiano de energia potencial gravitacional.
+    \item Uma mola com $k = 100\,\mathrm{N}/\mathrm{m}$ é esticada $0{,}2\,\mathrm{m}$. Calcule a energia potencial elástica armazenada.
+\end{enumerate}
+\noindent\hyperref[gab:c12:b01]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item energia cinética depende de massa e do quadrado da velocidade;
+    \item energia potencial gravitacional depende de massa, $g$ e altura;
+    \item energia potencial elástica depende da constante da mola e da deformação;
+    \item a escolha do nível de referência altera o valor de $E_p$, mas não a variação;
+    \item dobrar a velocidade quadruplica a energia cinética.
+\end{itemize}
+
+\chapter{Conservação da energia mecânica}
+\label{cap:c13}
+
+\subsection*{Ideia central}
+
+A energia mecânica pode mudar de forma entre cinética e potencial. Seu total se conserva quando apenas a gravidade ou uma mola ideal realizam trabalho, como na queda de um objeto sem resistência do ar. Atrito, resistência do ar, motores e empurrões podem retirar ou acrescentar energia mecânica.
+
+\section{Transformações entre energia cinética e potencial}
+
+A \textbf{energia mecânica} é a soma da energia cinética com a energia potencial.
+
+\begin{equation}
+    E_m = E_c + E_p
+\end{equation}
+
+Para usar a conservação, precisamos definir quais corpos fazem parte do sistema e quais forças realizam trabalho. Chamamos de \textbf{conservativa} a força cujo trabalho depende apenas das posições inicial e final. A gravidade e a força elástica ideal são exemplos. Se apenas essas forças realizarem trabalho, a soma das energias cinética e potencial se conserva: $E_{c,\text{inicial}} + E_{p,\text{inicial}} = E_{c,\text{final}} + E_{p,\text{final}}$.
+
+Ausência de atrito, sozinha, não basta. Um motor pode acelerar um carrinho numa pista sem atrito e aumentar sua energia mecânica. Nesse caso, o motor fornece energia ao sistema.
+
+Pense em uma bola abandonada do repouso em uma altura. No alto, ela tem bastante energia potencial gravitacional e energia cinética nula. Durante a queda, a altura diminui e a velocidade aumenta. A energia potencial vai se transformando em energia cinética.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Posição da bola} & \textbf{Energia potencial} & \textbf{Energia cinética} \\ \hline
+No alto & maior & menor \\ \hline
+No meio da queda & intermediária & intermediária \\ \hline
+Perto do chão & menor & maior \\ \hline
+\end{tabular}
+\end{center}
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=0.9cm,alt={Três posições em uma descida ideal: no alto há mais energia potencial e menos cinética; embaixo há menos potencial e mais cinética.}]
+    \draw[draw=figGray] (0,0) -- (8,0);
+    \draw[line width=1.2pt] (0.4,3.8) .. controls (2.2,3.8) and (3.2,0.4) .. (7.5,0.4);
+    \foreach \x/\y/\n in {0.8/4.1/1,3.2/1.95/2,6.8/0.76/3} {
+        \filldraw[fill=figBlue!12,draw=figBlue] (\x,\y) circle (0.28);
+        \node at (\x,\y) {\n};
+    }
+    \draw[diag flow,draw=figRed] (1.5,3.65) -- (2.4,2.65);
+    \draw[diag flow,draw=figRed] (4,1.55) -- (5.3,0.9);
+    \node[diag note,anchor=south] at (0.8,4.6) {$E_p$ alta\\$E_c$ baixa};
+    \node[diag note,anchor=east] at (2.7,1.4) {$E_p$ média\\$E_c$ média};
+    \node[diag note,anchor=south] at (6.8,1.45) {$E_p$ baixa\\$E_c$ alta};
+\end{tikzpicture}
+}
+\begin{center}\textit{Energia muda de forma, mas o total ideal permanece.}\end{center}
+
+\vspace{0.5em}
+
+\diagrama{
+\begin{tikzpicture}[x=1cm,y=0.85cm,alt={Carrinhos em uma pista simétrica. Os carrinhos 1 e 3 estão na mesma altura e têm a mesma energia potencial. O carrinho 2, no topo, tem energia potencial maior. Com atrito, a energia cinética na descida fica menor.}]
+    \draw[draw=figGray] (0,0) -- (8,0);
+    % subida e descida com a mesma inclinação (atan2(3.1*0.85, 2.8) ≈ 43.3 graus); 1 e 3 ficam em y = 1,85
+    \draw[line width=1.2pt] (0,0.3) -- (2.8,3.4) -- (4.6,3.4) -- (7.4,0.3);
+    \foreach \x/\y/\ang in {1.4/1.85/43.3,3.7/3.4/0,6.0/1.85/-43.3} {
+        \begin{scope}[shift={(\x,\y)},rotate=\ang]
+            \filldraw[fill=figWarm!15,rounded corners=2pt] (-0.38,0.16) rectangle (0.38,0.64);
+            \fill[figInk] (-0.23,0.1) circle (0.09);
+            \fill[figInk] (0.23,0.1) circle (0.09);
+        \end{scope}
+    }
+    \node[diag note,anchor=south east] at (1.15,2.7) {1: $E_p$ média};
+    \node[diag note,anchor=south] at (3.7,4.25) {2: $E_p$ alta};
+    \node[diag note,anchor=south west] at (6.25,2.7) {3: $E_p$ média};
+    \draw[diag flow,draw=figRed] (2.05,2.75) -- (2.65,3.35);
+    \draw[diag flow,draw=figRed] (4.75,3.35) -- (5.45,2.6);
+\end{tikzpicture}
+}
+\begin{center}\textit{Na mesma altura, $E_p$ é a mesma. No topo, $E_p$ é maior. Com atrito, a energia cinética na descida fica menor do que na subida.}\end{center}
+
+A segunda figura pode ser lida como um mesmo carrinho em três momentos, numa pista real, com atrito. Nas posições 1 e 3, ele está na mesma altura; por isso, tem a mesma energia potencial. Mesmo assim, na posição 3, depois de passar pelo topo, ele anda mais devagar do que na posição 1. No caminho, o atrito transformou parte da energia mecânica em calor nas rodas e na pista. Se não houvesse atrito nem resistência do ar, nos dois pontos ele teria a mesma velocidade.
+
+\subsection*{Exemplo}
+
+Uma bola de $1\,\mathrm{kg}$ cai de uma altura de $5\,\mathrm{m}$, partindo do repouso. Use $g=10\,\mathrm{m}/\mathrm{s}^2$ e despreze a resistência do ar.
+
+No início:
+
+\begin{equation}
+    E_p = mgh = 1 \cdot 10 \cdot 5 = 50\,\mathrm{J}
+\end{equation}
+
+Como ela parte do repouso, $E_c = 0$. A energia mecânica inicial é $50\,\mathrm{J}$.
+
+Pouco antes de tocar o chão, a altura é praticamente zero. Então a energia potencial é quase zero, e a energia cinética é aproximadamente $50\,\mathrm{J}$.
+
+Com essa energia, descobrimos a velocidade de chegada ao chão:
+
+\begin{equation}
+    \frac{m v^2}{2} = 50 \quad \Rightarrow \quad \frac{1 \cdot v^2}{2} = 50 \quad \Rightarrow \quad v^2 = 100 \quad \Rightarrow \quad v = 10\,\mathrm{m/s}
+\end{equation}
+
+O mesmo resultado sai da Equação de Torricelli, vista na Cinemática: $v^2 = 0^2 + 2 \cdot 10 \cdot 5 = 100$. Repare que, igualando diretamente $mgh = \frac{mv^2}{2}$, a massa $m$ aparece multiplicando dos dois lados e se cancela, deixando $v^2 = 2gh$. Por isso, mesmo sem informar a massa do objeto (se fosse $2\,\mathrm{kg}$, por exemplo), a velocidade de queda sem resistência do ar continua sendo $10\,\mathrm{m/s}$.
+
+\subsection*{Exemplo com mola}
+
+Um bloco de $2\,\mathrm{kg}$ é encostado em uma mola ideal de constante elástica $k = 800\,\mathrm{N/m}$, comprimida em $x = 0{,}5\,\mathrm{m}$ sobre uma pista horizontal sem atrito. A energia potencial elástica inicial é:
+
+\begin{equation}
+    E_p = \frac{k x^2}{2} = \frac{800 \cdot (0{,}5)^2}{2} = \frac{800 \cdot 0{,}25}{2} = 100\,\mathrm{J}
+\end{equation}
+
+Ao liberar o bloco, toda essa energia potencial vira energia cinética quando a mola volta ao comprimento natural:
+
+\begin{equation}
+    \frac{2 \cdot v^2}{2} = 100 \quad \Rightarrow \quad v^2 = 100 \quad \Rightarrow \quad v = 10\,\mathrm{m/s}
+\end{equation}
+
+\section{Forças dissipativas}
+
+Na vida real, quase sempre há atrito, resistência do ar, aquecimento, som ou deformação. Nesses casos, a energia mecânica pode diminuir, mas a energia total não desaparece. Ela é transformada em outras formas:
+
+\begin{equation}
+    E_{m,\text{inicial}} = E_{m,\text{final}} + E_{\text{dissipada}}
+\end{equation}
+
+Quando um ciclista freia, por exemplo, a energia cinética diminui. Parte dela vira aquecimento nos freios, nos pneus e no asfalto. Quando um ventilador funciona, parte da energia elétrica vira movimento do ar, mas parte também vira calor e som.
+
+Por exemplo, se um carrinho de $2\,\mathrm{kg}$ parte do repouso a $5\,\mathrm{m}$ de altura ($E_{m,\text{inicial}} = 2 \cdot 10 \cdot 5 = 100\,\mathrm{J}$) e chega à base da rampa com velocidade de $8\,\mathrm{m/s}$, sua energia cinética final é $E_{m,\text{final}} = \frac{2 \cdot 8^2}{2} = 64\,\mathrm{J}$. A diferença, $E_{\text{dissipada}} = 100 - 64 = 36\,\mathrm{J}$, foi dissipada em calor e som pelo atrito e pela resistência do ar.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c13:b01}
+\begin{enumerate}
+    \item Em uma queda livre ideal, o que acontece com a energia potencial gravitacional?
+    \item Em uma queda livre ideal, o que acontece com a energia cinética?
+    \item Por que a resistência do ar pode impedir a conservação da energia mecânica?
+    \item Em uma bicicleta freando, que transformação de energia acontece?
+    \item Uma pedra é abandonada a $20\,\mathrm{m}$ de altura. Despreze a resistência do ar e use $g=10\,\mathrm{m}/\mathrm{s}^2$. Pela conservação da energia mecânica, com que velocidade ela chega ao chão? A resposta depende da massa da pedra?
+    \item Um skatista de massa $50\,\mathrm{kg}$ parte do repouso do alto de uma rampa de $4\,\mathrm{m}$ de altura ($g = 10\,\mathrm{m/s^2}$). Ao chegar à base, sua energia cinética medida é $1600\,\mathrm{J}$. Quanta energia mecânica foi dissipada pelo atrito e pela resistência do ar na descida?
+    \item Uma mola de constante elástica $k = 200\,\mathrm{N/m}$ é comprimida em $0{,}2\,\mathrm{m}$ e empurra um carrinho de $0{,}5\,\mathrm{kg}$ sobre uma superfície horizontal sem atrito. Qual é a energia potencial elástica inicial e com que velocidade o carrinho sai da mola?
+\end{enumerate}
+\noindent\hyperref[gab:c13:b01]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item energia mecânica é $E_m = E_c + E_p$;
+    \item se apenas forças conservativas realizam trabalho, $E_m$ se conserva;
+    \item energia potencial pode se transformar em cinética e vice-versa;
+    \item forças dissipativas convertem energia mecânica em calor, som ou deformação;
+    \item a energia total não desaparece, mas muda de forma.
+\end{itemize}
+
+\chapter{Rendimento e uso responsável da energia}
+\label{cap:c14}
+
+\section{Energia útil e perdas}
+
+No capítulo anterior, vimos que forças conservativas, como a gravidade, apenas trocam energia entre as formas cinética e potencial. Quando um objeto sobe, ganha energia potencial. Quando desce, essa energia pode voltar a aparecer como energia cinética.
+
+Já uma \textbf{força dissipativa} transforma parte da energia mecânica em outras formas, principalmente energia térmica e som. O atrito e a resistência do ar são exemplos comuns.
+
+Em uma máquina real, a energia recebida quase nunca aparece totalmente na forma desejada. Um motor elétrico pode transformar energia elétrica em movimento, mas também aquece e produz som. Uma lâmpada transforma energia elétrica em luz, mas parte importante pode virar calor. Um fogão transforma energia química ou elétrica em energia térmica, mas nem todo calor chega ao alimento.
+
+Chamamos de \textbf{energia útil} a parcela que cumpre o objetivo principal do aparelho ou processo. Chamamos de \textbf{perdas} as parcelas que se espalham em formas que não eram o objetivo, embora a energia continue existindo.
+
+\begin{center}
+\cabecalhotabela
+\begin{tabular}{|p{0.22\linewidth}|p{0.39\linewidth}|p{0.29\linewidth}|}
+\hline
+\textbf{Sistema} & \textbf{Transformação principal} & \textbf{Outros efeitos} \\ \hline
+Lâmpada & energia elétrica em energia luminosa & energia térmica \\ \hline
+Motor elétrico & energia elétrica em energia cinética & energia térmica e sonora \\ \hline
+Chuveiro & energia elétrica em energia térmica da água & aquecimento do ambiente e dos fios \\ \hline
+Freio de bicicleta & energia cinética em energia térmica & som e desgaste dos componentes \\ \hline
+\end{tabular}
+\end{center}
+
+\section{Rendimento}
+
+O \textbf{rendimento} compara a energia útil obtida com a energia total recebida por um sistema. Ele é representado pela letra grega $\eta$ (lê-se ``eta'').
+
+\begin{equation}
+    \eta = \frac{E_{\text{útil}}}{E_{\text{total}}}
+\end{equation}
+
+Como a energia útil nunca é maior que a total, o rendimento é um número entre $0$ e $1$. Também é comum escrever em porcentagem:
+
+\begin{equation}
+    \eta(\%) = \frac{E_{\text{útil}}}{E_{\text{total}}}\cdot 100
+\end{equation}
+
+O rendimento depende do objetivo da conversão. Um chuveiro elétrico ou um aquecedor de água transforma quase toda a energia elétrica em calor; como o aquecimento é justamente o efeito desejado, o aproveitamento é alto. Em uma lâmpada, o mesmo calor é considerado perda, porque o objetivo é produzir luz.
+
+Motores de carro e usinas termelétricas são \textbf{máquinas térmicas}: produzem movimento a partir do calor da queima de um combustível. Elas precisam liberar parte desse calor para o ambiente, mais frio, para continuar funcionando. Essa liberação é uma exigência da segunda lei da Termodinâmica e acontece mesmo em uma máquina ideal, sem atrito. Por isso, o rendimento de uma máquina térmica é sempre menor que $100\%$. Atrito e outras perdas reduzem ainda mais o rendimento real. O capítulo de Termodinâmica explica esse limite.
+
+\diagrama[0.92]{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Fluxo de energia total entrando na máquina e saindo como energia útil e outras transformações chamadas de perdas para a finalidade considerada.}]
+    \node[diag box,minimum width=2.2cm,minimum height=1.5cm] (maq) at (3.5,1.8) {máquina};
+    \draw[diag flow,draw=figBlue] (0,1.8) -- (maq.west);
+    \node[diag note,text=figBlue,anchor=south] at (1.1,2.1) {$E_{\text{total}}$\\entrada};
+    \draw[diag flow,draw=figGreen] (maq.east) -- (7.3,1.8);
+    \node[diag note,text=figGreen,anchor=south] at (6,2.1) {$E_{\text{útil}}$\\saída desejada};
+    \draw[diag flow,draw=figRed] (maq.south) -- (3.5,-0.15) -- (6.8,-0.15);
+    \node[text=figRed,anchor=north] at (5.7,-0.35) {perdas};
+\end{tikzpicture}
+}
+\begin{center}
+\textit{Parte da energia vira o efeito desejado.}
+\end{center}
+
+\subsection*{Exemplo}
+
+Uma máquina recebe $1000\,\mathrm{J}$ de energia e entrega $350\,\mathrm{J}$ como energia útil.
+
+\begin{equation}
+    \eta = \frac{350}{1000}\cdot 100 = 35\%
+\end{equation}
+
+Isso não significa que os outros $650\,\mathrm{J}$ desapareceram. Eles foram transformados em formas que não eram o objetivo principal da máquina.
+
+\section{Energia no cotidiano e no ENEM}
+
+Questões sobre energia costumam misturar Física com leitura de informações reais: consumo elétrico, eficiência de motores, economia de combustível, segurança no trânsito, hidrelétricas, fontes renováveis e impactos ambientais.
+
+Nessas situações, a melhor estratégia é seguir o fluxo da energia. Pergunte de onde ela vem, por onde passa e em que formas aparece no final. Em uma hidrelétrica, por exemplo, a água em altura possui energia potencial gravitacional; ao descer, essa energia aparece como movimento; a turbina gira; o gerador produz energia elétrica.
+
+Há uma usina assim perto da Baixada Cuiabana: a Usina Hidrelétrica de Manso, no rio Manso, afluente do rio Cuiabá. Segundo a empresa que a opera, ela tem potência instalada de $210\,\mathrm{MW}$, distribuída em quatro unidades geradoras, e um reservatório de $427\,\mathrm{km^2}$. O reservatório foi planejado para usos múltiplos: além de gerar energia, ajuda a regular cheias e secas. Potência instalada é a potência máxima que os geradores podem fornecer juntos; a potência efetivamente fornecida pode ser menor, dependendo da disponibilidade de água e das condições de operação.
+
+O uso responsável da energia não significa apenas ``usar menos''. Também significa reduzir desperdícios, escolher equipamentos eficientes, planejar melhor o transporte, melhorar isolamento térmico e comparar impactos de diferentes fontes de energia.
+
+Ao ler uma questão, procure identificar:
+
+\begin{itemize}
+    \item qual energia entra no sistema;
+    \item qual transformação acontece;
+    \item qual parcela é útil;
+    \item quais perdas aparecem no processo.
+\end{itemize}
+
+Vale separar duas ideias que aparecem juntas nas questões. A \textbf{fonte} (ou o sistema) é de onde vem a energia: água represada, combustível, Sol, rede elétrica. A \textbf{forma} é como essa energia se apresenta durante o processo: energia potencial gravitacional, energia química, energia elétrica, energia térmica, entre outras. Dizer ``a água tem energia'' fica mais claro se dissermos que a água represada possui energia potencial gravitacional; dizer ``o combustível tem energia'' vira: o combustível armazena energia química.
+
+\diagrama[0.92]{
+\begin{tikzpicture}[x=1cm,y=1cm,alt={Tabela visual de sistemas, forma de energia de entrada e formas de saída: lâmpada, de elétrica para luminosa e térmica; hidrelétrica, de potencial gravitacional para elétrica e térmica; carro, de química para cinética e térmica.}]
+    \node[anchor=west,font=\sffamily\small\bfseries] at (0,3.8) {sistema};
+    \node[font=\sffamily\small\bfseries] at (4,3.8) {forma de entrada};
+    \node[font=\sffamily\small\bfseries] at (8,3.8) {formas de saída};
+    \foreach \y/\tit/\ent/\sai in {2.8/lâmpada/elétrica/luminosa + térmica,1.4/hidrelétrica/{potencial\\gravitacional}/elétrica + térmica,0/carro/química/cinética + térmica} {
+        \node[diag box,minimum width=2.2cm,minimum height=0.95cm] at (1.1,\y) {\tit};
+        \node[diag note,text=figBlue] at (4,\y) {\ent};
+        \draw[diag flow] (5.5,\y) -- (6.2,\y);
+        \node[diag note,text=figWarm] at (8,\y) {\sai};
+    }
+\end{tikzpicture}
+}
+\begin{center}\textit{Toda transformação de energia pode incluir perdas.}\end{center}
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c14:b01}
+\begin{enumerate}
+    \item Cite uma situação em que o atrito é útil.
+    \item Cite uma situação em que o atrito representa perda de energia mecânica.
+    \item Uma lâmpada recebe $60\,\mathrm{J}$ de energia elétrica e transforma $12\,\mathrm{J}$ em luz visível. Calcule o rendimento luminoso.
+    \item Explique, com suas palavras, por que economia de energia também envolve reduzir desperdícios.
+    \item Um aparelho tem rendimento de $80\%$. Isso significa que toda energia recebida virou energia útil? Explique.
+    \item Um aquecedor elétrico de água tem potência de $1100\,\mathrm{W}$ e funciona durante $5\,\mathrm{min}$. Como parte do calor aquece o recipiente e escapa para o ambiente, ele entrega $165\,\mathrm{kJ}$ como energia útil para a água. Organize os dados e calcule o rendimento desse aquecedor.
+    \begin{center}
+        \tabelaapresentacao
+\begin{tabular}{@{}p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth} p{0.17\linewidth}@{}}
+            a) $15\%$; & b) $33\%$; & c) $50\%$; & d) $67\%$; & e) $100\%$.
+        \end{tabular}
+    \end{center}
+    \item A Usina de Manso tem potência instalada de $210\,\mathrm{MW}$. No capítulo 1, vimos que Itaipu tem $14\,000\,\mathrm{MW}$. Quantas vezes, aproximadamente, a potência de Itaipu é maior que a de Manso?
+    \item Imagine que toda a potência de Manso, $210\,\mathrm{MW}$, fosse usada só em chuveiros de $5{,}5\,\mathrm{kW}$, sem perdas na transmissão. Quantos chuveiros poderiam funcionar ao mesmo tempo, aproximadamente? Converta as duas potências para a mesma unidade.
+\end{enumerate}
+\noindent\hyperref[gab:c14:b01]{Conferir o gabarito destas atividades.}
+
+
+\section*{Resumo do capítulo}
+
+\begin{itemize}
+    \item rendimento compara energia útil com energia total: $\eta = E_{\text{útil}}/E_{\text{total}}$;
+    \item perdas aparecem como calor, som, vibração ou deformação;
+    \item o rendimento depende do efeito desejado: um aquecedor aproveita bem a energia como calor; máquinas térmicas ficam abaixo de $100\%$;
+    \item economia de energia envolve reduzir desperdícios e escolher processos eficientes;
+    \item questões do ENEM costumam pedir o fluxo completo da energia em um sistema.
+\end{itemize}
+
+\section*{Resumo da parte}
+
+Trabalho é uma forma de transferir energia por meio de força e deslocamento. Potência mede a rapidez dessa transferência. A energia cinética está ligada ao movimento, e a energia potencial está ligada à posição ou à configuração do sistema. Em situações ideais, a energia mecânica se conserva. Em situações reais, forças dissipativas transformam parte da energia mecânica em calor, som e outras formas menos úteis para o movimento. O rendimento ajuda a comparar a energia útil com a energia total recebida.
+
+\subsection*{Atividades}
+
+\phantomsection\label{atv:c14:b02}
+\begin{enumerate}
+    \item Relacione trabalho, energia cinética, energia potencial e rendimento em uma frase.
+    \item Em uma queda livre ideal, por que a energia mecânica se conserva?
+    \item Cite um exemplo cotidiano em que parte da energia vira calor de forma indesejada.
+\end{enumerate}
+\noindent\hyperref[gab:c14:b02]{Conferir o gabarito destas atividades.}

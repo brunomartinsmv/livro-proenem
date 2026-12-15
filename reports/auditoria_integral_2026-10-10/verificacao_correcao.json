@@ -1,0 +1,240 @@
+{
+  "verificado_em": "2026-10-11T17:37:32.347568+00:00",
+  "head": "9447406b5ee9f87b6ffc37605d19df6e15e376b0",
+  "estado": "estado testado antes do commit das revisoes Grok e Gemini",
+  "inventario": [
+    {
+      "parte": "fundamentos",
+      "capitulos": 3,
+      "blocos": 5,
+      "atividades": 30,
+      "diagramas": 2,
+      "descricoes": 2
+    },
+    {
+      "parte": "mecanica",
+      "capitulos": 7,
+      "blocos": 13,
+      "atividades": 72,
+      "diagramas": 6,
+      "descricoes": 6
+    },
+    {
+      "parte": "energia",
+      "capitulos": 4,
+      "blocos": 5,
+      "atividades": 23,
+      "diagramas": 8,
+      "descricoes": 8
+    },
+    {
+      "parte": "gravitacao",
+      "capitulos": 3,
+      "blocos": 3,
+      "atividades": 10,
+      "diagramas": 1,
+      "descricoes": 1
+    },
+    {
+      "parte": "eletricidade_magnetismo",
+      "capitulos": 6,
+      "blocos": 6,
+      "atividades": 25,
+      "diagramas": 3,
+      "descricoes": 3
+    },
+    {
+      "parte": "ondas_optica_radiacao",
+      "capitulos": 4,
+      "blocos": 7,
+      "atividades": 35,
+      "diagramas": 12,
+      "descricoes": 12
+    },
+    {
+      "parte": "termologia",
+      "capitulos": 6,
+      "blocos": 7,
+      "atividades": 33,
+      "diagramas": 9,
+      "descricoes": 9
+    }
+  ],
+  "miolo": {
+    "blocos": 46,
+    "atividades": 228,
+    "respostas": 228,
+    "correspondencia_por_bloco": true
+  },
+  "fechamento": {
+    "questoes": 22,
+    "respostas": 22,
+    "repeticoes_oficiais": 4
+  },
+  "navegacao": {
+    "destinos_atividade": 46,
+    "destinos_resposta": 46,
+    "links_reciprocos": true,
+    "referencias_ausentes": []
+  },
+  "compilacao": {
+    "main": {
+      "erro_fatal": false,
+      "overfull": false,
+      "referencias_indefinidas": false,
+      "mathml_ausente": false,
+      "avisos_restantes": [
+        "Package babel Warning: Name 'brazil' is deprecated.",
+        "Class memoir Warning: \\settocpreprocessor is marked deprecated and will be",
+        "Class memoir Warning: The fancyhdr package is not recommended with memoir."
+      ]
+    },
+    "leitura_marcada": {
+      "erro_fatal": false,
+      "overfull": false,
+      "referencias_indefinidas": false,
+      "mathml_ausente": false,
+      "avisos_restantes": [
+        "Package babel Warning: Name 'brazil' is deprecated."
+      ]
+    }
+  },
+  "pdfs": [
+    {
+      "arquivo": "build/main.pdf",
+      "sha256": "39aaa8e093eff0f7e865ff1ce03c4f545b2d40384397ade88c96a351b39d1ef5",
+      "paginas": 188,
+      "tagged": "no",
+      "struct_tree_root": false,
+      "figuras_semanticas": 0,
+      "descricoes_alt": 0,
+      "formulas_semanticas": 0,
+      "cabecalhos_tabela": 0,
+      "tabelas_semanticas": 0,
+      "titulos_chapter": 0,
+      "titulos_section": 0,
+      "listas_enumerate": 0,
+      "listas_itemize": 0,
+      "mathml_presente": false,
+      "idioma_pt_BR": false,
+      "cabecalho_mapeado_H1": false
+    },
+    {
+      "arquivo": "build/leitura_marcada.pdf",
+      "sha256": "3639e9ad25ce0edee0971916c15dec02c479eca753e11544835431e17820e177",
+      "paginas": 176,
+      "tagged": "yes",
+      "struct_tree_root": true,
+      "figuras_semanticas": 41,
+      "descricoes_alt": 41,
+      "formulas_semanticas": 1101,
+      "cabecalhos_tabela": 90,
+      "tabelas_semanticas": 46,
+      "titulos_chapter": 41,
+      "titulos_section": 183,
+      "listas_enumerate": 101,
+      "listas_itemize": 126,
+      "mathml_presente": true,
+      "idioma_pt_BR": true,
+      "cabecalho_mapeado_H1": true,
+      "tabelas_de_dados": 31,
+      "tabelas_de_apresentacao": 15
+    }
+  ],
+  "historicos_e_classe_preservados": [
+    "src/capitulos/cinematica.tex",
+    "src/capitulos/ondulatoria.tex",
+    "src/classes/abntex2UFMT.cls"
+  ],
+  "revisao_visual": {
+    "impressao": "188 paginas em folhas de contato; ampliacao de 13 paginas de recursos novos e tabelas",
+    "marcada": "8 paginas selecionadas renderizadas, incluindo grafico, circuitos, optica, termologia, gabarito e cobertura",
+    "cortes_ou_sobreposicoes_observados": false,
+    "leitor_de_tela": false,
+    "certificacao_pdf_ua": false,
+    "prova_impressa": false,
+    "teste_pr": "Reinspecionadas 8 páginas após os ajustes finais, incluindo as tabelas e os títulos da versão marcada",
+    "pos_revisoes": {
+      "impressao": [
+        22,
+        62,
+        104
+      ],
+      "marcada": [
+        20,
+        58,
+        99
+      ],
+      "cortes_ou_sobreposicoes_observados": false
+    }
+  },
+  "fontes_sha256": {
+    "latexmkrc": "847e065ae796d46db8d9d69f6677774a9c96490451a54bd4a94717042d19032b",
+    "src/acessibilidade.tex": "d9f5127508f64708c5ad1b9d34e339c19011b13bf6d829059286b60cf4f1c9f2",
+    "src/capitulos/cinematica.tex": "60291a4fa4e80043b949d26aabbf77c18854e0dbaeed5c4cbcbe83c18942a534",
+    "src/capitulos/ondulatoria.tex": "029a9386f72881539e5daa551335e37ad10fb3be2f9b7dba0c4cc0a664c8a18b",
+    "src/classes/abntex2UFMT.cls": "04c56dcc95686fac3367cca31d186c399bb8e5ef4e3b690ae4084c59886c1a47",
+    "src/conteudo.tex": "13fc692f4fae83f30b5798645c4f6d2002aa2f0985200dbb3875bad3a820e3f1",
+    "src/figuras/estilo.tex": "816fb6b8ab301c0302512cccdc4056b11e45235deb360c7b03cc8c909e85d184",
+    "src/leitura_marcada.tex": "2b3a75c7b5845db0954b8626bc058dbc4fa5b3875407d195a98f351a33b9cdd4",
+    "src/main.tex": "1b0d2d916d659caf0503f7f921eb21f98f42447d11784a79096aa135cc46b8c3",
+    "src/partes/eletricidade_magnetismo.tex": "c11d64d6f0edf3b6f252a834af5306588ae8ab9c2fa3b99a0e90acc51184e3f2",
+    "src/partes/energia.tex": "02cff3065ebb2989b301382ae316f663aa03f23bc2373b9bcdd1053f47a99766",
+    "src/partes/fechamento.tex": "8ef7c3d1f5a766dcefae898189fed274e96a0f0ab48401788943432fe246ec50",
+    "src/partes/fundamentos.tex": "74247fd5bde8011caf4e04fcb158fd9c94780e5013321ecca0a5d01479e36a31",
+    "src/partes/gabarito_miolo_atividades.tex": "f08f1d5ac63a8a3bc355884d8aa62e673f968b17d34ff932064d8a4ff4b7c3a2",
+    "src/partes/gravitacao.tex": "92ab130ed51b26e32360408524766153925c5cc65121a3f920b906bf8b79e504",
+    "src/partes/mecanica.tex": "838c91d27afd079e268483bc9941d3ef21e9d9115915cec8f8a6c96f4c1ab79e",
+    "src/partes/ondas_optica_radiacao.tex": "e89006edabe60363e9540d61f10a3066e0c6e0c2043dc1ef0074b969ff9d81e1",
+    "src/partes/termologia.tex": "919997a321ef414e8cfd8ce5c9138630b03bb1efe8217e6d0f9282ccf69a4c23",
+    "src/pre-textuais/agradecimentos.tex": "67034d7f7c2bc215d47ddec865aa5c58886b4e0cf6868ae3190296f37b8da323",
+    "src/pre-textuais/capa.tex": "23d3e150b3fb6377afa9dec51f9b2c0ada7a36ce1c6fd6f141f4ad9fccf4d406",
+    "src/pre-textuais/contracapa.tex": "2054325e979fd79b309a129d5d6587f0deaeb0611dd39ed749162d8c2408adf0",
+    "src/pre-textuais/direitos-autorais.tex": "c4ab34e102a5bdf749cb4ca5a24eeaa0e012cef25be5863b90c81ac534fccd0d",
+    "src/pre-textuais/prefacio.tex": "48b70aa7402a3a214e5b27bd5c39fefbb9877a12aa1b89626ff0bf3dfec3538a",
+    "reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py": "5d23486974f0b87ae241190975d2db04a983d85a89c46911ae0ac64f70a2daba"
+  },
+  "git_diff_check": true,
+  "artefatos_gerados_rastreados": false,
+  "compilacao_comandos": [
+    "latexmk -pdf src/main.tex",
+    "latexmk -lualatex src/leitura_marcada.tex"
+  ],
+  "logs_compilacao": [
+    "build/revisoes_grok_gemini_2026_10_11/main_final.log",
+    "build/revisoes_grok_gemini_2026_10_11/marcada_final.log"
+  ],
+  "revisoes_externas": {
+    "grok": "Cursor / Grok 4.7",
+    "gemini": "Antigravity / Gemini 3.8 Flash (High)",
+    "head_analisado": "26bdc83579f4634cb0be2edf02d2b73f1e857a4c",
+    "base_integracao": "9447406b5ee9f87b6ffc37605d19df6e15e376b0",
+    "correcoes": "papel das tabelas, unidades, versao latex-lab e cobertura do teste",
+    "regressoes_detectadas": [
+      {
+        "caso": "pdf_anterior",
+        "codigo": 1,
+        "erro_esperado": "Tabela com cabeçalhos marcada como apresentação",
+        "detectado": true
+      },
+      {
+        "caso": "linhas_invertidas",
+        "codigo": 1,
+        "erro_esperado": "Linhas de tabela invertidas",
+        "detectado": true
+      },
+      {
+        "caso": "sem_cabecalho",
+        "codigo": 1,
+        "erro_esperado": "Tabela de dados sem cabeçalho",
+        "detectado": true
+      },
+      {
+        "caso": "sem_titulos",
+        "codigo": 1,
+        "erro_esperado": "Capítulos ausentes ou fora de ordem",
+        "detectado": true
+      }
+    ]
+  }
+}

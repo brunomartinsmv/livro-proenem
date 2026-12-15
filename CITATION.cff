@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "Se utilizar ou referenciar esta apostila, cite-a usando os metadados abaixo."
+type: dataset
+title: "Física Básica: Apostila de apoio ao PRÓ-ENEM"
+abstract: "Apostila didática de Física Básica desenvolvida no âmbito do Projeto de Extensão PRÓ-ENEM (Curso de Física - Licenciatura, Universidade Federal de Mato Grosso - UFMT) para apoiar estudantes de escolas públicas da Baixada Cuiabana na preparação para o ENEM."
+version: "1.0.0"
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/brunomartinsmv/livro-proenem"
+url: "https://github.com/brunomartinsmv/livro-proenem"
+keywords:
+  - "Física"
+  - "ENEM"
+  - "PRÓ-ENEM"
+  - "UFMT"
+  - "ensino médio"
+  - "material didático"
+authors:
+  - given-names: "Bruno"
+    family-names: "Martins Mendes Vieira"
+    affiliation: "Projeto de Extensão PRÓ-ENEM, Curso de Física - Licenciatura, Universidade Federal de Mato Grosso (UFMT)"
+  - given-names: "Gustavo"
+    family-names: "Costa Queiroz"
+    affiliation: "Projeto de Extensão PRÓ-ENEM, Curso de Física - Licenciatura, Universidade Federal de Mato Grosso (UFMT)"
+  - given-names: "Hilton Elpídio"
+    family-names: "Pereira Cardoso"
+    affiliation: "Projeto de Extensão PRÓ-ENEM, Curso de Física - Licenciatura, Universidade Federal de Mato Grosso (UFMT)"
+preferred-citation:
+  type: book
+  title: "Física Básica: Apostila de apoio ao PRÓ-ENEM"
+  authors:
+    - given-names: "Bruno"
+      family-names: "Martins Mendes Vieira"
+      affiliation: "Projeto de Extensão PRÓ-ENEM, Curso de Física - Licenciatura, Universidade Federal de Mato Grosso (UFMT)"
+    - given-names: "Gustavo"
+      family-names: "Costa Queiroz"
+      affiliation: "Projeto de Extensão PRÓ-ENEM, Curso de Física - Licenciatura, Universidade Federal de Mato Grosso (UFMT)"
+    - given-names: "Hilton Elpídio"
+      family-names: "Pereira Cardoso"
+      affiliation: "Projeto de Extensão PRÓ-ENEM, Curso de Física - Licenciatura, Universidade Federal de Mato Grosso (UFMT)"
+  publisher:
+    name: "Projeto de Extensão PRÓ-ENEM, Universidade Federal de Mato Grosso (UFMT)"
+    city: "Cuiabá"
+    region: "MT"
+    country: "BR"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/brunomartinsmv/livro-proenem"
