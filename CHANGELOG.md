@@ -7,6 +7,10 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Added
+
+- Add static GitHub Pages landing page (`site/index.html`, `site/styles.css`, `site/script.js`, `site/assets/`) with direct links to the latest Release PDFs (`main.pdf` and `leitura_marcada.pdf`), citation snippets (ABNT and BibTeX), authors and CC BY-NC-ND 4.0 license details, plus deployment workflow (`.github/workflows/publicar-pages.yml`).
+
 ## [1.0.0] - 2026-12-15
 
 ### Added
