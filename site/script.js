@@ -1,50 +1,127 @@
 (() => {
-  const notebooks = Array.from(document.querySelectorAll('[data-notebook]'));
-  const prevBtn = document.querySelector('[data-nb-prev]');
-  const nextBtn = document.querySelector('[data-nb-next]');
-  const captionEl = document.querySelector('[data-nb-caption]');
+  /* Acordeao exclusivo com animacao suave (respeita prefers-reduced-motion) */
+  const accordion = document.querySelector('[data-accordion]');
+  if (accordion) {
+    const items = Array.from(accordion.querySelectorAll('details.acc-item'));
+    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const animations = new WeakMap();
+    const easing = 'cubic-bezier(0.22, 1, 0.36, 1)';
 
-  const descriptions = [
-    ['Mecânica (Partes 1 e 2): ', 'unidades, gráficos, vetores, cinemática, leis de Newton, polias, torque e hidrostática.'],
-    ['Energia e Gravitação (Partes 3 e 4): ', 'trabalho, potência, conservação de energia, rendimento, leis de Kepler, marés e Universo.'],
-    ['Física Básica (obra completa): ', '8 partes, 38 capítulos, guia de uso, simulado ENEM autoral e gabarito comentado.'],
-    ['Eletricidade e Magnetismo (Parte 5): ', 'carga, potencial, lei de Ohm, circuitos, consumo elétrico, segurança e indução.'],
-    ['Ondas, Óptica e Calor (Partes 6 e 7): ', 'som, espelhos, refração, radiação, calorimetria, gases, máquinas térmicas e clima.']
-  ];
+    const readOpacity = (el, fallback) => {
+      const parsed = parseFloat(getComputedStyle(el).opacity);
+      return Number.isNaN(parsed) ? fallback : parsed;
+    };
 
-  let current = 2;
+    const cancelCurrent = (details) => {
+      const running = animations.get(details);
+      if (running) {
+        running.cancel();
+        animations.delete(details);
+      }
+    };
 
-  function selectNotebook(index) {
-    current = (index + notebooks.length) % notebooks.length;
-    notebooks.forEach((btn, i) => {
-      const active = i === current;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    const closeItem = (details) => {
+      if (!details.open) return;
+      const panel = details.querySelector('.acc-panel');
+      if (!panel || motionQuery.matches || typeof panel.animate !== 'function') {
+        details.classList.remove('is-closing');
+        details.open = false;
+        return;
+      }
+
+      const startHeight = panel.getBoundingClientRect().height;
+      const startOpacity = readOpacity(panel, 1);
+      cancelCurrent(details);
+      details.classList.add('is-closing');
+
+      const anim = panel.animate(
+        [
+          { height: `${startHeight}px`, opacity: startOpacity },
+          { height: '0px', opacity: 0 },
+        ],
+        { duration: 240, easing }
+      );
+      animations.set(details, anim);
+
+      anim.onfinish = () => {
+        details.open = false;
+        details.classList.remove('is-closing');
+        animations.delete(details);
+      };
+      anim.oncancel = () => {
+        details.classList.remove('is-closing');
+      };
+    };
+
+    const openItem = (details) => {
+      const panel = details.querySelector('.acc-panel');
+      if (!panel || motionQuery.matches || typeof panel.animate !== 'function') {
+        details.classList.remove('is-closing');
+        details.open = true;
+        return;
+      }
+
+      const startHeight = details.open ? panel.getBoundingClientRect().height : 0;
+      const startOpacity = details.open ? readOpacity(panel, 0) : 0;
+      cancelCurrent(details);
+      details.classList.remove('is-closing');
+      details.open = true;
+
+      const endHeight = panel.scrollHeight;
+      const anim = panel.animate(
+        [
+          { height: `${startHeight}px`, opacity: startOpacity },
+          { height: `${endHeight}px`, opacity: 1 },
+        ],
+        { duration: 280, easing }
+      );
+      animations.set(details, anim);
+
+      anim.onfinish = () => {
+        animations.delete(details);
+      };
+    };
+
+    items.forEach((details) => {
+      /* Remove o agrupamento nativo para permitir animar o fechamento do item anterior */
+      details.removeAttribute('name');
+      const summary = details.querySelector('summary');
+      if (!summary) return;
+
+      summary.addEventListener('click', (event) => {
+        event.preventDefault();
+        const isClosing = details.classList.contains('is-closing');
+        if (details.open && !isClosing) {
+          closeItem(details);
+          return;
+        }
+        items.forEach((other) => {
+          if (other !== details && other.open) {
+            closeItem(other);
+          }
+        });
+        openItem(details);
+      });
+
+      /* Mantem exclusividade se o proprio navegador abrir um item (ex.: busca Ctrl+F) */
+      details.addEventListener('toggle', () => {
+        if (!details.open) return;
+        items.forEach((other) => {
+          if (other !== details && other.open && !other.classList.contains('is-closing')) {
+            closeItem(other);
+          }
+        });
+      });
     });
-    if (captionEl) {
-      const [lead, body] = descriptions[current];
-      const strong = document.createElement('strong');
-      strong.textContent = lead;
-      captionEl.replaceChildren(strong, document.createTextNode(body));
-    }
   }
 
-  notebooks.forEach((btn, index) => {
-    btn.addEventListener('click', () => selectNotebook(index));
-  });
-
-  if (prevBtn) {
-    prevBtn.addEventListener('click', () => selectNotebook(current - 1));
-  }
-
-  if (nextBtn) {
-    nextBtn.addEventListener('click', () => selectNotebook(current + 1));
-  }
-
-  // Botao de copiar citacao (sem dependencias nem rastreamento)
+  /* Botao de copiar citacao (ABNT e BibTeX) */
   const statusEl = document.querySelector('[data-copy-status]');
+
   document.querySelectorAll('[data-copy-target]').forEach((button) => {
     const originalText = button.textContent;
+    let resetTimer = null;
+
     button.addEventListener('click', async () => {
       const targetId = button.getAttribute('data-copy-target');
       const target = targetId ? document.getElementById(targetId) : null;
@@ -80,12 +157,19 @@
 
       button.textContent = copied ? 'Copiado' : 'Selecione o texto';
       if (statusEl) {
-        statusEl.textContent = copied
-          ? 'Citação copiada para a área de transferência.'
-          : 'Não foi possível copiar automaticamente. Selecione o texto manualmente.';
+        statusEl.textContent = '';
+        window.requestAnimationFrame(() => {
+          statusEl.textContent = copied
+            ? 'Citação copiada para a área de transferência.'
+            : 'Não foi possível copiar automaticamente. Selecione o texto manualmente.';
+        });
       }
-      window.setTimeout(() => {
+      if (resetTimer) {
+        window.clearTimeout(resetTimer);
+      }
+      resetTimer = window.setTimeout(() => {
         button.textContent = originalText;
+        resetTimer = null;
       }, 2000);
     });
   });
