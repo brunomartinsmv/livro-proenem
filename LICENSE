@@ -20,7 +20,7 @@ A licença CC BY-NC-ND 4.0 acima não se aplica aos materiais de terceiros lista
    Derivada de `abntex2.cls` (v-1.9.7, Copyright 2012-2018 by abnTeX2 group, https://www.abntex.net.br/), distribuída sob a LaTeX Project Public License (LPPL), versão 1.3 ou posterior (http://www.latex-project.org/lppl.txt).
 
 2. Identidade visual e logos do PRÓ-ENEM
-   Os arquivos `assets/logo-proenem.svg`, `assets/logo-proenem-claro.svg` e `src/figuras/logo-proenem-claro.png` representam a marca do Projeto de Extensão PRÓ-ENEM (UFMT) e permanecem reservados à identificação institucional do projeto, não podendo ser reutilizados de forma independente ou que sugira endosso sem autorização prévia.
+   Os arquivos `assets/logo-proenem.svg`, `assets/logo-proenem-claro.svg`, `site/assets/logo-proenem-claro.svg` e `src/figuras/logo-proenem-claro.png` representam a marca do Projeto de Extensão PRÓ-ENEM (UFMT) e permanecem reservados à identificação institucional do projeto, não podendo ser reutilizados de forma independente ou que sugira endosso sem autorização prévia.
 
 3. Materiais de terceiros citados e adaptados no Capítulo 38 ("Fontes e rastreabilidade", `src/partes/fechamento.tex`)
    Incluem questões adaptadas de provas oficiais do ENEM (Inep) e da PUC-Rio, dados públicos do INMET e da operadora da UHE Manso, valores tabulados da OpenStax, paleta e orientações visuais adaptadas do projeto `figures4papers`, além da citação curta do filme *O Conde de Monte Cristo* (2002) reproduzida no prefácio para fins didáticos sob a limitação do art. 46, III, da Lei nº 9.610/1998. Para reutilizar qualquer desses materiais, consulte os termos da fonte original e as exceções legais aplicáveis.

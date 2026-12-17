@@ -15,6 +15,8 @@
     const cancelCurrent = (details) => {
       const running = animations.get(details);
       if (running) {
+        running.onfinish = null;
+        running.oncancel = null;
         running.cancel();
         animations.delete(details);
       }
@@ -44,12 +46,15 @@
       animations.set(details, anim);
 
       anim.onfinish = () => {
+        if (animations.get(details) !== anim) return;
         details.open = false;
         details.classList.remove('is-closing');
         animations.delete(details);
       };
       anim.oncancel = () => {
+        if (animations.get(details) !== anim) return;
         details.classList.remove('is-closing');
+        animations.delete(details);
       };
     };
 
@@ -78,6 +83,7 @@
       animations.set(details, anim);
 
       anim.onfinish = () => {
+        if (animations.get(details) !== anim) return;
         animations.delete(details);
       };
     };
@@ -96,7 +102,7 @@
           return;
         }
         items.forEach((other) => {
-          if (other !== details && other.open) {
+          if (other !== details && other.open && !other.classList.contains('is-closing')) {
             closeItem(other);
           }
         });
@@ -144,6 +150,8 @@
         area.value = text;
         area.setAttribute('readonly', '');
         area.style.position = 'fixed';
+        area.style.top = '0';
+        area.style.left = '0';
         area.style.opacity = '0';
         document.body.appendChild(area);
         area.select();
@@ -153,6 +161,7 @@
           copied = false;
         }
         document.body.removeChild(area);
+        button.focus({ preventScroll: true });
       }
 
       button.textContent = copied ? 'Copiado' : 'Selecione o texto';
