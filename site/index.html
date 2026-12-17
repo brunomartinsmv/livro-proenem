@@ -11,8 +11,7 @@
   <meta property="og:title" content="Física Básica, por PRÓ-ENEM UFMT">
   <meta property="og:description" content="Física do zero, com 369 atividades com resposta comentada. Material gratuito do cursinho popular PRÓ-ENEM (UFMT) para estudantes de escolas públicas da Baixada Cuiabana.">
   <meta property="og:url" content="https://brunomartinsmv.github.io/livro-proenem/">
-  <meta property="og:image" content="https://brunomartinsmv.github.io/livro-proenem/assets/cadernos-fisica.jpg">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="./assets/logo-proenem-claro.svg">
   <link rel="stylesheet" href="./styles.css">
   <script src="./script.js" defer></script>
@@ -46,21 +45,10 @@
           </a>
           <p class="hero-file-meta">PDF gratuito · 276 páginas · 1,1 MB</p>
         </div>
-
-        <figure class="books-hero-visual">
-          <img
-            src="./assets/cadernos-fisica.jpg"
-            alt="Ilustração de cinco livros representando áreas da Física: Energia, Termologia, Mecânica, Eletricidade e Ondas e Óptica"
-            width="1296"
-            height="600"
-            fetchpriority="high"
-            class="books-fan-img"
-          >
-        </figure>
       </div>
     </section>
 
-    <section id="dentro" class="section section-surface section-top-rule" aria-labelledby="dentro-titulo">
+    <section id="dentro" class="section" aria-labelledby="dentro-titulo">
       <div class="container asymmetric-layout">
         <div class="asymmetric-left">
           <h2 id="dentro-titulo" class="section-title">Primeiro o fenômeno, depois a fórmula</h2>
@@ -274,7 +262,7 @@
       </div>
     </section>
 
-    <section id="edicoes" class="section section-paper" aria-labelledby="edicoes-titulo">
+    <section id="edicoes" class="section" aria-labelledby="edicoes-titulo">
       <div class="container asymmetric-layout">
         <div class="asymmetric-left">
           <h2 id="edicoes-titulo" class="section-title">Edição acessível e impressão</h2>
@@ -313,7 +301,7 @@
       </div>
     </section>
 
-    <section id="citar" class="section section-surface" aria-labelledby="citar-titulo">
+    <section id="citar" class="section" aria-labelledby="citar-titulo">
       <div class="container asymmetric-layout">
         <div class="asymmetric-left">
           <h2 id="citar-titulo" class="section-title">Como citar</h2>
@@ -352,7 +340,7 @@
       </div>
     </section>
 
-    <section id="licenca" class="section section-paper" aria-labelledby="licenca-titulo">
+    <section id="licenca" class="section" aria-labelledby="licenca-titulo">
       <div class="container asymmetric-layout">
         <div class="asymmetric-left">
           <h2 id="licenca-titulo" class="section-title">Autores e licença</h2>
@@ -362,7 +350,7 @@
             <li>Hilton Elpídio Pereira Cardoso</li>
           </ul>
           <p class="section-copy">
-            Projeto de Extensão PRÓ-ENEM (<a href="https://www.instagram.com/proenemufmt_/">Instagram do PRÓ-ENEM</a>), Curso de Física (Licenciatura), Universidade Federal de Mato Grosso (UFMT), Cuiabá.
+            Projeto de Extensão PRÓ-ENEM, Curso de Física (Licenciatura), Universidade Federal de Mato Grosso (UFMT), Cuiabá.
           </p>
         </div>
 
@@ -385,17 +373,23 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="./assets/logo-proenem-claro.svg" alt="" width="32" height="32">
-        <span>Física Básica, PRÓ-ENEM UFMT</span>
+      <div class="footer-marks">
+        <img src="./assets/logo-proenem-claro.svg" alt="PRÓ-ENEM UFMT" width="54" height="54" class="footer-logo">
+        <span class="footer-sep" aria-hidden="true"></span>
+        <a class="social-link" href="https://www.instagram.com/proenemufmt_/" aria-label="Instagram do PRÓ-ENEM UFMT" title="Instagram do PRÓ-ENEM UFMT">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="17.5" cy="6.5" r="1.15" fill="currentColor"/>
+          </svg>
+        </a>
       </div>
-      <ul class="footer-links">
-        <li><a href="https://github.com/brunomartinsmv/livro-proenem">GitHub</a></li>
-        <li><a href="https://github.com/brunomartinsmv/livro-proenem/releases">Versões</a></li>
-        <li><a href="https://github.com/brunomartinsmv/livro-proenem/blob/main/LICENSE">Licença</a></li>
-        <li><a href="https://github.com/brunomartinsmv/livro-proenem/blob/main/CITATION.cff">CITATION.cff</a></li>
-        <li><a href="#topo">Voltar ao topo</a></li>
-      </ul>
+      <a class="footer-top" href="#topo">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
+          <path d="M8 12.5V3.5m0 0L4.25 7.25M8 3.5l3.75 3.75" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Voltar ao topo</span>
+      </a>
     </div>
   </footer>
 </body>

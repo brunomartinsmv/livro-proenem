@@ -43,6 +43,8 @@ body {
   line-height: 1.65;
   color: var(--ink);
   background-color: var(--paper);
+  background-image: radial-gradient(var(--dot) 1.15px, transparent 1.15px);
+  background-size: 22px 22px;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -95,12 +97,9 @@ a {
   margin-inline: auto;
 }
 
-/* Hero em papel pontilhado de caderno abrindo direto no titulo e nos 5 livros */
+/* Hero tipografico em papel pontilhado continuo */
 .hero {
-  background-color: var(--paper);
-  background-image: radial-gradient(var(--dot) 1.15px, transparent 1.15px);
-  background-size: 22px 22px;
-  padding: clamp(3.75rem, 8.5vw, 6.25rem) 0 clamp(2.5rem, 5vw, 4rem);
+  padding: clamp(5rem, 11vw, 8.5rem) 0 clamp(4.5rem, 9.5vw, 7.5rem);
   overflow: clip;
 }
 
@@ -163,7 +162,7 @@ a {
   flex-direction: column;
   align-items: center;
   gap: 0.7rem;
-  margin-bottom: clamp(2.1rem, 4.5vw, 3.1rem);
+  margin-bottom: 0;
 }
 
 .hero-file-meta {
@@ -230,34 +229,19 @@ a {
   transform: none;
 }
 
-/* Visual dos 5 livros em leque fundido ao papel */
-.books-hero-visual {
-  margin: 0 auto;
-  max-width: 60rem;
-}
-
-.books-fan-img {
-  width: 100%;
-  height: auto;
-  margin-inline: auto;
-  mix-blend-mode: multiply;
-}
-
-/* Secoes */
+/* Secoes sobre o mesmo papel pontilhado continuo */
 .section {
-  padding-block: clamp(3.75rem, 7.5vw, 5.75rem);
+  padding-block: 0 clamp(3.75rem, 7.5vw, 5.5rem);
 }
 
-.section-paper {
-  background-color: var(--paper);
-}
-
-.section-surface {
-  background-color: var(--surface);
-}
-
-.section-top-rule {
+.section > .container {
+  padding-top: clamp(3.5rem, 7vw, 5.25rem);
   border-top: 1px solid var(--rule);
+}
+
+#dentro > .container {
+  padding-top: clamp(1.25rem, 3vw, 2.25rem);
+  border-top: 0;
 }
 
 .section-title {
@@ -616,7 +600,6 @@ a {
 
 /* Rodape minimalista */
 .site-footer {
-  background-color: var(--paper);
   padding-block: 0 2.5rem;
   font-size: var(--text-sm);
   color: var(--ink-muted);
@@ -632,32 +615,55 @@ a {
   border-top: 1px solid var(--rule);
 }
 
-.footer-brand {
+.footer-marks {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: var(--text-base);
+  gap: 0.9rem;
+}
+
+.footer-logo {
+  width: 3.375rem;
+  height: 3.375rem;
+  mix-blend-mode: multiply;
+}
+
+.footer-sep {
+  width: 1px;
+  height: 1.5rem;
+  background-color: var(--rule);
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background-color: #ffffff;
   color: var(--navy);
   text-decoration: none;
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease);
 }
 
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.4rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.social-link:hover {
+  background-color: var(--surface);
+  border-color: var(--teal);
+  color: var(--teal);
 }
 
-.footer-links a {
+.footer-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   text-decoration: none;
   color: var(--ink-muted);
+  font-weight: 500;
+  transition: color 180ms var(--ease);
 }
 
-.footer-links a:hover {
+.footer-top:hover {
   color: var(--navy);
   text-decoration: underline;
   text-underline-offset: 0.25em;
