@@ -9,7 +9,11 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ### Added
 
-- Add static GitHub Pages landing page (`site/index.html`, `site/styles.css`, `site/script.js`, `site/assets/`) with direct links to the latest Release PDFs (`main.pdf` and `leitura_marcada.pdf`), animated 8-part overview accordion, accessible/print guidance, citation snippets (ABNT and BibTeX), Open Graph metadata, authors and CC BY-NC-ND 4.0 license details, plus deployment workflow (`.github/workflows/publicar-pages.yml`).
+- Add static GitHub Pages landing page (`site/index.html`, `site/styles.css`, `site/script.js`, `site/assets/`) with direct link to the latest Release main PDF (`main.pdf`), animated 8-part accordion listing all 38 numbered chapters, accessible-edition status ("Em breve" pending manual screen-reader validation) and print guidance, citation snippets (ABNT and BibTeX), Open Graph metadata, authors and CC BY-NC-ND 4.0 license details, plus deployment workflow (`.github/workflows/publicar-pages.yml`).
+
+### Changed
+
+- Align `CITATION.cff` author `family-names` (`Vieira`, `Queiroz`, `Cardoso`) with the ABNT citation convention.
 
 ## [1.0.0] - 2026-12-15
 
