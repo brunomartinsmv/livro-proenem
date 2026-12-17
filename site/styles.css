@@ -100,7 +100,12 @@ a {
 
 /* Hero tipografico em papel pontilhado continuo */
 .hero {
-  padding: clamp(5rem, 11vw, 8.5rem) 0 clamp(4.5rem, 9.5vw, 7.5rem);
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(3rem, 7vw, 5.5rem) 0;
   overflow: clip;
 }
 
