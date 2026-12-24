@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.instagram.com/proenemufmt_/?hl=en">
+  <a href="https://www.instagram.com/proenemufmt_/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/logo-proenem.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/logo-proenem-claro.svg">
@@ -10,7 +10,7 @@
 
 # Física Básica — Apostila do PRÓ-ENEM
 
-Apostila de **Física Básica**, material didático desenvolvido no âmbito do [**Projeto de Extensão PRÓ-ENEM**](https://www.instagram.com/proenemufmt_/?hl=en) (Curso de Física – Licenciatura, Universidade Federal de Mato Grosso — UFMT).
+Apostila de **Física Básica**, material didático desenvolvido no âmbito do [**Projeto de Extensão PRÓ-ENEM**](https://www.instagram.com/proenemufmt_/) (Curso de Física – Licenciatura, Universidade Federal de Mato Grosso — UFMT).
 
 O **PRÓ-ENEM** é um cursinho popular vinculado à universidade que apoia estudantes de escolas públicas da Baixada Cuiabana na preparação para o Exame Nacional do Ensino Médio (ENEM), contribuindo para ampliar o acesso ao ensino superior.
 
