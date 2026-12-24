@@ -6,5 +6,8 @@
 - [`partes/`](partes/) reúne o miolo oficial, organizado por áreas. Edite aqui o texto didático.
 - [`pre-textuais/`](pre-textuais/) reúne a capa, o prefácio e as demais páginas introdutórias.
 - [`capitulos/`](capitulos/) é um acervo histórico de leitura.
+- [`acessibilidade.tex`](acessibilidade.tex) define os comandos auxiliares de marcação de tabelas e de descrição de figuras.
+- [`classes/`](classes/) guarda a classe LaTeX local (`abntex2UFMT.cls`) usada pela edição de impressão.
+- [`figuras/`](figuras/) reúne o estilo compartilhado dos diagramas TikZ (`estilo.tex`) e as imagens usadas na apostila.
 
 O sumário mostra partes, capítulos e seções. Os comandos de compilação das duas edições estão no [README principal](../README.md#como-compilar).
