@@ -380,22 +380,24 @@ A resistência é medida em \textbf{ohm}, representado por $\Omega$ (ômega). Um
 
 \subsection{Segunda lei de Ohm: resistividade}
 
-A relação entre a resistência de um fio, o material de que ele é feito, seu comprimento e sua grossura pode ser resumida em uma fórmula chamada \textbf{Segunda Lei de Ohm}:
+Imagine dois fios de mesmo comprimento e mesma grossura: um de cobre, usado nas instalações de uma casa, e outro de níquel-cromo, usado na resistência de um chuveiro. Mesmo com as mesmas dimensões, o fio de níquel-cromo dificulta muito mais a passagem da corrente. Além disso, para um mesmo material, dobrar o comprimento dobra a resistência, enquanto dobrar a área do corte (um fio mais grosso) reduz a resistência à metade.
+
+Para relacionar essas grandezas, usamos quatro símbolos:
+
+\begin{itemize}
+    \item $R$ é a resistência elétrica do fio, em ohms ($\Omega$);
+    \item $\rho$ (letra grega ``rô'') é a \textbf{resistividade} do material, em ohm vezes metro ($\Omega\cdot\mathrm{m}$); aqui, $\rho$ não representa densidade (como em Hidrostática), mas o quanto o material dificulta a passagem da corrente (o cobre tem $\rho$ muito baixo; ligas usadas em aquecedores, como níquel-cromo, têm $\rho$ bem maior);
+    \item $L$ é o comprimento do fio, em metros ($\mathrm{m}$);
+    \item $A$ é a área da seção transversal (a área do corte do fio), em metros quadrados ($\mathrm{m^2}$).
+\end{itemize}
+
+Essa relação entre o material, o comprimento e a grossura de um fio é resumida na \textbf{Segunda Lei de Ohm}:
 
 \begin{equation}
     R = \rho \frac{L}{A}
 \end{equation}
 
-Nessa expressão:
-
-\begin{itemize}
-    \item $R$ é a resistência elétrica do fio, em ohms ($\Omega$);
-    \item $\rho$ (letra grega ``rô'') é a \textbf{resistividade} do material, em ohm vezes metro ($\Omega\cdot\mathrm{m}$); aqui $\rho$ não representa densidade, mas o quanto o material dificulta a passagem da corrente (o cobre tem $\rho$ muito baixo; ligas usadas em aquecedores, como níquel-cromo, têm $\rho$ bem maior);
-    \item $L$ é o comprimento do fio, em metros ($\mathrm{m}$);
-    \item $A$ é a área da seção transversal (a área do corte do fio), em metros quadrados ($\mathrm{m^2}$).
-\end{itemize}
-
-Essa expressão confirma por proporção o que vimos antes: se dobrarmos o comprimento $L$ de um fio do mesmo material e da mesma grossura, a resistência $R$ dobra; se dobrarmos a área $A$ (um fio mais grosso), a resistência cai à metade. Por exemplo, um fio de comprimento $L = 10\,\mathrm{m}$, área $A = 1 \cdot 10^{-6}\,\mathrm{m^2}$ e resistividade $\rho = 2 \cdot 10^{-6}\,\Omega\cdot\mathrm{m}$ tem resistência:
+Como exemplo numérico, um fio de comprimento $L = 10\,\mathrm{m}$, área $A = 1 \cdot 10^{-6}\,\mathrm{m^2}$ e resistividade $\rho = 2 \cdot 10^{-6}\,\Omega\cdot\mathrm{m}$ tem resistência:
 
 \begin{equation}
     R = 2 \cdot 10^{-6} \cdot \frac{10}{1 \cdot 10^{-6}} = 20\,\Omega
@@ -421,7 +423,7 @@ Em palavras: para a mesma tensão, quanto maior a resistência, menor a corrente
 
 Em um gráfico de tensão $U$ por corrente $i$, um resistor \textbf{ôhmico} produz uma \textbf{reta que passa pela origem}: dobrar a tensão dobra a corrente, e a razão $U/i$ mantém sempre o mesmo valor $R$. Em um componente \textbf{não ôhmico} (como o filamento de uma lâmpada incandescente, cuja temperatura sobe muito ao acender), a resistência muda e o gráfico $U \times i$ deixa de ser uma reta, formando uma curva.
 
-\diagrama{\begin{tikzpicture}[x=1.8cm,y=0.22cm,alt={Gráfico de tensão em volts no eixo vertical por corrente em amperes no eixo horizontal. Uma reta azul passa pela origem até 2 amperes e 12 volts, indicando resistor ôhmico de 6 ohms. Uma curva vermelha sobe mais rapidamente que a reta, indicando componente não ôhmico cuja resistência aumenta com a corrente.}]
+\diagrama{\begin{tikzpicture}[x=1.8cm,y=0.22cm,alt={Gráfico de tensão U em volts no eixo vertical por corrente i em amperes no eixo horizontal, com origem em 0, marcas 1 e 2 no eixo horizontal e 6 e 12 no eixo vertical. Uma reta azul contínua, com o rótulo ôhmico na extremidade direita, passa pela origem e pelo ponto (2 A, 12 V), marcado por linhas tracejadas de guia até os eixos. Uma curva vermelha tracejada, com o rótulo não ôhmico na parte superior, parte da origem menos inclinada que a reta e fica cada vez mais íngreme, ultrapassando a reta antes de 2 A.}]
     \draw[diag axis] (0,0) -- (2.5,0) node[right] {$i\,(\mathrm{A})$};
     \draw[diag axis] (0,0) -- (0,15.5) node[above] {$U\,(\mathrm{V})$};
     \foreach \x in {1,2} {\draw (\x,0.35) -- (\x,-0.35); \node[below] at (\x,-0.4) {\x};}
@@ -703,10 +705,10 @@ Para evitar danos em caso de curto-circuito ou de sobrecarga (muitos aparelhos p
 
 \begin{itemize}
     \item \textbf{Fusível:} contém um filamento fino que derrete (funde) quando a corrente ultrapassa o limite seguro, abrindo o circuito. Depois de atuar, precisa ser substituído por outro com a mesma especificação.
-    \item \textbf{Disjuntor:} chave automática que desarma quando a corrente supera o valor nominal (por exemplo, $15\,\mathrm{A}$ ou $20\,\mathrm{A}$), interrompendo o circuito. Depois que a causa do problema é corrigida, o disjuntor pode ser religado.
+    \item \textbf{Disjuntor:} chave automática que protege o circuito contra sobrecarga e curto-circuito. O valor indicado no disjuntor (por exemplo, $15\,\mathrm{A}$ ou $20\,\mathrm{A}$) é a \textbf{corrente nominal}, o limite de corrente para uso contínuo do circuito; quando há sobrecorrente suficiente para acionar a proteção, ele desarma e interrompe o circuito. Depois que a causa do problema é corrigida, o disjuntor pode ser religado.
 \end{itemize}
 
-Por exemplo, em um circuito residencial de $127\,\mathrm{V}$ protegido por um disjuntor de $20\,\mathrm{A}$, a potência correspondente à \textbf{corrente nominal} para cargas resistivas é $P = U i = 127 \cdot 20 = 2540\,\mathrm{W}$. Se os aparelhos ligados simultaneamente ultrapassarem a corrente nominal, o disjuntor desarma em um tempo que depende da intensidade e da duração da sobrecorrente, evitando o superaquecimento dos fios.
+Por exemplo, em um circuito residencial de $127\,\mathrm{V}$ protegido por um disjuntor de corrente nominal $20\,\mathrm{A}$, a potência correspondente a esse limite contínuo para cargas resistivas é $P = U i = 127 \cdot 20 = 2540\,\mathrm{W}$. Acima da corrente nominal, o circuito entra em sobrecarga e o disjuntor pode desarmar em um tempo que depende da intensidade e da duração da sobrecorrente, evitando o superaquecimento dos fios.
 
 \subsection*{Atividades}
 
@@ -755,7 +757,7 @@ Estas questões seguem o formato do ENEM: um texto de contexto, às vezes com ta
             a) $0{,}9\,\mathrm{kWh}$; & b) $6\,\mathrm{kWh}$; & c) $27\,\mathrm{kWh}$; & d) $1620\,\mathrm{kWh}$; & e) $27\,000\,\mathrm{kWh}$.
         \end{tabular}
     \end{center}
-    \item As tomadas de uma cozinha são ligadas em paralelo, em $127\,\mathrm{V}$, e protegidas por um disjuntor de $15\,\mathrm{A}$. O disjuntor é um dispositivo de segurança que desliga o circuito quando a corrente total passa desse valor. Em paralelo, a corrente total é a soma das correntes de cada aparelho.
+    \item As tomadas de uma cozinha são ligadas em paralelo, em $127\,\mathrm{V}$, e protegidas por um disjuntor de corrente nominal $15\,\mathrm{A}$. A corrente nominal é o limite de corrente para uso contínuo do circuito sem sobrecarga. Em paralelo, a corrente total é a soma das correntes de cada aparelho.
     \begin{center}
     \cabecalhotabela
     \begin{tabular}{|l|r|}
@@ -767,7 +769,7 @@ Estas questões seguem o formato do ENEM: um texto de contexto, às vezes com ta
     Liquidificador & $381\,\mathrm{W}$ \\ \hline
     \end{tabular}
     \end{center}
-    Qual combinação pode funcionar ao mesmo tempo sem desligar o disjuntor?
+    Qual combinação mantém a corrente total dentro da corrente nominal do disjuntor?
     \begin{center}
         \tabelaapresentacao
 \begin{tabular}{@{}p{0.92\textwidth}@{}}
