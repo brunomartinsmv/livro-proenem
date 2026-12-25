@@ -77,6 +77,8 @@ latexmk -pdf src/main.tex
 latexmk -lualatex src/leitura_marcada.tex
 ```
 
+Durante a edição, confira só a parte alterada com `scripts/rascunho.sh PARTE` (ex.: `mecanica`; acrescente `--marcada` para a edição em LuaLaTeX). Referências a outras partes saem como `??`. O rascunho não substitui a compilação completa acima.
+
 Confira `build/main.pdf` e `build/leitura_marcada.pdf`, revise o escopo do diff e mantenha as saídas geradas fora do Git.
 
 ## Changelog

@@ -1,3 +1,7 @@
+% Rascunho de uma parte só (scripts/rascunho.sh). As edições completas não definem \parterascunho.
+\ifdefined\parterascunho
+\input{partes/\parterascunho}
+\else
 \input{pre-textuais/capa}
 \input{pre-textuais/contracapa}
 \newpage
@@ -20,3 +24,4 @@
 \input{partes/ondas_optica_radiacao}
 \input{partes/termologia}
 \input{partes/fechamento}
+\fi
