@@ -14,7 +14,37 @@ permissions:
   contents: read
 
 jobs:
+  escopo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      compilar: ${{ steps.diff.outputs.compilar }}
+    steps:
+      - name: Obter fontes
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      # Pula o LaTeX só quando todos os arquivos alterados estão na lista abaixo.
+      # Na dúvida (base desconhecida, execução manual, erro neste job), compila.
+      - name: Ver se a mudança afeta o PDF
+        id: diff
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          compilar=true
+          if [ -n "$BASE" ] && base="$(git merge-base "$BASE" HEAD 2>/dev/null)"; then
+            arquivos="$(git diff --name-only --no-renames "$base" HEAD)"
+            if [ -n "$arquivos" ] && ! grep -qvE '^(site/.*|[^/]+\.md|CITATION\.cff|LICENSE|\.github/workflows/publicar-pages\.yml)$' <<< "$arquivos"; then
+              compilar=false
+            fi
+          fi
+          echo "compilar=$compilar" | tee -a "$GITHUB_OUTPUT"
+
   compilar:
+    needs: escopo
+    # Job pulado conta como aprovado nos checks obrigatórios
+    if: ${{ !cancelled() && needs.escopo.outputs.compilar != 'false' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     container:
@@ -27,6 +57,20 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      # Com os auxiliares da rodada anterior, a edição marcada costuma fechar em um passe em vez de três.
+      # Os PDFs ficam fora do cache, então sempre há compilação. A release não usa este cache.
+      - name: Restaurar auxiliares do LaTeX
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            build/*.aux
+            build/*.toc
+            build/*.out
+            build/*.fls
+            build/*.fdb_latexmk
+            build/*-mathml.html
+          key: aux-tl20261122-${{ hashFiles('latexmkrc', 'src/classes/**') }}-${{ github.run_id }}
+          restore-keys: aux-tl20261122-${{ hashFiles('latexmkrc', 'src/classes/**') }}-
       - name: Compilar edição de impressão
         run: latexmk -pdf -Werror -halt-on-error -interaction=nonstopmode src/main.tex
       - name: Compilar edição com marcação estrutural
@@ -43,6 +87,7 @@ jobs:
   validar-estrutura:
     # Inspeção estrutural automática; não certifica PDF/UA nem substitui leitor de tela.
     needs: compilar
+    if: ${{ !cancelled() && needs.compilar.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
