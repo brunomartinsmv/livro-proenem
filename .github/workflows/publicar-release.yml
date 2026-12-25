@@ -44,11 +44,11 @@ jobs:
           latexmk -lualatex -Werror -halt-on-error -interaction=nonstopmode src/leitura_marcada.tex >"$marked_log" 2>&1 &
           pid_marked=$!
 
-          wait "$pid_print"
-          rc_print=$?
+          rc_print=0
+          wait "$pid_print" || rc_print=$?
 
-          wait "$pid_marked"
-          rc_marked=$?
+          rc_marked=0
+          wait "$pid_marked" || rc_marked=$?
 
           echo "::group::Log da edição de impressão (rc=$rc_print)"
           cat "$print_log"
@@ -95,13 +95,19 @@ jobs:
         with:
           name: apostila-pdfs
           path: build
+      - name: Configurar Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
       - name: Configurar uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
           cache-suffix: pypdf-7-4-2
-      - name: Validar estrutura da edição marcada
-        run: uv run --no-project --python 3.12 --with pypdf==7.4.2 python reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py build/leitura_marcada.pdf
+      - name: Instalar pypdf e validar estrutura da edição marcada
+        run: |
+          uv pip install --system pypdf==7.4.2
+          python reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py build/leitura_marcada.pdf
 
   release:
     needs: [compilar, validar-estrutura]
