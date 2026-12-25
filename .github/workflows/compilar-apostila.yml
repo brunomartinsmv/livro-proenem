@@ -57,10 +57,17 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      # Índice de fontes do LuaTeX/luaotfload muda apenas com a imagem do TeX Live.
+      - name: Restaurar cache de fontes do TeX Live
+        id: tex_cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: build/tex-cache
+          key: texcache-tl20261122
       # Com os auxiliares da rodada anterior, a edição marcada costuma fechar em um passe em vez de três.
       # Os PDFs ficam fora do cache, então sempre há compilação. A release não usa este cache.
       - name: Restaurar auxiliares do LaTeX
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: |
             build/*.aux
@@ -71,11 +78,59 @@ jobs:
             build/*-mathml.html
           key: aux-tl20261122-${{ hashFiles('latexmkrc', 'src/classes/**') }}-${{ github.run_id }}
           restore-keys: aux-tl20261122-${{ hashFiles('latexmkrc', 'src/classes/**') }}-
-      - name: Compilar edição de impressão
-        run: latexmk -pdf -Werror -halt-on-error -interaction=nonstopmode src/main.tex
-      - name: Compilar edição com marcação estrutural
-        if: ${{ !cancelled() && steps.fontes.outcome == 'success' }}
-        run: latexmk -lualatex -Werror -halt-on-error -interaction=nonstopmode src/leitura_marcada.tex
+      - name: Compilar edições de impressão e marcada em paralelo
+        run: |
+          set -uo pipefail
+          # Prepara build/versao.tex e build/tex-cache antes de disparar os dois compiladores em paralelo.
+          perl -e 'do "./latexmkrc"; die $@ if $@;'
+
+          print_log="$(mktemp)"
+          marked_log="$(mktemp)"
+
+          latexmk -pdf -Werror -halt-on-error -interaction=nonstopmode src/main.tex >"$print_log" 2>&1 &
+          pid_print=$!
+
+          latexmk -lualatex -Werror -halt-on-error -interaction=nonstopmode src/leitura_marcada.tex >"$marked_log" 2>&1 &
+          pid_marked=$!
+
+          wait "$pid_print"
+          rc_print=$?
+
+          wait "$pid_marked"
+          rc_marked=$?
+
+          echo "::group::Log da edição de impressão (rc=$rc_print)"
+          cat "$print_log"
+          echo "::endgroup::"
+
+          echo "::group::Log da edição com marcação estrutural (rc=$rc_marked)"
+          cat "$marked_log"
+          echo "::endgroup::"
+
+          rm -f "$print_log" "$marked_log"
+
+          if [ "$rc_print" -ne 0 ] || [ "$rc_marked" -ne 0 ]; then
+            echo "::error::Compilação falhou (impressão=$rc_print, marcada=$rc_marked)."
+            exit 1
+          fi
+      - name: Salvar cache de fontes do TeX Live
+        if: steps.tex_cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: build/tex-cache
+          key: texcache-tl20261122
+      - name: Salvar auxiliares do LaTeX (main)
+        if: github.event_name == 'push'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            build/*.aux
+            build/*.toc
+            build/*.out
+            build/*.fls
+            build/*.fdb_latexmk
+            build/*-mathml.html
+          key: aux-tl20261122-${{ hashFiles('latexmkrc', 'src/classes/**') }}-${{ github.run_id }}
       - name: Enviar edição marcada como artefato
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -100,11 +155,10 @@ jobs:
         with:
           name: leitura-marcada-pdf
           path: build
-      - name: Configurar Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      - name: Configurar uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          python-version: '3.12'
-      - name: Instalar pypdf
-        run: python -m pip install --disable-pip-version-check pypdf==7.4.2
+          enable-cache: true
+          cache-suffix: pypdf-7-4-2
       - name: Validar estrutura da edição marcada
-        run: python reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py build/leitura_marcada.pdf
+        run: uv run --no-project --python 3.12 --with pypdf==7.4.2 python reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py build/leitura_marcada.pdf
