@@ -16,6 +16,8 @@ if [[ "${2:-}" == "--marcada" ]]; then
     fonte=src/leitura_marcada.tex motor=-lualatex nome="rascunho-$parte-marcada"
 fi
 
+mkdir -p build
+
 # Referências a outras partes aparecem como "??"; por isso não usa -Werror.
 latexmk "$motor" -halt-on-error -interaction=nonstopmode -jobname="$nome" \
     -usepretex="\\def\\parterascunho{$parte}" "$fonte" > "build/$nome.out" 2>&1 || {

@@ -181,7 +181,9 @@ for table in (e for e in elements if e["role"] == "/Table"):
     for row in rows:
         positions = collections.defaultdict(list)
         for key in references[row["start"]:row["end"]]:
-            positions[key[0]].extend(text_y.get(key, []))
+            ys = text_y.get(key)
+            if ys:
+                positions[key[0]].extend(ys)
         for page, ys in sorted(positions.items()):
             position = (page, statistics.median(ys))
             if previous and previous[0] == page:
