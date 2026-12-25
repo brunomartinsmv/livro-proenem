@@ -100,6 +100,17 @@ latexmk -lualatex src/leitura_marcada.tex
 - O cache de fontes Lua fica em `build/tex-cache`.
 - **Diferença de classe:** compartilha exatamente o mesmo conteúdo via `src/conteudo.tex`, com paginação distinta. Como a classe ABNT (`abntex2UFMT`) depende de `memoir` — ainda incompatível com a cadeia de marcação usada —, esta edição utiliza `book`.
 
+### Conferir uma parte só
+
+Durante a edição, compile apenas a parte alterada:
+
+```bash
+scripts/rascunho.sh mecanica
+scripts/rascunho.sh mecanica --marcada
+```
+
+O PDF sai em `build/rascunho-mecanica.pdf`, e referências a outras partes aparecem como `??`. Antes de concluir, compile as duas edições completas.
+
 ### Limpar os PDFs e os auxiliares do latexmk
 
 ```bash

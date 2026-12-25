@@ -7,6 +7,10 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Added
+
+- Add `scripts/rascunho.sh` to compile a single part of the book while editing, without building the other parts.
+
 ## [1.1.0] - 2026-12-24
 
 ### Added
