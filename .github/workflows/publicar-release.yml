@@ -21,14 +21,55 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Compilar edição de impressão
+      # Reaproveita apenas o índice de fontes do TeX Live; os auxiliares continuam limpos na release.
+      - name: Restaurar cache de fontes do TeX Live
+        id: tex_cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: build/tex-cache
+          key: texcache-tl20261122
+      - name: Compilar edições de impressão e marcada em paralelo
         env:
           VERSAO_LIVRO: ${{ github.ref_name }}
-        run: latexmk -pdf -Werror -halt-on-error -interaction=nonstopmode src/main.tex
-      - name: Compilar edição com marcação estrutural
-        env:
-          VERSAO_LIVRO: ${{ github.ref_name }}
-        run: latexmk -lualatex -Werror -halt-on-error -interaction=nonstopmode src/leitura_marcada.tex
+        run: |
+          set -uo pipefail
+          perl -e 'do "./latexmkrc"; die $@ if $@;'
+
+          print_log="$(mktemp)"
+          marked_log="$(mktemp)"
+
+          latexmk -pdf -Werror -halt-on-error -interaction=nonstopmode src/main.tex >"$print_log" 2>&1 &
+          pid_print=$!
+
+          latexmk -lualatex -Werror -halt-on-error -interaction=nonstopmode src/leitura_marcada.tex >"$marked_log" 2>&1 &
+          pid_marked=$!
+
+          rc_print=0
+          wait "$pid_print" || rc_print=$?
+
+          rc_marked=0
+          wait "$pid_marked" || rc_marked=$?
+
+          echo "::group::Log da edição de impressão (rc=$rc_print)"
+          cat "$print_log"
+          echo "::endgroup::"
+
+          echo "::group::Log da edição com marcação estrutural (rc=$rc_marked)"
+          cat "$marked_log"
+          echo "::endgroup::"
+
+          rm -f "$print_log" "$marked_log"
+
+          if [ "$rc_print" -ne 0 ] || [ "$rc_marked" -ne 0 ]; then
+            echo "::error::Compilação falhou (impressão=$rc_print, marcada=$rc_marked)."
+            exit 1
+          fi
+      - name: Salvar cache de fontes do TeX Live
+        if: steps.tex_cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: build/tex-cache
+          key: texcache-tl20261122
       - name: Enviar PDFs como artefato
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -58,10 +99,15 @@ jobs:
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
-      - name: Instalar pypdf
-        run: python -m pip install --disable-pip-version-check pypdf==7.4.2
-      - name: Validar estrutura da edição marcada
-        run: python reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py build/leitura_marcada.pdf
+      - name: Configurar uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+          cache-suffix: pypdf-7-4-2
+      - name: Instalar pypdf e validar estrutura da edição marcada
+        run: |
+          uv pip install --system pypdf==7.4.2
+          python reports/auditoria_integral_2026-10-10/testar_estrutura_pdf.py build/leitura_marcada.pdf
 
   release:
     needs: [compilar, validar-estrutura]
